@@ -69,8 +69,11 @@ const P = [
    "Fampianarana ampiasana fitaovana fampisehoana sary sy feo, ary efitrano informatika misy Wi-Fi, araka ny rafitra LMD."],
 
   // --- direction ---------------------------------------------------------------
-  ["Portrait du directeur de l'IUTAM", "Sarin'ny talen'ny IUTAM"],
+  ["Dr RAMILAVONJY Ramiandrisoa Benjamin Christian, Directeur de l'IUTAM", "Dr RAMILAVONJY Ramiandrisoa Benjamin Christian, Talen'ny IUTAM"],
   ["La Direction", "NY FITARIHANA"],
+  ["Dr RAMILAVONJY Ramiandrisoa Benjamin Christian", "Dr RAMILAVONJY Ramiandrisoa Benjamin Christian"],
+  ["Directeur de l'IUTAM", "Talen'ny IUTAM"],
+  ["Maître de Conférences HDR — Université de Mahajanga", "Maître de Conférences HDR — Anjerimanontolon'i Mahajanga"],
   ["Institut Universitaire de Technologie et d'Agronomie de Mahajanga",
    "Ivontoeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia ao Mahajanga."],
   ["L'IUTAM, votre passerelle vers les métiers de l'agronomie et de l'environnement",

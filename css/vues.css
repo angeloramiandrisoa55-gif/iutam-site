@@ -286,3 +286,24 @@ header:after{animation:none;height:2px;opacity:.85}
   .portrait,.portrait:before,.portrait img{transition:none}
   .portrait:hover{transform:none}
 }
+
+/* plaque de la Direction : identité, fonction et grade */
+.portrait figcaption b{font-size:.7rem;letter-spacing:.16em;opacity:.9}
+.portrait figcaption .dir-nom{margin-top:2px;font:700 1.02rem/1.25 Georgia,"Times New Roman",serif;color:var(--fg)}
+.portrait figcaption .dir-fn{font-size:.88rem;font-weight:700;color:var(--pri)}
+.portrait figcaption .dir-gr{font-size:.8rem;line-height:1.35;color:var(--mut)}
+
+/* ---------------------------------------------- Direction : ajustements fins */
+.portrait figcaption{margin-top:-28px;box-shadow:0 10px 25px #0f2a4a1f}
+@media (max-width:800px){
+  #direction{padding-top:4px}
+  .portrait figcaption{margin-top:-24px}
+  .vie.top{gap:30px}
+}
+
+/* ------------------------------ bouton flottant de l'assistant : plus discret sur mobile */
+@media (max-width:640px){
+  .as{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}
+  .as-fab{width:46px;height:46px}
+  .as-fab .ic-i{width:22px;height:22px}
+}
