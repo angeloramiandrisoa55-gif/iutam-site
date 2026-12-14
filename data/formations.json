@@ -132,7 +132,7 @@
         }
       ],
       "poursuite": "Ingéniorat P.V.T.D.D., ou formation spécialisée en agronomie et en gestion de l'eau.",
-      "poursuite_mg": "Injenioran'ny Mastera P.V.T.D.D., na fiofanana manana mari-pahaizana amin'ny agronomia sy ny fitantanana ny rano.",
+      "poursuite_mg": "Injenieran'ny Mastera P.V.T.D.D., na fiofanana manana mari-pahaizana amin'ny agronomia sy ny fitantanana ny rano.",
       "duree_mg": "3 taona",
       "mention_mg": "Laisansa Matihanina · Biolojia Ampiharina",
       "niveau_mg": "Laisansa",
@@ -209,15 +209,15 @@
         },
         {
           "metier": "Ingénieur agronome (après Ingéniorat)",
-          "metier_mg": "Injeniora momba ny agronomia rehefa nahavita ny fiofanana takiana",
+          "metier_mg": "Injeniera momba ny agronomia rehefa nahavita ny fiofanana takiana",
           "secteur": "P.A.D.D.",
           "secteur_mg": "P.A.D.D.",
           "detail": "Poursuite vers l'Ingéniorat Production Animale et Développement Durable.",
-          "detail_mg": "Fanohizana any amin'ny Injenioran'ny Mastera Famokarana biby sy Fampandrosoana lovainjafy."
+          "detail_mg": "Fanohizana any amin'ny Injenieran'ny Mastera Famokarana biby sy Fampandrosoana lovainjafy."
         }
       ],
       "poursuite": "Ingéniorat P.A.D.D. : production animale, biotechnologie et développement durable.",
-      "poursuite_mg": "Injenioran'ny Mastera P.A.D.D. : famokarana biby, bioteknika ary fampandrosoana lovainjafy.",
+      "poursuite_mg": "Injenieran'ny Mastera P.A.D.D. : famokarana biby, bioteknika ary fampandrosoana lovainjafy.",
       "duree_mg": "3 taona",
       "mention_mg": "Laisansa · Biolojia Ampiharina",
       "niveau_mg": "Laisansa",
@@ -225,7 +225,7 @@
         "Teknisianina momba ny fiompiana",
         "Tompon'andraikitra amin'ny toeram-piompiana akoho na kisoa",
         "Mpiasa manam-pahaizana momba ny fiompiana",
-        "Injeniora momba ny agronomia rehefa vita ny fiofanana mifanaraka amin'izany"
+        "Injeniera momba ny agronomia rehefa vita ny fiofanana mifanaraka amin'izany"
       ],
       "duree_pleine_mg": "Faharetan'ny fiofanana: 3 taona",
       "bac_mg": "C, D, S, OSE ary Agricole"
@@ -255,7 +255,7 @@
       ],
       "objectifs_mg": [
         "Mamantatra ny toetran'ny tontolo iainana (rano, tany, rafitra ekolojika)",
-        "Manao sy mampihatra drafitra fitantanana maharitra",
+        "Mandrafitra sy mampihatra drafitra fitantanana maharitra",
         "Manombana ny fiantraikan'ny tetik'asa eo amin'ny tontolo iainana"
       ],
       "competences": [
@@ -372,7 +372,7 @@
         },
         {
           "metier": "Agent de développement de la pêche",
-          "metier_mg": "Mpanentana ny fampandrosoana ny sehatry ny jono",
+          "metier_mg": "Mpanentana ny fampiroboroboana ny sehatry ny jono",
           "secteur": "Secteur public et ONG",
           "secteur_mg": "Sehatra ampahibemaso sy ONG",
           "detail": "Structuration des filières, gestion des zones de pêche, statistiques.",
@@ -388,7 +388,7 @@
         }
       ],
       "poursuite": "Ingéniorat P.A.D.D., ou master et formation spécialisée en halieutique et sciences de la mer.",
-      "poursuite_mg": "Injenioran'ny Mastera P.A.D.D., na master sy fiofanana manokana amin'ny hara sy ny ranomasina.",
+      "poursuite_mg": "Injenieran'ny Mastera P.A.D.D., na Mastera sy fiofanana manokana amin'ny hara sy ny ranomasina.",
       "duree_mg": "3 taona",
       "mention_mg": "Laisansa Matihanina · Biolojia Ampiharina",
       "niveau_mg": "Laisansa",
@@ -411,7 +411,7 @@
       "bac_series": [],
       "image": "images/pub-padd.jpg",
       "resume": "Formation d'ingénieur au grade de Master en sciences et technologies du vivant, biologie animale, recherche, innovation et développement durable.",
-      "resume_mg": "Fanofanana ho injeniora amin'ny ambaratonga Mastera amin'ny siansa sy teknolojian'ny aina, biolojian'ny biby, fikarohana, fanavaozana ary fampandrosoana lovainjafy.",
+      "resume_mg": "Fanofanana ho injeniera amin'ny ambaratonga Mastera amin'ny siansa sy teknolojian'ny aina, biolojian'ny biby, fikarohana, fanavaozana ary fampandrosoana lovainjafy.",
       "objectifs": [
         "Conduire des projets de R&D appliquée en production animale",
         "Maîtriser les biotechnologies de reproduction et de nutrition animale",
@@ -435,7 +435,7 @@
       "debouches": [
         {
           "metier": "Ingénieur agronome en production animale",
-          "metier_mg": "Injeniora momba ny famokarana biby",
+          "metier_mg": "Injeniera momba ny famokarana biby",
           "secteur": "Fermes et coopératives",
           "secteur_mg": "Toeram-piompiana sy koperativa",
           "detail": "Conception de systèmes d'élevage, pilotage d'une unité de production.",
@@ -445,13 +445,13 @@
           "metier": "Chargé de recherche et développement",
           "metier_mg": "Tompon'andraikitra amin'ny fikarohana sy ny fanohanana ara-teknika",
           "secteur": "Instituts et universités",
-          "secteur_mg": "Ivontoeram-pampianarana ambony sy anjerimanontolo",
+          "secteur_mg": "Ivon-toeram-pampianarana ambony sy anjerimanontolo",
           "detail": "Essais agronomiques, analyse de données, valorisation scientifique.",
           "detail_mg": "Fitsapana agronomika, famakafakana angon-drakitra, fampiasana ara-tsiansa ny vokatra."
         },
         {
           "metier": "Responsable qualité et conformité",
-          "metier_mg": "Tompon'andraikitra amin'ny kalitao sy ny fanajana ny fenitra",
+          "metier_mg": "Tompon'andraikitra amin'ny kalitao sy ny fanarahana ny fenitra",
           "secteur": "Agroalimentaire et industrie",
           "secteur_mg": "Indostrian'ny sakafo sy indostria",
           "detail": "Traçabilité, sécurité sanitaire, audits et relation avec les organismes de certification.",
@@ -469,10 +469,10 @@
       "poursuite": "Doctorat en sciences agronomiques, ou insertion dans l'industrie agroalimentaire.",
       "poursuite_mg": "Doktora amin'ny siansa agronomika, na asa ao amin'ny sehatra momba ny sakafo.",
       "duree_mg": "2 taona",
-      "mention_mg": "Diplaoma Injeniora amin'ny ambaratonga Mastera · Agro-biodiversité sy Tontolo iainana",
+      "mention_mg": "Diplaoma Injeniera amin'ny ambaratonga Mastera · Agro-biodiversité sy Tontolo iainana",
       "niveau_mg": "Mastera",
       "metiers_mg": [
-        "Injeniora momba ny famokarana biby",
+        "Injeniera momba ny famokarana biby",
         "Tompon'andraikitra amin'ny fikarohana sy ny fanohanana ara-teknika",
         "Tompon'andraikitra amin'ny kalitao sy ny fanarahana fenitra",
         "Mpanolo-tsaina momba ny fampandrosoana ny tontolo ambanivohitra"
@@ -490,7 +490,7 @@
       "bac_series": [],
       "image": "images/pub-pvtdd.jpg",
       "resume": "Formation d'ingénieur au grade de Master en sciences et technologies du vivant, biologie végétale, biotechnologie, recherche et développement durable.",
-      "resume_mg": "Fanofanana ho injeniora amin'ny ambaratonga Mastera amin'ny siansa sy teknolojian'ny aina, biolojian'ny zavamaniry, bioteknika, fikarohana ary fampandrosoana lovainjafy.",
+      "resume_mg": "Fanofanana ho injeniera amin'ny ambaratonga Mastera amin'ny siansa sy teknolojian'ny aina, biolojian'ny zavamaniry, bioteknika, fikarohana ary fampandrosoana lovainjafy.",
       "objectifs": [
         "Maîtriser les techniques de production végétale tropicale (maraîchage, fruits, agrumes)",
         "Conduire des essais agronomiques et des essais variétaux",
@@ -514,7 +514,7 @@
       "debouches": [
         {
           "metier": "Ingénieur agronome en production végétale",
-          "metier_mg": "Injeniora momba ny famokarana zavamaniry",
+          "metier_mg": "Injeniera momba ny famokarana zavamaniry",
           "secteur": "Exploitations et sociétés agricoles",
           "secteur_mg": "Toeram-pambolena sy orinasa ara-pambolena",
           "detail": "Conception d'itinéraires techniques, encadrement d'équipes, pilotage de production.",
@@ -548,10 +548,10 @@
       "poursuite": "Doctorat en sciences du végétal, ou insertion dans l'agroalimentaire et les projets de développement.",
       "poursuite_mg": "Fanohizana fianarana voalaza: Doktora amin'ny siansa momba ny zavamaniry, na sehatra mifandraika amin'ny toe-karena ara-tsakafo sy ny tetikasa fampandrosoana.",
       "duree_mg": "2 taona",
-      "mention_mg": "Diplaoma Injeniora amin'ny ambaratonga Mastera · Agro-biodiversité sy Tontolo iainana",
+      "mention_mg": "Diplaoma Injeniera amin'ny ambaratonga Mastera · Agro-biodiversité sy Tontolo iainana",
       "niveau_mg": "Mastera",
       "metiers_mg": [
-        "Injeniora momba ny famokarana zavamaniry",
+        "Injeniera momba ny famokarana zavamaniry",
         "Mpanatsara karazana zavamaniry",
         "Tompon'andraikitra amin'ny kalitaon'ny voankazo sy legioma",
         "Mpanolo-tsaina momba ny fampandrosoana lovainjafy"

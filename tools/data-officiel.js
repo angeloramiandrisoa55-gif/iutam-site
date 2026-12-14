@@ -106,7 +106,7 @@ const ecrire = (f, d) => fs.writeFileSync(path.join(root, 'data', f), JSON.strin
       ]
     },
     contact: {
-      titre_mg: "NY IVONTOERAM-PAMPIANARANA SY NY FIFANDRAISANA",
+      titre_mg: "NY IVON-TOERAM-PAMPIANARANA SY NY FIFANDRAISANA",
       q: [
         ["Où se trouve l'IUTAM ?", "Aiza no misy ny IUTAM?"],
         ["Comment contacter le secrétariat ?", "Ahoana no fomba hifandraisana amin'ny sekreteria?"],

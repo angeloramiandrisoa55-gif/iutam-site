@@ -873,3 +873,4 @@ details.gd[open] .fold-i{transform:rotate(45deg);background:var(--pri);color:#ff
   .cc-i:hover .cc-ic,.cc-i:focus-visible .cc-ic{transform:none;animation:none}
   .cc-i:hover::before{transform:translateX(-120%)}
 }
+.mot-dir{margin:18px 0 0}.mot-dir p{margin:6px 0 0;font-style:italic}

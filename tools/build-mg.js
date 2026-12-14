@@ -36,7 +36,7 @@ const NAV_MG = {
   '#about':      ['Momba ny IUTAM',  ''],
   '#vie':        ['Fiainana',        "Fiainan'ny mpianatra"],
   '#formations': ['Lalam-piofanana', ''],
-  '#debouches':  ["Fahafahana arak'asa", ''],
+  '#debouches':  ["Fahafahana eo amin'ny sehatry ny asa", ''],
   '#admission':  ['Fepetra fidirana', ''],
   '#frais':      ['Saram-pianarana', 'Saram-pisoratana anarana sy saram-pianarana'],
   '#actus':      ['Vaovao',          ''],
@@ -53,8 +53,8 @@ html = html.replace(/(<a class="cta (?:hd|nav)-cta"[^>]*>)[^<]*(<\/a>)/g, `$1${C
 //     gardent la même hauteur (les intitulés officiels, repris ailleurs dans la page,
 //     tiennent sur 3 lignes dans une carte).
 html = html.replace(/<div class="stats rv">[\s\S]*?\n  <\/div>/, bloc => bloc
-  .replace("Diplaoma Injeniora amin'ny ambaratonga Mastera", 'Injeniora (Mastera)')
-  .replace("Hetsika aseho ao amin'ny toerana fampirantiana", 'Hetsika aseho'));
+  .replace("Diplaoma Injeniera amin'ny ambaratonga Mastera", 'Injeniera (Mastera)')
+  .replace("Hetsika aseho ao amin'ny toeram-pampirantiana", 'Hetsika aseho'));
 
 // 3. Ajustements propres à la version malgache
 html = html

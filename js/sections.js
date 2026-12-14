@@ -47,7 +47,7 @@
       resultats: 'valiny',
       tout: 'Rehetra',
       licence: 'Laisansa',
-      master: 'Injenioran\'ny Mastera',
+      master: 'Injenieran\'ny Mastera',
       mentionLic: 'Biolojia Ampiharina',
       mentionMas: 'Agro-biodiversita sy Tontolo iainana',
       bac: 'Bakalorea :',
