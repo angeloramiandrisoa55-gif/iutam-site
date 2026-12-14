@@ -21,7 +21,8 @@
       competences: 'Compétences',
       pieces: 'Pièces à fournir',
       etapes: 'Étapes',
-      duree: 'Durée de la formation',
+      duree: 'Durée :',
+      diplome: 'Diplôme requis :',
       delai: 'Délai',
       resultats: 'résultat(s)',
       tout: 'Tous',
@@ -41,7 +42,8 @@
       competences: 'Fahaizana',
       pieces: 'Antontan-taratasy ilaina',
       etapes: 'Dingana',
-      duree: 'Faharetan\'ny fiofanana',
+      duree: 'Faharetana :',
+      diplome: 'Diplaoma takiana :',
       resultats: 'valiny',
       tout: 'Rehetra',
       licence: 'Laisansa',
@@ -137,18 +139,18 @@
         var mention = p.niveau === 'ingeniorat' ? T.mentionMas : T.mentionLic;
         return '<details class="db-row" style="--i:' + i + '">' +
           '<summary>' +
-          '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span>' +
+          '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span> ' +
           '<span class="db-t"><b>' + esc(nomCourt.t) + '</b>' +
           (nomCourt.s ? '<span class="db-lv db-sg">' + esc(nomCourt.s) + '</span>' : '') +
-          '<span class="db-lv">' + esc((LANG === 'mg' && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span>' +
-          '<span class="db-m">' + esc(metiersLigne) + '</span>' +
-          '<span class="db-d">' + esc(text(p, 'duree')) + '</span>' +
+          '<span class="db-lv">' + esc((LANG === 'mg' && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span> ' +
+          '<span class="db-m">' + esc(metiersLigne) + '</span> ' +
+          '<span class="db-d">' + esc(text(p, 'duree')) + '</span> ' +
           '<span class="db-x" aria-hidden="true">+</span>' +
           '</summary>' +
           '<div class="db-body">' +
           '<p class="db-cond">' +
-          '<span><b>' + esc(T.bac) + '</b>' + esc(text(p, 'bac')) + '</span>' +
-          '<span><b>' + esc(T.duree) + '</b>' + esc(text(p, 'duree')) + '</span>' +
+          '<span><b>' + esc(p.niveau === 'ingeniorat' ? T.diplome : T.bac) + '</b> ' + esc(text(p, 'bac')) + '</span> ' +
+          '<span><b>' + esc(T.duree) + '</b> ' + esc(text(p, 'duree')) + '</span>' +
           '</p>' +
           '<div class="db-cols">' +
           (obj ? '<div><h5>' + esc(T.objectifs) + '</h5><ul class="dbl">' + obj + '</ul></div>' : '') +

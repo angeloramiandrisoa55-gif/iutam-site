@@ -29,7 +29,7 @@ const TXT = {
     metiers: 'Métiers', objectifs: 'Objectifs de la formation', competences: 'Compétences',
     master: 'Ingéniorat (Master)', licence: 'Licence',
     mentionLic: 'Biologie appliquée', mentionMas: 'Agro-biodiversité et Environnement',
-    bacLong: 'Baccalauréat :', duree: 'Durée de la formation',
+    bacLong: 'Baccalauréat :', diplome: 'Diplôme requis :', duree: 'Durée :',
     more: 'Lire la suite', emptyNews: 'Aucune actualité pour le moment.',
     months: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
   },
@@ -38,7 +38,7 @@ const TXT = {
     metiers: 'Asa', objectifs: "Tanjon'ny fanofanana", competences: 'Fahaizana',
     master: "Injenioran'ny Mastera", licence: 'Laisansa',
     mentionLic: 'Biolojia Ampiharina', mentionMas: 'Agro-biodiversita sy Tontolo iainana',
-    bacLong: 'Bakalorea :', duree: "Faharetan'ny fiofanana",
+    bacLong: 'Bakalorea :', diplome: 'Diplaoma takiana :', duree: 'Faharetana :',
     more: 'Hamaky bebe kokoa', emptyNews: "Tsy mbola misy vaovao amin'izao fotoana izao.",
     months: ['Janoary', 'Febroary', 'Martsa', 'Aprily', 'Mey', 'Jona', 'Jolay', 'Aogositra', 'Septambra', 'Oktobra', 'Novambra', 'Desambra']
   }
@@ -77,10 +77,10 @@ function make(lang) {
     return (readJson('formations.json').parcours || []).filter(p => p.niveau === niv).map(p => {
       const n = split(tx(p, 'nom'));
       return '<a class="frow ' + (COLORS[p.id] || '') + '" href="#/formation/' + esc(p.id) + '">' +
-        '<span class="fi" aria-hidden="true">' + (ICONS[p.id] || '🎓') + '</span>' +
+        '<span class="fi" aria-hidden="true">' + (ICONS[p.id] || '🎓') + '</span> ' +
         '<span class="ft"><b>' + esc(n.t) + '</b>' +
         (n.s ? '<span class="fs">' + esc(n.s) + '</span>' : '') +
-        '<small>' + esc(condition(p)) + '</small></span>' +
+        '<small>' + esc(condition(p)) + '</small></span> ' +
         '<span class="fgo"><span class="fgo-t">' + esc(T.discover) + '</span><i aria-hidden="true">→</i></span></a>';
     }).join('');
   }
@@ -90,10 +90,10 @@ function make(lang) {
     return (readJson('guides.json').guides || []).map(g => {
       const d = tx(g, 'duree');
       return '<a class="drow" href="#/demarche/' + esc(g.id) + '">' +
-        '<span class="fi di" aria-hidden="true">' + esc(g.icone || '📌') + '</span>' +
+        '<span class="fi di" aria-hidden="true">' + esc(g.icone || '📌') + '</span> ' +
         '<span class="ft"><b>' + esc(tx(g, 'titre')) + '</b>' +
         '<span class="fs">' + esc(tx(g, 'resume')) + '</span>' +
-        (d ? '<span class="dl">' + esc(T.delai) + ' : ' + esc(d) + '</span>' : '') + '</span>' +
+        (d ? '<span class="dl">' + esc(T.delai) + ' : ' + esc(d) + '</span>' : '') + '</span> ' +
         '<span class="fgo"><span class="fgo-t">' + esc(T.open) + '</span><i aria-hidden="true">→</i></span></a>';
     }).join('');
   }
@@ -115,16 +115,16 @@ function make(lang) {
       const niveau = p.niveau === 'ingeniorat' ? T.master : T.licence;
       const mention = p.niveau === 'ingeniorat' ? T.mentionMas : T.mentionLic;
       return '<details class="db-row" style="--i:' + i + '"><summary>' +
-        '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span>' +
+        '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span> ' +
         '<span class="db-t"><b>' + esc(n.t) + '</b>' +
         (n.s ? '<span class="db-lv db-sg">' + esc(n.s) + '</span>' : '') +
-        '<span class="db-lv">' + esc((MG && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span>' +
-        '<span class="db-m">' + esc(metiersLigne) + '</span>' +
-        '<span class="db-d">' + esc(tx(p, 'duree')) + '</span>' +
+        '<span class="db-lv">' + esc((MG && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span> ' +
+        '<span class="db-m">' + esc(metiersLigne) + '</span> ' +
+        '<span class="db-d">' + esc(tx(p, 'duree')) + '</span> ' +
         '<span class="db-x" aria-hidden="true">+</span></summary>' +
         '<div class="db-body"><p class="db-cond">' +
-        '<span><b>' + esc(T.bacLong) + '</b>' + esc(tx(p, 'bac')) + '</span>' +
-        '<span><b>' + esc(T.duree) + '</b>' + esc(tx(p, 'duree')) + '</span></p>' +
+        '<span><b>' + esc(p.niveau === 'ingeniorat' ? T.diplome : T.bacLong) + '</b> ' + esc(tx(p, 'bac')) + '</span> ' +
+        '<span><b>' + esc(T.duree) + '</b> ' + esc(tx(p, 'duree')) + '</span></p>' +
         '<div class="db-cols">' +
         (obj ? '<div><h5>' + esc(T.objectifs) + '</h5><ul class="dbl">' + obj + '</ul></div>' : '') +
         (comp ? '<div><h5>' + esc(T.competences) + '</h5><ul class="dbl">' + comp + '</ul></div>' : '') +

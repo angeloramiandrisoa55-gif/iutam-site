@@ -94,10 +94,10 @@
   function rowFormation(p) {
     var n = split(tx(p, 'nom'));
     return '<a class="frow ' + (COLORS[p.id] || '') + '" href="#/formation/' + esc(p.id) + '">' +
-      '<span class="fi" aria-hidden="true">' + (ICONS[p.id] || '🎓') + '</span>' +
+      '<span class="fi" aria-hidden="true">' + (ICONS[p.id] || '🎓') + '</span> ' +
       '<span class="ft"><b>' + esc(n.t) + '</b>' +
       (n.s ? '<span class="fs">' + esc(n.s) + '</span>' : '') +
-      '<small>' + esc(condition(p, true)) + '</small></span>' +
+      '<small>' + esc(condition(p, true)) + '</small></span> ' +
       '<span class="fgo"><span class="fgo-t">' + esc(T.discover) + '</span><i aria-hidden="true">→</i></span>' +
       '</a>';
   }
@@ -105,10 +105,10 @@
   function rowDemarche(g) {
     var d = tx(g, 'duree');
     return '<a class="drow" href="#/demarche/' + esc(g.id) + '">' +
-      '<span class="fi di" aria-hidden="true">' + esc(g.icone || '📌') + '</span>' +
+      '<span class="fi di" aria-hidden="true">' + esc(g.icone || '📌') + '</span> ' +
       '<span class="ft"><b>' + esc(tx(g, 'titre')) + '</b>' +
       '<span class="fs">' + esc(tx(g, 'resume')) + '</span>' +
-      (d ? '<span class="dl">' + esc(T.delai) + ' : ' + esc(d) + '</span>' : '') + '</span>' +
+      (d ? '<span class="dl">' + esc(T.delai) + ' : ' + esc(d) + '</span>' : '') + '</span> ' +
       '<span class="fgo"><span class="fgo-t">' + esc(T.open) + '</span><i aria-hidden="true">→</i></span>' +
       '</a>';
   }

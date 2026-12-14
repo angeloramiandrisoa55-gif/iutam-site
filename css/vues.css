@@ -309,7 +309,7 @@ header:after{animation:none;height:2px;opacity:.85}
 .tab-btn:hover{background:var(--card)}
 .tab-btn.on,.tab-btn.on:hover{background:var(--pri);color:#fff;box-shadow:0 4px 12px #1b7a4340}
 .tab-btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.tab-panel[hidden]{display:none}
+.tab-panel[hidden]{display:none!important}
 .tab-panel.tab-in{animation:tabIn .3s ease-out}
 @keyframes tabIn{from{transform:translateY(10px)}to{transform:none}}
 .tab-panel>.sub:first-child{margin-top:0}

@@ -178,6 +178,9 @@ if(head)head.textContent=T.from+" "+money(Math.min.apply(null,N.map(total)))+" /
 var h=document.querySelector("header"),b=document.getElementById("bg"),L=[].slice.call(document.querySelectorAll("#nav a[href^='#']:not(.cta)"));
 function close(back){h.classList.remove("open");if(b){b.setAttribute("aria-expanded","false");b.textContent="☰";if(back===true)b.focus()}}
 if(b)b.addEventListener("click",function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.textContent=o?"✕":"☰"});
+/* un seul « S'inscrire » dans le HTML : sur petit écran, le menu en reçoit une copie (créée ici, avant forms.js) */
+var hdc=h.querySelector(".hd-cta"),nvm=h.querySelector("#nav");
+if(hdc&&nvm&&!nvm.querySelector(".nav-cta")){var cp=hdc.cloneNode(true);cp.className="cta nav-cta";nvm.appendChild(cp)}
 [].slice.call(h.querySelectorAll("#nav a, .hd-cta")).forEach(function(a){a.addEventListener("click",function(){close()})});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open"))close(true)});
 document.addEventListener("click",function(e){if(h.classList.contains("open")&&!h.contains(e.target))close()});
