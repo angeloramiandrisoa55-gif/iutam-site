@@ -118,7 +118,8 @@
             kind: 'data',
             title: q.q || q.q_mg || '',
             text: [q.q, q.q_mg, q.r, q.r_mg].filter(Boolean).join(' '),
-            href: '#faq'
+            // la FAQ n'est plus une section : on renvoie vers la section concernée
+            href: '#' + ({ admission: 'admission', frais: 'frais', formation: 'formations', contact: 'contact' }[g.id] || 'contact')
           });
         });
       });

@@ -10,7 +10,7 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 
 const dict = JSON.parse(fs.readFileSync(path.join(root, 'tools', 'mg.json'), 'utf8'));
-const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const html = require('./prerender').strip(fs.readFileSync(path.join(root, 'index.html'), 'utf8'));   // le contenu pré-rendu vient de data/
 
 // --- texte visible de index.html ------------------------------------------------
 function visibleText(src) {

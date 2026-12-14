@@ -97,7 +97,7 @@
   function renderDebouches() {
     var box = document.getElementById('deb-list');
     if (!box) return;
-    var tabs = document.querySelectorAll('#debouches .db-tab');
+    var tabs = document.querySelectorAll('.db-filter .db-tab');
     var data = null;
 
     function draw(filter) {

@@ -3,7 +3,13 @@
 // Usage : node tools/build-mg.js
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
+const prerender = require('./prerender');
 let html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+
+// 0. Contenu statique (parcours, démarches, débouchés, actualités) : index.html est mis à jour
+//    depuis data/ ; les zones sont vidées pour la traduction, puis remplies en malagasy.
+{ const fresh = prerender.inject(html, 'fr'); if (fresh !== html) fs.writeFileSync(path.join(root, 'index.html'), fresh); html = fresh; }
+html = prerender.strip(html);
 const dict = JSON.parse(fs.readFileSync(path.join(__dirname, 'mg.json'), 'utf8'));
 const keys = Object.keys(dict).sort((a, b) => b.length - a.length);   // les phrases longues d'abord
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -20,6 +26,7 @@ html = html.replace(
 
 // 2. Traduction du texte
 html = html.replace(new RegExp(keys.map(esc).join('|'), 'g'), m => { used.add(m); return dict[m]; });
+html = prerender.inject(html, 'mg');   // contenu statique malagasy (issu des champs « _mg » de data/)
 
 // 2b. Barre de navigation malagasy : libellés COURTS (les intitulés officiels sont
 //     trop longs : la barre débordait). Ne touche ni mg.json ni les titres de
@@ -32,7 +39,6 @@ const NAV_MG = {
   '#debouches':  ["Fahafahana arak'asa", ''],
   '#admission':  ['Fepetra fidirana', ''],
   '#frais':      ['Saram-pianarana', 'Saram-pisoratana anarana sy saram-pianarana'],
-  '#faq':        ['Fanontaniana',    'Fanontaniana apetraka matetika'],
   '#actus':      ['Vaovao',          ''],
   '#contact':    ['Fifandraisana',   '']
 };

@@ -71,9 +71,11 @@ const P = [
   // --- direction ---------------------------------------------------------------
   ["Dr RAMILAVONJY Ramiandrisoa Benjamin Christian, Directeur de l'IUTAM", "Dr RAMILAVONJY Ramiandrisoa Benjamin Christian, Talen'ny IUTAM"],
   ["La Direction", "NY FITARIHANA"],
+  ["Photos de la vie étudiante", "Sary momba ny fiainan'ny mpianatra"],
+  ["Étudier à l'IUTAM", "Mianatra ao amin'ny IUTAM"],
+  ["Parcours LMD, conditions d'accès et perspectives de carrière.", "Lalam-piofanana LMD, fepetra fidirana ary fahafahana arak'asa."],
+  ["Directeur de l'Institut · Maître de Conférences HDR (Université de Mahajanga)", "Talen'ny Ivontoeram-pampianarana · Maître de Conférences HDR (Anjerimanontolon'i Mahajanga)"],
   ["Dr RAMILAVONJY Ramiandrisoa Benjamin Christian", "Dr RAMILAVONJY Ramiandrisoa Benjamin Christian"],
-  ["Directeur de l'IUTAM", "Talen'ny IUTAM"],
-  ["Maître de Conférences HDR — Université de Mahajanga", "Maître de Conférences HDR — Anjerimanontolon'i Mahajanga"],
   ["Institut Universitaire de Technologie et d'Agronomie de Mahajanga",
    "Ivontoeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia ao Mahajanga."],
   ["L'IUTAM, votre passerelle vers les métiers de l'agronomie et de l'environnement",

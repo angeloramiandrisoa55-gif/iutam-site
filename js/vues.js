@@ -262,6 +262,7 @@
     var t = lastTrigger;
     lastTrigger = null;
     if (pendingScroll) {
+      if (window.IUTAM_tabs) window.IUTAM_tabs.reveal(pendingScroll);   // ouvre l'onglet qui contient la cible
       var target = document.getElementById(pendingScroll);
       pendingScroll = null;
       if (target) {

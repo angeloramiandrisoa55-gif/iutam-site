@@ -24,6 +24,7 @@
 <meta property="og:image" content="https://iutam.univ.mg/images/logo.jpg">
 <meta property="og:url" content="https://iutam.univ.mg/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollegeOrUniversity","name":"Institut Universitaire de Technologie et d'Agronomie de Mahajanga (IUTAM)","alternateName":"IUTAM","parentOrganization":{"@type":"CollegeOrUniversity","name":"Université de Mahajanga","url":"https://www.mahajanga-univ.mg"},"telephone":"+261 32 05 580 06","email":"beramilavonjy@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Campus d'Ambondrona, BP 652","addressLocality":"Mahajanga","postalCode":"401","addressCountry":"MG"},"slogan":"Le savoir-faire au service du développement durable"}</script>
+<noscript><style>.tab-panel[hidden]{display:block!important}.tabs-nav{display:none}</style></noscript>
 </head>
 <body>
 <noscript><p style="padding:12px;text-align:center;background:#fff3cd">Pour profiter de toutes les animations, activez JavaScript. Le contenu reste consultable.</p></noscript>
@@ -33,7 +34,7 @@
     <a class="brand" href="#hero"><img class="brand-mark" src="favicon.png" alt="" width="42" height="42"><span class="brand-txt"><b>IUTAM</b><small>Mahajanga</small></span><span class="sr">– accueil</span></a>
     <div class="hr"><a class="cta hd-cta" href="#f" data-cta="inscription">S'inscrire</a><button id="sb" class="tg" type="button" aria-label="Rechercher dans le site" title="Rechercher (Ctrl + K)">🔍</button><a class="lang" href="mg/" hreflang="mg" lang="mg" title="Version malgache">MG</a><button id="th" class="tg" type="button" aria-label="Changer le thème clair/sombre" title="Thème clair / sombre">🌓</button><button id="bg" class="tg burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button></div>
   </div>
-  <nav id="nav" aria-label="Navigation principale"><a href="#about">L'Institut</a><a href="#vie">Vie étudiante</a><a href="#formations">Formations</a><a href="#debouches">Débouchés</a><i class="nav-sep" aria-hidden="true"></i><a href="#admission">Admission</a><a href="#frais">Frais</a><a href="#faq">FAQ</a><i class="nav-sep" aria-hidden="true"></i><a href="#actus">Actualités</a><a href="#contact">Contact</a><a class="cta nav-cta" href="#f" data-cta="inscription">S'inscrire</a></nav>
+  <nav id="nav" aria-label="Navigation principale"><a href="#about">L'Institut</a><a href="#vie">Vie étudiante</a><a href="#formations">Formations</a><a href="#debouches">Débouchés</a><i class="nav-sep" aria-hidden="true"></i><a href="#admission">Admission</a><a href="#frais">Frais</a><i class="nav-sep" aria-hidden="true"></i><a href="#actus">Actualités</a><a href="#contact">Contact</a><a class="cta nav-cta" href="#f" data-cta="inscription">S'inscrire</a></nav>
 </header>
 <div id="pg"></div>
 <main id="contenu">
@@ -96,7 +97,7 @@
   <div class="vie top">
     <figure class="portrait rv">
       <span class="portrait-img"><img src="images/direction.jpg" alt="Dr RAMILAVONJY Ramiandrisoa Benjamin Christian, Directeur de l'IUTAM" width="1000" height="1000" loading="lazy" decoding="async"></span>
-      <figcaption><b>La Direction</b><span class="dir-nom">Dr RAMILAVONJY Ramiandrisoa Benjamin Christian</span><span class="dir-fn">Directeur de l'IUTAM</span><span class="dir-gr">Maître de Conférences HDR — Université de Mahajanga</span></figcaption>
+      <figcaption><b>La Direction · IUTAM</b><span class="dir-nom">Dr RAMILAVONJY Ramiandrisoa Benjamin Christian</span><span class="dir-fn">Directeur de l'Institut · Maître de Conférences HDR (Université de Mahajanga)</span></figcaption>
     </figure>
     <div class="rv">
       <h3>L'IUTAM, votre passerelle vers les métiers de l'agronomie et de l'environnement</h3>
@@ -126,7 +127,7 @@
     <h3>Laboratoires et terrains de pratiques :</h3>
     <p>Familiarisation des étudiants avec le monde professionnel. Microscopes, travaux pratiques, vitrine d'activités et ferme école : à l'IUTAM, la théorie se vérifie toujours sur le terrain.</p>
   </div>
-  <div class="gal rv">
+  <div class="gal rv" role="group" aria-label="Photos de la vie étudiante" tabindex="0">
     <figure class="g a"><img alt="Étudiants en blouse blanche devant les microscopes du laboratoire" src="images/labo.jpg" width="1100" height="823" loading="lazy" decoding="async"><figcaption><b>🔬 Laboratoire</b><span>Travaux pratiques au microscope</span></figcaption></figure>
     <figure class="g b"><img alt="Bassins de pisciculture et poissons dans une épuisette" src="images/aquaculture.jpg" width="1000" height="605" loading="lazy" decoding="async"><figcaption><b>🐟 Terrain</b><span>Pêche et Aquaculture</span></figcaption></figure>
     <figure class="g c"><img alt="Étudiants en séance de travaux pratiques" src="images/seance-tp.jpg" width="900" height="673" loading="lazy" decoding="async"><figcaption><b>🧪 Séance pratique</b><span>Observer, décrire, classer</span></figcaption></figure>
@@ -141,7 +142,15 @@
 </section>
 
 <section id="formations">
-  <h2 class="rv">Formations</h2>
+  <h2 class="rv">Étudier à l'IUTAM</h2>
+  <p class="sub rv">Parcours LMD, conditions d'accès et perspectives de carrière.</p>
+  <div class="tabs-nav rv" role="tablist" aria-label="Étudier à l'IUTAM">
+    <button class="tab-btn on" type="button" role="tab" id="tab-formations" aria-selected="true" aria-controls="panel-formations" data-tab="formations">Formations</button>
+    <button class="tab-btn" type="button" role="tab" id="admission" aria-selected="false" aria-controls="panel-admission" data-tab="admission" tabindex="-1">Admission</button>
+    <button class="tab-btn" type="button" role="tab" id="debouches" aria-selected="false" aria-controls="panel-debouches" data-tab="debouches" tabindex="-1">Débouchés</button>
+  </div>
+
+  <div class="tab-panel" id="panel-formations" role="tabpanel" aria-labelledby="tab-formations">
   <p class="sub rv">Domaine : Sciences de l'Ingénieur.</p>
 
   <div class="lvl lic rv">
@@ -153,7 +162,7 @@
     <p class="mention"><i>Mention</i><b>Biologie Appliquée</b></p>
     <p class="lvl-p">Acquérir des bases scientifiques puis des techniques et technologies dans les domaines agronomiques et environnementaux.</p>
     <h3 class="lsub">Les parcours</h3>
-    <div class="fl" data-niv="licence" aria-live="polite"></div>
+    <div class="fl" data-niv="licence" aria-live="polite"><!--pre:fl-licence--><a class="frow p-agri" href="#/formation/agriculture"><span class="fi" aria-hidden="true">🌾</span><span class="ft"><b>Agriculture</b><small>Bac : C, D, S, OSE et Agricole</small></span><span class="fgo"><span class="fgo-t">Découvrir le parcours</span><i aria-hidden="true">→</i></span></a><a class="frow p-elev" href="#/formation/elevage"><span class="fi" aria-hidden="true">🐄</span><span class="ft"><b>Élevage</b><small>Bac : C, D, S, OSE et Agricole</small></span><span class="fgo"><span class="fgo-t">Découvrir le parcours</span><i aria-hidden="true">→</i></span></a><a class="frow p-env" href="#/formation/environnement"><span class="fi" aria-hidden="true">🌿</span><span class="ft"><b>Environnement</b><small>Bac : A2, C, D, S, OSE et Agricole</small></span><span class="fgo"><span class="fgo-t">Découvrir le parcours</span><i aria-hidden="true">→</i></span></a><a class="frow p-peche" href="#/formation/peche"><span class="fi" aria-hidden="true">🐟</span><span class="ft"><b>Pêche et Aquaculture</b><small>Bac : C, D, S, OSE et Agricole</small></span><span class="fgo"><span class="fgo-t">Découvrir le parcours</span><i aria-hidden="true">→</i></span></a><!--/pre:fl-licence--></div>
     <div class="stg"><b>Stages en milieux professionnels</b><span>L1 · Stage d'imprégnation</span><span>L2 · Stage ouvrier</span><span>L3 · Stage de mémoire de Licence</span><a class="more" href="#frais">Voir les frais de scolarité →</a></div>
   </div>
 
@@ -168,31 +177,12 @@
     <p class="mention"><i>Mention</i><b>Agro-biodiversité et Environnement</b></p>
     <p class="lvl-p">Former des ingénieurs spécialisés en sciences et technologies du vivant, biotechnologie, sciences du sol, agroalimentaire, recherche, innovation et développement durable.</p>
     <h3 class="lsub">Les parcours</h3>
-    <div class="fl" data-niv="ingeniorat" aria-live="polite"></div>
+    <div class="fl" data-niv="ingeniorat" aria-live="polite"><!--pre:fl-ingeniorat--><a class="frow p-padd" href="#/formation/padd"><span class="fi" aria-hidden="true">🥛</span><span class="ft"><b>P.A.D.D.</b><span class="fs">Production Animale et Développement Durable</span><small>Licence requise : Élevage, Environnement, Pêche et Aquaculture</small></span><span class="fgo"><span class="fgo-t">Découvrir le parcours</span><i aria-hidden="true">→</i></span></a><a class="frow p-pvtdd" href="#/formation/pvtdd"><span class="fi" aria-hidden="true">🌴</span><span class="ft"><b>P.V.T.D.D.</b><span class="fs">Production Végétale Tropicale et Développement Durable</span><small>Licence requise : Agriculture, Environnement</small></span><span class="fgo"><span class="fgo-t">Découvrir le parcours</span><i aria-hidden="true">→</i></span></a><!--/pre:fl-ingeniorat--></div>
     <div class="stg"><b>Stages en milieux professionnels</b><span>M2 · Stage de mémoire d'ingéniorat</span><a class="more" href="#frais">Voir les frais de scolarité →</a></div>
   </div>
-</section>
-
-<section id="sites">
-  <a class="pubs-poster lb" id="poster-link" href="images/affiche-formations.jpg" data-alt="Affiche « Nos formations » : Licence Professionnelle et Ingéniorat au grade de Master">📄 Voir l'affiche des formations</a>
-  <h3 class="sites-t">Près de chez vous</h3>
-  <div class="grid" id="sites-list" aria-live="polite"></div>
-</section>
-
-<section id="debouches">
-  <h2 class="rv">Débouchés et insertion professionnelle</h2>
-  <p class="sub rv">Les métiers visés par chaque formation et les secteurs qui recrutent nos diplômés. Les intitulés exacts des postes sont à confirmer avec le secrétariat.</p>
-  <div class="db-filter rv" role="tablist" aria-label="Filtrer les débouchés par formation"><button class="db-tab on" type="button" role="tab" aria-selected="true" data-niv="licence">Licence</button><button class="db-tab" type="button" role="tab" aria-selected="false" data-niv="ingeniorat">Ingéniorat</button><button class="db-tab" type="button" role="tab" aria-selected="false" data-niv="">Tous</button></div>
-  <div class="db-list" id="deb-list" aria-live="polite"><p class="empty">Chargement…</p></div>
-  <div class="pub photo rv">
-    <span class="pub-bg" aria-hidden="true" style="background-image:linear-gradient(100deg,rgba(4,30,19,.9) 0%,rgba(8,38,62,.8) 50%,rgba(4,30,19,.45) 100%),url('images/pub-padd.jpg')"></span>
-    <div><b>Votre insertion professionnelle</b><span>Le service d'orientation du secrétariat vous accompagne dans la recherche de stage, la rédaction de votre CV et vos candidatures.</span></div>
-    <a class="btn" href="#contact">Parler à l'orientation</a>
   </div>
-</section>
 
-<section id="admission">
-  <h2 class="rv">Conditions d'admission</h2>
+  <div class="tab-panel" id="panel-admission" role="tabpanel" aria-labelledby="admission" hidden>
   <p class="sub rv">Sélection de dossiers (Licence), puis sélection de dossiers et entretien (Ingéniorat).</p>
   <h3 class="rv" id="adm-lic">Licence Professionnelle · Baccalauréat requis</h3>
   <div class="tw rv"><table class="t2">
@@ -210,7 +200,25 @@
   </table></div>
   <h3 class="rv" id="guides" style="margin-top:56px">Guides pratiques</h3>
   <p class="sub rv">Les démarches à connaître, étape par étape.</p>
-  <div class="dl-list" id="guides-list" aria-live="polite"><p class="empty">Chargement…</p></div>
+  <div class="dl-list" id="guides-list" aria-live="polite"><!--pre:guides--><a class="drow" href="#/demarche/inscription"><span class="fi di" aria-hidden="true">📝</span><span class="ft"><b>Préparer son dossier d&#39;inscription</b><span class="fs">Pièces à fournir et étapes d&#39;inscription</span><span class="dl">Délai : environ 1 semaine</span></span><span class="fgo"><span class="fgo-t">Ouvrir</span><i aria-hidden="true">→</i></span></a><a class="drow" href="#/demarche/bourse"><span class="fi di" aria-hidden="true">🎓</span><span class="ft"><b>Demander une bourse ou une aide financière</b><span class="fs">Bourses d&#39;État et aides financières</span><span class="dl">Délai : 1 à 3 mois</span></span><span class="fgo"><span class="fgo-t">Ouvrir</span><i aria-hidden="true">→</i></span></a><a class="drow" href="#/demarche/stages"><span class="fi di" aria-hidden="true">🎯</span><span class="ft"><b>Organiser son stage</b><span class="fs">Recherche, convention et rapport de stage</span><span class="dl">Délai : selon le calendrier</span></span><span class="fgo"><span class="fgo-t">Ouvrir</span><i aria-hidden="true">→</i></span></a><!--/pre:guides--></div>
+  </div>
+
+  <div class="tab-panel" id="panel-debouches" role="tabpanel" aria-labelledby="debouches" hidden>
+  <p class="sub rv">Les métiers visés par chaque formation et les secteurs qui recrutent nos diplômés. Les intitulés exacts des postes sont à confirmer avec le secrétariat.</p>
+  <div class="db-filter rv" role="tablist" aria-label="Filtrer les débouchés par formation"><button class="db-tab on" type="button" role="tab" aria-selected="true" data-niv="licence">Licence</button><button class="db-tab" type="button" role="tab" aria-selected="false" data-niv="ingeniorat">Ingéniorat</button><button class="db-tab" type="button" role="tab" aria-selected="false" data-niv="">Tous</button></div>
+  <div class="db-list" id="deb-list" aria-live="polite"><!--pre:debouches--><details class="db-row" style="--i:0"><summary><span class="db-num" aria-hidden="true">I</span><span class="db-t"><b>Agriculture</b><span class="db-lv">Licence · Biologie appliquée</span></span><span class="db-m">Technicien agricole · Responsable de production végétale · Conseiller agricole · Chef d&#39;exploitation</span><span class="db-d">3 ans</span><span class="db-x" aria-hidden="true">+</span></summary><div class="db-body"><p class="db-cond"><span><b>Baccalauréat :</b>C, D, S, OSE et Agricole</span><span><b>Durée de la formation</b>3 ans</span></p><div class="db-cols"><div><h5>Objectifs de la formation</h5><ul class="dbl"><li>Maîtriser les itinéraires techniques des principales cultures de la région</li><li>Conduire un essai agronomique et interpréter ses résultats</li><li>Évaluer la fertilité des sols et proposer des plans de fumure</li></ul></div><div><h5>Compétences</h5><ul class="dbl"><li>Analyse de sol et fertilisation</li><li>Protection des cultures</li><li>Agroéconomie et gestion de l&#39;exploitation</li></ul></div><div><h5>Métiers</h5><ul class="dbl"><li class="dm"><b>Technicien agricole</b><span class="ds">Exploitations agricoles</span><span class="dd">Suivi des cultures, conseil technique de proximité, préparation des campagnes.</span></li><li class="dm"><b>Responsable de production végétale</b><span class="ds">Coopératives et sociétés agricoles</span><span class="dd">Planification des semis, encadrement des producteurs, contrôle qualité de la récolte.</span></li><li class="dm"><b>Conseiller agricole</b><span class="ds">Services de développement rural</span><span class="dd">Accompagnement des producteurs, appui aux projets, diffusion des itinéraires techniques.</span></li><li class="dm"><b>Chef d&#39;exploitation</b><span class="ds">Secteur privé</span><span class="dd">Gestion complète d&#39;une exploitation, du plan de campagne à la commercialisation.</span></li></ul></div></div><p class="db-suite">Ingéniorat P.V.T.D.D., ou formation spécialisée en agronomie et en gestion de l&#39;eau.</p></div></details><details class="db-row" style="--i:1"><summary><span class="db-num" aria-hidden="true">II</span><span class="db-t"><b>Élevage</b><span class="db-lv">Licence · Biologie appliquée</span></span><span class="db-m">Technicien d&#39;élevage · Responsable de ferme avicole ou porcine · Agent d&#39;élevage · Ingénieur agronome (après Ingéniorat)</span><span class="db-d">3 ans</span><span class="db-x" aria-hidden="true">+</span></summary><div class="db-body"><p class="db-cond"><span><b>Baccalauréat :</b>C, D, S, OSE et Agricole</span><span><b>Durée de la formation</b>3 ans</span></p><div class="db-cols"><div><h5>Objectifs de la formation</h5><ul class="dbl"><li>Conduire un atelier d&#39;élevage et suivre les performances du troupeau</li><li>Identifier les pathologies courantes et organiser la prévention sanitaire</li><li>Valoriser les productions animales (lait, viande, œufs) sur le marché local</li></ul></div><div><h5>Compétences</h5><ul class="dbl"><li>Zootechnie et nutrition animale</li><li>Hygiène et sécurité alimentaire</li><li>Conduite d&#39;élevage et gestion de l&#39;alimentation</li></ul></div><div><h5>Métiers</h5><ul class="dbl"><li class="dm"><b>Technicien d&#39;élevage</b><span class="ds">Élevages et coopératives</span><span class="dd">Suivi des troupeaux, alimentation, soins quotidiens, registres d&#39;élevage.</span></li><li class="dm"><b>Responsable de ferme avicole ou porcine</b><span class="ds">Production intensive</span><span class="dd">Pilotage des bâtiments, de l&#39;ambiance et des cycles de production.</span></li><li class="dm"><b>Agent d&#39;élevage</b><span class="ds">Services vétérinaires et élevage</span><span class="dd">Appui aux éleveurs, prophylaxie, collecte et mise en marché.</span></li><li class="dm"><b>Ingénieur agronome (après Ingéniorat)</b><span class="ds">P.A.D.D.</span><span class="dd">Poursuite vers l&#39;Ingéniorat Production Animale et Développement Durable.</span></li></ul></div></div><p class="db-suite">Ingéniorat P.A.D.D. : production animale, biotechnologie et développement durable.</p></div></details><details class="db-row" style="--i:2"><summary><span class="db-num" aria-hidden="true">III</span><span class="db-t"><b>Environnement</b><span class="db-lv">Licence · Biologie appliquée</span></span><span class="db-m">Technicien environnement · Agent de l&#39;eau et de l&#39;assainissement · Conservateur d&#39;aires protégées · Chargé d&#39;assainissement et de déchets</span><span class="db-d">3 ans</span><span class="db-x" aria-hidden="true">+</span></summary><div class="db-body"><p class="db-cond"><span><b>Baccalauréat :</b>A2, C, D, S, OSE et Agricole</span><span><b>Durée de la formation</b>3 ans</span></p><div class="db-cols"><div><h5>Objectifs de la formation</h5><ul class="dbl"><li>Diagnostiquer l&#39;état d&#39;un milieu (eau, sol, écosystème)</li><li>Construire et mettre en œuvre un plan de gestion durable</li><li>Évaluer l&#39;impact environnemental d&#39;un projet</li></ul></div><div><h5>Compétences</h5><ul class="dbl"><li>Hydrologie et gestion de l&#39;eau</li><li>Pédologie et conservation des sols</li><li>Biodiversité et écologie appliquée</li></ul></div><div><h5>Métiers</h5><ul class="dbl"><li class="dm"><b>Technicien environnement</b><span class="ds">Bureaux d&#39;études</span><span class="dd">Prélèvements, analyses, rédaction de rapports techniques et de dossiers d&#39;impact.</span></li><li class="dm"><b>Agent de l&#39;eau et de l&#39;assainissement</b><span class="ds">Collectivités et ONG</span><span class="dd">Exploitation et maintenance des ouvrages, sensibilisation des ménages.</span></li><li class="dm"><b>Conservateur d&#39;aires protégées</b><span class="ds">Parcs et aires protégées</span><span class="dd">Inventaires d&#39;espèces, suivi écologique, surveillance et médiation.</span></li><li class="dm"><b>Chargé d&#39;assainissement et de déchets</b><span class="ds">Gestion des déchets</span><span class="dd">Collecte, tri, valorisation et traitement des déchets solides.</span></li></ul></div></div><p class="db-suite">Ingéniorat P.A.D.D. ou P.V.T.D.D., ou mastère en sciences de l&#39;environnement.</p></div></details><details class="db-row" style="--i:3"><summary><span class="db-num" aria-hidden="true">IV</span><span class="db-t"><b>Pêche et Aquaculture</b><span class="db-lv">Licence · Biologie appliquée</span></span><span class="db-m">Technicien aquaculture · Pêcheur professionnel · Agent de développement de la pêche · Responsable de la transformation</span><span class="db-d">3 ans</span><span class="db-x" aria-hidden="true">+</span></summary><div class="db-body"><p class="db-cond"><span><b>Baccalauréat :</b>C, D, S, OSE et Agricole</span><span><b>Durée de la formation</b>3 ans</span></p><div class="db-cols"><div><h5>Objectifs de la formation</h5><ul class="dbl"><li>Conduire un cycle complet d&#39;aquaculture (écloserie, élevage, récolte)</li><li>Maîtriser les techniques de pêche et la gestion durable des stocks</li><li>Transformer et valoriser les produits de la mer et des eaux douces</li></ul></div><div><h5>Compétences</h5><ul class="dbl"><li>Aquaculture et pisciculture</li><li>Techniques de pêche et de pêche responsable</li><li>Transformation et contrôle qualité des produits halieutiques</li></ul></div><div><h5>Métiers</h5><ul class="dbl"><li class="dm"><b>Technicien aquaculture</b><span class="ds">Piscicultures et coopératives</span><span class="dd">Conduite d&#39;écloseries et d&#39;étangs, alimentation, suivi sanitaire, récolte.</span></li><li class="dm"><b>Pêcheur professionnel</b><span class="ds">Pêche artisanale</span><span class="dd">Pêche côtière et hauturière, vente et transformation des produits.</span></li><li class="dm"><b>Agent de développement de la pêche</b><span class="ds">Secteur public et ONG</span><span class="dd">Structuration des filières, gestion des zones de pêche, statistiques.</span></li><li class="dm"><b>Responsable de la transformation</b><span class="ds">Agroalimentaire</span><span class="dd">Séchage, salage, fumage, conditionnement et respect des normes d&#39;hygiène.</span></li></ul></div></div><p class="db-suite">Ingéniorat P.A.D.D., ou master et formation spécialisée en halieutique et sciences de la mer.</p></div></details><details class="db-row" style="--i:4"><summary><span class="db-num" aria-hidden="true">V</span><span class="db-t"><b>P.A.D.D.</b><span class="db-lv db-sg">Production Animale et Développement Durable</span><span class="db-lv">Ingéniorat (Master) · Agro-biodiversité et Environnement</span></span><span class="db-m">Ingénieur agronome en production animale · Chargé de recherche et développement · Responsable qualité et conformité · Consultant en développement rural</span><span class="db-d">2 ans</span><span class="db-x" aria-hidden="true">+</span></summary><div class="db-body"><p class="db-cond"><span><b>Baccalauréat :</b>Licence en Élevage, Environnement, Pêche et Aquaculture et équivalents</span><span><b>Durée de la formation</b>2 ans</span></p><div class="db-cols"><div><h5>Objectifs de la formation</h5><ul class="dbl"><li>Conduire des projets de R&amp;D appliquée en production animale</li><li>Maîtriser les biotechnologies de reproduction et de nutrition animale</li><li>Piloter des filières d&#39;élevage compatibles avec le développement durable</li></ul></div><div><h5>Compétences</h5><ul class="dbl"><li>Biotechnologie et génétique animale</li><li>Nutrition et santé des troupeaux</li><li>Méthodes de recherche, gestion de projet et innovation</li></ul></div><div><h5>Métiers</h5><ul class="dbl"><li class="dm"><b>Ingénieur agronome en production animale</b><span class="ds">Fermes et coopératives</span><span class="dd">Conception de systèmes d&#39;élevage, pilotage d&#39;une unité de production.</span></li><li class="dm"><b>Chargé de recherche et développement</b><span class="ds">Instituts et universités</span><span class="dd">Essais agronomiques, analyse de données, valorisation scientifique.</span></li><li class="dm"><b>Responsable qualité et conformité</b><span class="ds">Agroalimentaire et industrie</span><span class="dd">Traçabilité, sécurité sanitaire, audits et relation avec les organismes de certification.</span></li><li class="dm"><b>Consultant en développement rural</b><span class="ds">ONG et bureaux d&#39;études</span><span class="dd">Études de faisabilité, encadrement de projets, formation de producteurs.</span></li></ul></div></div><p class="db-suite">Doctorat en sciences agronomiques, ou insertion dans l&#39;industrie agroalimentaire.</p></div></details><details class="db-row" style="--i:5"><summary><span class="db-num" aria-hidden="true">VI</span><span class="db-t"><b>P.V.T.D.D.</b><span class="db-lv db-sg">Production Végétale Tropicale et Développement Durable</span><span class="db-lv">Ingéniorat (Master) · Agro-biodiversité et Environnement</span></span><span class="db-m">Ingénieur agronome en production végétale · Sélectionneur / améliorateur variétal · Responsable qualité fruits et légumes · Consultant en développement durable</span><span class="db-d">2 ans</span><span class="db-x" aria-hidden="true">+</span></summary><div class="db-body"><p class="db-cond"><span><b>Baccalauréat :</b>Licence en Agriculture, Environnement et équivalents</span><span><b>Durée de la formation</b>2 ans</span></p><div class="db-cols"><div><h5>Objectifs de la formation</h5><ul class="dbl"><li>Maîtriser les techniques de production végétale tropicale (maraîchage, fruits, agrumes)</li><li>Conduire des essais agronomiques et des essais variétaux</li><li>Développer des alternatives économiquement viables et écologiques</li></ul></div><div><h5>Compétences</h5><ul class="dbl"><li>Agrobiologie et agronomie tropicale</li><li>Biotechnologie végétale et amélioration variétale</li><li>Transformation des produits et économie rurale</li></ul></div><div><h5>Métiers</h5><ul class="dbl"><li class="dm"><b>Ingénieur agronome en production végétale</b><span class="ds">Exploitations et sociétés agricoles</span><span class="dd">Conception d&#39;itinéraires techniques, encadrement d&#39;équipes, pilotage de production.</span></li><li class="dm"><b>Sélectionneur / améliorateur variétal</b><span class="ds">Recherche et semences</span><span class="dd">Création et évaluation de variétés adaptées au climat et aux sols de la région.</span></li><li class="dm"><b>Responsable qualité fruits et légumes</b><span class="ds">Filière horticole</span><span class="dd">Conditionnement, stockage, contrôle qualité, mise en marché.</span></li><li class="dm"><b>Consultant en développement durable</b><span class="ds">ONG et institutions</span><span class="dd">Diagnostics de projets, agriculture de conservation, appui aux exploitations.</span></li></ul></div></div><p class="db-suite">Doctorat en sciences du végétal, ou insertion dans l&#39;agroalimentaire et les projets de développement.</p></div></details><!--/pre:debouches--></div>
+  <div class="pub photo rv">
+    <span class="pub-bg" aria-hidden="true" style="background-image:linear-gradient(100deg,rgba(4,30,19,.9) 0%,rgba(8,38,62,.8) 50%,rgba(4,30,19,.45) 100%),url('images/pub-padd.jpg')"></span>
+    <div><b>Votre insertion professionnelle</b><span>Le service d'orientation du secrétariat vous accompagne dans la recherche de stage, la rédaction de votre CV et vos candidatures.</span></div>
+    <a class="btn" href="#contact">Parler à l'orientation</a>
+  </div>
+  </div>
+</section>
+
+<section id="sites">
+  <a class="pubs-poster lb" id="poster-link" href="images/affiche-formations.jpg" data-alt="Affiche « Nos formations » : Licence Professionnelle et Ingéniorat au grade de Master">📄 Voir l'affiche des formations</a>
+  <h3 class="sites-t">Près de chez vous</h3>
+  <div class="grid" id="sites-list" aria-live="polite"></div>
 </section>
 
 <section id="frais">
@@ -230,25 +238,10 @@
   </table></div><p class="fnote" id="frais-note">Tarifs L1 – L2</p></div></div>
 </section>
 
-<section id="faq">
-  <h2 class="rv">Questions fréquentes</h2>
-  <p class="sub rv">Admission, frais, formation, stages : l'assistant de l'IUTAM répond à vos questions à partir des informations officielles.</p>
-  <div class="as-card rv">
-    <div class="as-card-h">
-      <span class="as-av" aria-hidden="true" data-ic="chat"></span>
-      <div><b>Assistant IUTAM</b><span>Posez votre question ou choisissez-en une.</span></div>
-    </div>
-    <div class="as-chips" id="as-suggest"></div>
-    <button class="btn" type="button" data-assistant-open>Ouvrir l'assistant</button>
-  </div>
-  <div class="fq-tabs rv" id="faq-tabs" role="tablist"></div>
-  <div id="faq-list" aria-live="polite"></div>
-</section>
-
 <section id="actus">
   <h2 class="rv">Actualités</h2>
   <p class="sub rv">Les dernières informations de l'IUTAM.</p>
-  <div class="grid" id="actus-list" aria-live="polite"><p class="empty">Chargement…</p></div>
+  <div class="grid" id="actus-list" aria-live="polite"><!--pre:actus--><article class="card nw" style="--i:0"><span class="nd">9 octobre 2026</span><h3>Le site officiel de l&#39;IUTAM est en ligne</h3><p>Le site officiel de l&#39;IUTAM est en ligne : découvrez les formations, les conditions d&#39;admission et les frais de scolarité.</p></article><!--/pre:actus--></div>
 </section>
 
 <section id="contact" class="rv">
@@ -269,20 +262,20 @@
     <button class="btn" type="submit">Envoyer le message</button>
     <p class="fm" id="f-msg" role="status" aria-live="polite"></p>
   </form>
-  <div class="nl-wrap">
-    <h3>Lettre d'information</h3>
-    <p>Recevez les dates d'inscription, les résultats et les nouvelles de l'IUTAM, une fois par mois. Désinscription possible à tout moment.</p>
-    <form id="nl" class="form nl" novalidate>
-      <div class="fr"><label for="n-email">Adresse e-mail</label><input id="n-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
-      <div class="fr hp" aria-hidden="true"><label for="n-company">Ne pas remplir ce champ<input id="n-company" name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
-      <button class="btn o" type="submit">S'inscrire</button>
-      <p class="fm" id="nl-msg" role="status" aria-live="polite"></p>
-    </form>
-  </div>
 </section>
 </main>
 
 <footer>
+  <div class="ft-nl">
+    <div class="ft-nl-t"><b>Lettre d'information</b><span>Recevez les dates d'inscription, les résultats et les nouvelles de l'IUTAM, une fois par mois. Désinscription possible à tout moment.</span></div>
+    <form id="nl" class="nl-inline" novalidate>
+      <label class="sr" for="n-email">Adresse e-mail</label>
+      <input id="n-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="Adresse e-mail" required>
+      <div class="hp" aria-hidden="true"><label for="n-company">Ne pas remplir ce champ<input id="n-company" name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit">S'inscrire</button>
+      <p class="fm" id="nl-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
   <p class="ft-c">© <span id="y"></span> IUTAM</p>
   <p class="ft-n">Institut Universitaire de Technologie et d'Agronomie de Mahajanga.</p>
   <p class="ft-l">Tous droits réservés · <a href="mentions-legales.html">Mentions légales</a></p>
@@ -292,6 +285,7 @@
 <script src="js/sections.js" defer></script>
 <script src="js/fenetres.js" defer></script>
 <script src="js/vues.js" defer></script>
+<script src="js/tabs.js" defer></script>
 <script src="js/forms.js" defer></script>
 <script src="js/search.js" defer></script>
 <script src="js/icons.js" defer></script>

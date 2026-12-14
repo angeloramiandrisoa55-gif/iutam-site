@@ -8,8 +8,8 @@
 
 /* ------------------------------------------------ espacement des sections */
 @media (max-width:640px){
-  #about,#direction,#vie,#debouches,#sites,#formations,#admission,#frais,#faq,#actus,#contact{padding-top:40px;padding-bottom:40px}
-  #formations .sub,#admission .sub{margin-bottom:18px}
+  #about,#direction,#vie,#sites,#formations,#frais,#actus,#contact{padding-top:40px;padding-bottom:40px}
+  #formations .sub{margin-bottom:18px}
 }
 
 /* ----------------------------------------- bloc Licence / Master, allégé */
@@ -137,16 +137,6 @@
   #contact .cc-a i{font-size:1.1rem}
 }
 
-/* ------------------------------------------------- carte FAQ, même gabarit */
-#faq .as-card{padding:16px;border-radius:var(--r);gap:14px}
-#faq .as-card-h{gap:12px}
-#faq .as-av{--ico:var(--ico)}
-#faq .as-card-h b{font-size:1.1rem}
-#faq .fq-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px}
-#faq .fq{border-radius:var(--r)}
-#faq .fq summary{padding:var(--row-pad)}
-#faq .fq-tab{padding:7px 14px;font-size:.9rem}
-
 @media (prefers-reduced-motion:reduce){
   .vue-in{animation:none}
   .frow,.drow,.fgo i{transition:none}
@@ -155,27 +145,27 @@
 
 
 /* ================================================== CONDITIONS D'ADMISSION */
-#admission h3.rv:not(#guides){font:700 1.05rem/1.3 Georgia,"Times New Roman",serif;margin:22px 0 8px;color:var(--fg)}
-#admission h3#adm-mas{margin-top:22px!important}
-#admission .tw{border:1px solid var(--bd);border-radius:var(--r);background:var(--card);overflow:hidden}
-#admission .t2{background:transparent;border-radius:0}
-#admission .t2 th{background:transparent;color:var(--pri);font:800 .68rem system-ui,sans-serif;letter-spacing:.14em;
+#panel-admission h3.rv:not(#guides){font:700 1.05rem/1.3 Georgia,"Times New Roman",serif;margin:22px 0 8px;color:var(--fg)}
+#panel-admission h3#adm-mas{margin-top:22px!important}
+#panel-admission .tw{border:1px solid var(--bd);border-radius:var(--r);background:var(--card);overflow:hidden}
+#panel-admission .t2{background:transparent;border-radius:0}
+#panel-admission .t2 th{background:transparent;color:var(--pri);font:800 .68rem system-ui,sans-serif;letter-spacing:.14em;
   text-transform:uppercase;border-bottom:2px solid var(--pri);padding:9px 14px}
-#admission .t2 td{padding:9px 14px;font-size:.93rem}
-#admission .t2 td:first-child{color:var(--pri);font-weight:700}
+#panel-admission .t2 td{padding:9px 14px;font-size:.93rem}
+#panel-admission .t2 td:first-child{color:var(--pri);font-weight:700}
 @media (max-width:640px){
-  #admission .t2 tr{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:0 12px;align-items:baseline;padding:0}
-  #admission .t2 tr:first-child{border-bottom:0}
-  #admission .t2 th,#admission .t2 td{display:block;width:auto;padding:9px 0 9px 14px;margin:0;border:0}
-  #admission .t2 th{padding-top:9px;padding-bottom:9px}
-  #admission .t2 th,#admission .t2 th:last-child{text-align:left!important}
-  #admission .t2 th:last-child{padding-left:0}
-  #admission .t2 td:last-child{padding:9px 14px 9px 0;font-size:.88rem;color:var(--fg)}
-  #admission .t2 tr:not(:first-child){border-top:1px solid var(--bd)}
+  #panel-admission .t2 tr{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:0 12px;align-items:baseline;padding:0}
+  #panel-admission .t2 tr:first-child{border-bottom:0}
+  #panel-admission .t2 th,#panel-admission .t2 td{display:block;width:auto;padding:9px 0 9px 14px;margin:0;border:0}
+  #panel-admission .t2 th{padding-top:9px;padding-bottom:9px}
+  #panel-admission .t2 th,#panel-admission .t2 th:last-child{text-align:left!important}
+  #panel-admission .t2 th:last-child{padding-left:0}
+  #panel-admission .t2 td:last-child{padding:9px 14px 9px 0;font-size:.88rem;color:var(--fg)}
+  #panel-admission .t2 tr:not(:first-child){border-top:1px solid var(--bd)}
 }
 
 /* ============================================================ DÉBOUCHÉS */
-#debouches .db-filter{margin-bottom:14px}
+#panel-debouches .db-filter{margin-bottom:14px}
 .db-lv.db-sg{text-transform:none;letter-spacing:0;font-size:.8rem;font-weight:500;line-height:1.35}
 .db-m{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:900px){
@@ -306,4 +296,63 @@ header:after{animation:none;height:2px;opacity:.85}
   .as{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}
   .as-fab{width:46px;height:46px}
   .as-fab .ic-i{width:22px;height:22px}
+}
+
+/* ==========================================================================
+   « Étudier à l'IUTAM » : onglets Formations | Admission | Débouchés
+   ========================================================================== */
+.tabs-nav{display:flex;gap:6px;max-width:520px;margin:0 auto 22px;padding:5px;border-radius:99px;
+  background:var(--hero);border:1px solid var(--bd)}
+.tab-btn{flex:1 1 0;min-width:0;min-height:44px;padding:0 10px;border:0;border-radius:99px;background:transparent;color:var(--fg);
+  font:700 .9rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer;white-space:nowrap;
+  transition:background .2s,color .2s,box-shadow .2s;scroll-margin-top:96px}
+.tab-btn:hover{background:var(--card)}
+.tab-btn.on,.tab-btn.on:hover{background:var(--pri);color:#fff;box-shadow:0 4px 12px #1b7a4340}
+.tab-btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tab-panel[hidden]{display:none}
+.tab-panel.tab-in{animation:tabIn .3s ease-out}
+@keyframes tabIn{from{transform:translateY(10px)}to{transform:none}}
+.tab-panel>.sub:first-child{margin-top:0}
+#panel-admission>h3:first-of-type,#panel-admission #adm-lic{margin-top:6px}
+#adm-lic,#adm-mas,#guides{scroll-margin-top:96px}
+@media (prefers-reduced-motion:reduce){.tab-panel.tab-in{animation:none}.tab-btn{transition:none}}
+
+/* ======================================== VIE ÉTUDIANTE : carrousel tactile (mobile) */
+@media (max-width:800px){
+  .gal{display:flex;gap:12px;height:auto;margin:0 -5vw 36px;padding:0 5vw 8px;overflow-x:auto;
+    scroll-snap-type:x mandatory;scroll-padding:0 5vw;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none}
+  .gal::-webkit-scrollbar{display:none}
+  .g,.g.a,.g.b,.g.c{flex:0 0 82%;height:230px;grid-column:auto;grid-row:auto;scroll-snap-align:center}
+  .gal:focus-visible{outline:3px solid var(--acc);outline-offset:-3px;border-radius:16px}
+}
+
+/* ================================================== DIRECTION : hiérarchie demandée */
+.portrait img{object-position:top center}
+.portrait figcaption{margin-top:-34px}
+.portrait figcaption .dir-nom{color:var(--pri)}
+.portrait figcaption .dir-fn{font-size:.82rem;font-weight:500;line-height:1.4;color:var(--mut)}
+@media (max-width:800px){.portrait figcaption{margin-top:-34px}#about{padding-bottom:16px}}
+
+/* ============================================ LETTRE D'INFORMATION : dans le pied de page */
+.ft-nl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;max-width:1080px;
+  margin:0 auto 18px;padding:0 0 16px;border-bottom:1px solid var(--bd);text-align:left}
+.ft-nl-t{flex:1 1 280px;display:grid;gap:2px;min-width:0}
+.ft-nl-t b{font:700 1rem Georgia,"Times New Roman",serif;color:var(--fg)}
+.ft-nl-t span{font-size:.78rem;line-height:1.4;color:var(--mut)}
+.nl-inline{position:relative;flex:1 1 340px;max-width:480px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.nl-inline input[type=email]{flex:1 1 170px;min-width:0;height:44px;padding:0 14px;border:1px solid var(--bd);border-radius:12px;
+  background:var(--card);color:var(--fg);font:inherit;font-size:.95rem}
+.nl-inline input[type=email]:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.nl-inline .btn{flex:0 0 auto;height:44px;margin:0;padding:0 20px;white-space:nowrap}
+.nl-inline .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.nl-inline .fm,.nl-inline .fe{flex:1 0 100%;order:5;margin:0;min-height:0;font-size:.82rem}
+
+/* ============================================================ DIVERS MOBILE */
+/* aucun titre ne passe sous le bouton flottant de l'assistant */
+@media (max-width:640px){
+  main section>h2,main section>h3,main .tab-panel>h3{padding-right:44px}
+}
+/* un seul bouton « S'inscrire » : celui du menu ne sert que sur petit écran */
+@media (min-width:561px){
+  header nav a.nav-cta,html[lang="mg"] header nav a.nav-cta{display:none!important}
 }
