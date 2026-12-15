@@ -50,6 +50,7 @@ b.querySelector('span').textContent=o?T.hide:T.show})})();
 // Photos en collage
 (function(){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);setTimeout(function(){x.target.classList.add('ok')},2200)}})},{threshold:.2});
 document.querySelectorAll('.col').forEach(function(c){io.observe(c)})})();
+var RV=(document.currentScript&&document.currentScript.src.split('?')[1])||'';
 // Logo 3D animé — initialisé après le premier affichage, pour ne pas
 // retarder le reste de la page (le logo statique reste visible en attendant)
 (function(){
@@ -57,9 +58,9 @@ var img=document.getElementById('lg'),cv=document.getElementById('c'),st=documen
 if(!img||!cv||!st)return;
 var lite=matchMedia('(max-width:820px)').matches||matchMedia('(pointer:coarse)').matches||(navigator.hardwareConcurrency||8)<=2||(navigator.deviceMemory||8)<=2||!!(navigator.connection&&navigator.connection.saveData);
 function init(){
-if(lite){st.classList.add('lite');return}
+if(lite||matchMedia('(prefers-reduced-motion:reduce)').matches){st.classList.add('lite');return}
 if(window.THREE){go();return}
-var s=document.createElement('script');s.src=(document.documentElement.dataset.root||'')+'js/vendor/three.min.js';s.onload=go;document.head.appendChild(s)
+var s=document.createElement('script');s.async=true;s.src=(document.documentElement.dataset.root||'')+'js/vendor/three.min.js'+(RV?'?'+RV:'');s.onload=go;document.head.appendChild(s)
 }
 function go(){
 try{
@@ -88,8 +89,8 @@ cv.addEventListener('click',function(){if(!reduce)spinT=(performance.now()-t0)/1
 function rs(){var w=st.clientWidth;R.setSize(w,w,false)}rs();addEventListener('resize',rs);
 new IntersectionObserver(function(a){vis=a[0].isIntersecting}).observe(st);
 function ease(x){return 1-Math.pow(1-x,3)}
-function loop(){requestAnimationFrame(loop);if(!vis||!ready||document.hidden)return;
-var t=(performance.now()-t0)/1000;U.t.value=t;
+var fr=0;function loop(){requestAnimationFrame(loop);if(!vis||!ready||document.hidden)return;
+var t=(performance.now()-t0)/1000;if(t>3&&(fr++&1))return;U.t.value=t;
 if(!reduce&&t>3.5&&t-spinT>9)spinT=t;
 var k=reduce?1:Math.min(t/2.6,1),e=ease(k);
 var sp=Math.min(Math.max((t-spinT)/1.4,0),1);if(sp>=1)sp=0;
@@ -105,8 +106,9 @@ loop();
 }catch(e){console.warn('3D indisponible',e)}
 }
 // On laisse la page se peindre avant de démarrer WebGL.
-if(document.readyState==='complete')setTimeout(init,120);
-else addEventListener('load',function(){setTimeout(init,120)});
+function later(){if(window.requestIdleCallback)requestIdleCallback(init,{timeout:2500});else setTimeout(init,600)}
+if(document.readyState==='complete')setTimeout(later,300);
+else addEventListener('load',function(){setTimeout(later,300)});
 })();
 
 // Données dynamiques : actualités et frais (fichiers du dossier data/, modifiables sans toucher au code)
@@ -329,4 +331,27 @@ window.addEventListener('resize',planifier);
 window.addEventListener('load',planifier);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(planifier);
 if('MutationObserver' in window)new MutationObserver(planifier).observe(st,{childList:true,subtree:true,characterData:true});
+})();
+
+// Assistant : chargé quand le navigateur est au repos (ou dès la première interaction),
+// pour ne pas ralentir l'affichage initial.
+(function(){
+var done=false,root=document.documentElement.dataset.root||'';
+function load(cb){
+if(window.IUTAMAssistant){cb&&cb();return}
+if(done){return}
+done=true;
+var s=document.createElement('script');s.async=true;s.src=root+'js/assistant.js'+(RV?'?'+RV:'');
+s.onload=function(){cb&&cb()};document.body.appendChild(s)
+}
+function idle(){if(window.requestIdleCallback)requestIdleCallback(function(){load()},{timeout:4000});else setTimeout(load,2500)}
+if(document.readyState==='complete')setTimeout(idle,400);
+else addEventListener('load',function(){setTimeout(idle,400)});
+['pointerdown','keydown','touchstart','scroll'].forEach(function(t){addEventListener(t,function f(){removeEventListener(t,f);load()},{passive:true,once:true})});
+// Un clic très rapide sur un bouton « assistant » avant le chargement n'est pas perdu.
+document.addEventListener('click',function(e){
+var b=e.target.closest&&e.target.closest('[data-assistant-open]');
+if(!b||window.IUTAMAssistant)return;
+e.preventDefault();load(function(){window.IUTAMAssistant&&window.IUTAMAssistant.open()})
+},true)
 })();
