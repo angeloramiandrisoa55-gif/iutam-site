@@ -95,10 +95,10 @@
     var n = split(tx(p, 'nom'));
     return '<a class="frow ' + (COLORS[p.id] || '') + '" href="#/formation/' + esc(p.id) + '">' +
       '<span class="fi" aria-hidden="true">' + (ICONS[p.id] || '🎓') + '</span> ' +
-      '<span class="ft"><b>' + esc(n.t) + '</b>' +
+      '<span class="ft"><b>' + esc(n.t) + '</b> ' +
       (n.s ? '<span class="fs">' + esc(n.s) + '</span>' : '') +
-      '<small>' + esc(condition(p, true)) + '</small></span> ' +
-      '<span class="fgo"><span class="fgo-t">' + esc(T.discover) + '</span><i aria-hidden="true">→</i></span>' +
+      ' <small>' + esc(condition(p, true)) + '</small></span> ' +
+      '<span class="fgo"><span class="fgo-t">' + esc(T.discover) + '</span><i aria-hidden="true">→</i></span> ' +
       '</a>';
   }
 
@@ -106,10 +106,10 @@
     var d = tx(g, 'duree');
     return '<a class="drow" href="#/demarche/' + esc(g.id) + '">' +
       '<span class="fi di" aria-hidden="true">' + esc(g.icone || '📌') + '</span> ' +
-      '<span class="ft"><b>' + esc(tx(g, 'titre')) + '</b>' +
-      '<span class="fs">' + esc(tx(g, 'resume')) + '</span>' +
+      '<span class="ft"><b>' + esc(tx(g, 'titre')) + '</b> ' +
+      '<span class="fs">' + esc(tx(g, 'resume')) + '</span> ' +
       (d ? '<span class="dl">' + esc(T.delai) + ' : ' + esc(d) + '</span>' : '') + '</span> ' +
-      '<span class="fgo"><span class="fgo-t">' + esc(T.open) + '</span><i aria-hidden="true">→</i></span>' +
+      '<span class="fgo"><span class="fgo-t">' + esc(T.open) + '</span><i aria-hidden="true">→</i></span> ' +
       '</a>';
   }
 
@@ -147,7 +147,7 @@
       : (ing ? data.f.mention_ingeniorat : data.f.mention_licence);
     var niveauNom = LANG === 'mg' ? (p.niveau_mg || tx(niv, 'nom')) : tx(niv, 'nom');
     var deb = (p.debouches || []).map(function (d) {
-      return '<li><b>' + esc(tx(d, 'metier')) + '</b>' +
+      return '<li><b>' + esc(tx(d, 'metier')) + '</b> ' +
         (tx(d, 'secteur') ? '<span>' + esc(tx(d, 'secteur')) + '</span>' : '') + '</li>';
     }).join('');
     var stages = (niv.stages || []).map(function (s) {
@@ -157,7 +157,7 @@
 
     var html =
       '<div class="vh ' + (COLORS[id] || '') + '">' +
-      '<span class="fi vi" aria-hidden="true">' + (ICONS[id] || '🎓') + '</span>' +
+      '<span class="fi vi" aria-hidden="true">' + (ICONS[id] || '🎓') + '</span> ' +
       '<div><p class="vk-k">' + esc(niveauNom) + (mention ? ' · ' + esc(mention) : '') + '</p>' +
       '<h1 id="vue-t">' + esc(n.t) + '</h1>' +
       (n.s ? '<p class="vsub">' + esc(n.s) + '</p>' : '') + '</div></div>' +
@@ -189,12 +189,12 @@
     }).join('');
     var d = tx(g, 'duree');
     var autres = gs.filter(function (x) { return x.id !== id; }).map(function (x) {
-      return '<a href="#/demarche/' + esc(x.id) + '"><span class="fi di" aria-hidden="true">' + esc(x.icone || '📌') + '</span>' +
+      return '<a href="#/demarche/' + esc(x.id) + '"><span class="fi di" aria-hidden="true">' + esc(x.icone || '📌') + '</span> ' +
         '<span>' + esc(tx(x, 'titre')) + '</span><i aria-hidden="true">→</i></a>';
     }).join('');
     var html =
       '<div class="vh vh-d">' +
-      '<span class="fi di vi" aria-hidden="true">' + esc(g.icone || '📌') + '</span>' +
+      '<span class="fi di vi" aria-hidden="true">' + esc(g.icone || '📌') + '</span> ' +
       '<div><p class="vk-k">' + esc(T.introD) + '</p><h1 id="vue-t">' + esc(tx(g, 'titre')) + '</h1>' +
       (d ? '<p class="vdl">' + esc(T.delai) + ' : ' + esc(d) + '</p>' : '') + '</div></div>' +
       '<p class="vlead">' + esc(tx(g, 'intro') || tx(g, 'resume')) + '</p>' +

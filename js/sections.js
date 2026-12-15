@@ -120,8 +120,8 @@
           ? p.metiers_mg.join(' · ')
           : metiers;
         var debDetail = (p.debouches || []).map(function (d) {
-          return '<li class="dm"><b>' + esc(text(d, 'metier')) + '</b>' +
-            '<span class="ds">' + esc(text(d, 'secteur')) + '</span>' +
+          return '<li class="dm"><b>' + esc(text(d, 'metier')) + '</b> ' +
+            '<span class="ds">' + esc(text(d, 'secteur')) + '</span> ' +
             (text(d, 'detail') ? '<span class="dd">' + esc(text(d, 'detail')) + '</span>' : '') +
             '</li>';
         }).join('');
@@ -140,17 +140,17 @@
         return '<details class="db-row" style="--i:' + i + '">' +
           '<summary>' +
           '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span> ' +
-          '<span class="db-t"><b>' + esc(nomCourt.t) + '</b>' +
+          '<span class="db-t"><b>' + esc(nomCourt.t) + '</b> ' +
           (nomCourt.s ? '<span class="db-lv db-sg">' + esc(nomCourt.s) + '</span>' : '') +
           '<span class="db-lv">' + esc((LANG === 'mg' && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span> ' +
           '<span class="db-m">' + esc(metiersLigne) + '</span> ' +
           '<span class="db-d">' + esc(text(p, 'duree')) + '</span> ' +
-          '<span class="db-x" aria-hidden="true">+</span>' +
+          '<span class="db-x" aria-hidden="true">+</span> ' +
           '</summary>' +
           '<div class="db-body">' +
           '<p class="db-cond">' +
           '<span><b>' + esc(p.niveau === 'ingeniorat' ? T.diplome : T.bac) + '</b> ' + esc(text(p, 'bac')) + '</span> ' +
-          '<span><b>' + esc(T.duree) + '</b> ' + esc(text(p, 'duree')) + '</span>' +
+          '<span><b>' + esc(T.duree) + '</b> ' + esc(text(p, 'duree')) + '</span> ' +
           '</p>' +
           '<div class="db-cols">' +
           (obj ? '<div><h5>' + esc(T.objectifs) + '</h5><ul class="dbl">' + obj + '</ul></div>' : '') +
@@ -196,11 +196,11 @@
         var pieces = piecesSrc.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
         return '<details class="card nw gd" style="--i:' + i + '">' +
           '<summary class="gd-sum">' +
-          '<span class="ic">' + esc(g.icone || '📌') + '</span>' +
-          '<span class="gd-t"><b>' + esc(text(g, 'titre')) + '</b>' +
-          '<span>' + esc(text(g, 'resume')) + '</span></span>' +
+          '<span class="ic">' + esc(g.icone || '📌') + '</span> ' +
+          '<span class="gd-t"><b>' + esc(text(g, 'titre')) + '</b> ' +
+          '<span>' + esc(text(g, 'resume')) + '</span></span> ' +
           (text(g, 'duree') ? '<span class="chip">' + (T.delai ? esc(T.delai) + ' : ' : '') + esc(text(g, 'duree')) + '</span>' : '') +
-          '<span class="fold-i" aria-hidden="true">+</span>' +
+          '<span class="fold-i" aria-hidden="true">+</span> ' +
           '</summary>' +
           '<div class="gd-body">' +
           '<h4>' + esc(T.etapes) + '</h4><ol class="gdl">' + steps + '</ol>' +
@@ -231,7 +231,7 @@
           total++;
           var id = 'faq-' + g.id + '-' + qi;
           return '<details class="fq" id="' + id + '"><summary>' +
-            '<span class="fq-q">' + esc(text(q, 'q')) + '</span>' +
+            '<span class="fq-q">' + esc(text(q, 'q')) + '</span> ' +
             '<span class="fq-i" aria-hidden="true">+</span></summary>' +
             '<div class="fq-a"><p>' + esc(text(q, 'r')) + '</p></div></details>';
         }).join('');

@@ -78,9 +78,9 @@ function make(lang) {
       const n = split(tx(p, 'nom'));
       return '<a class="frow ' + (COLORS[p.id] || '') + '" href="#/formation/' + esc(p.id) + '">' +
         '<span class="fi" aria-hidden="true">' + (ICONS[p.id] || '🎓') + '</span> ' +
-        '<span class="ft"><b>' + esc(n.t) + '</b>' +
+        '<span class="ft"><b>' + esc(n.t) + '</b> ' +
         (n.s ? '<span class="fs">' + esc(n.s) + '</span>' : '') +
-        '<small>' + esc(condition(p)) + '</small></span> ' +
+        ' <small>' + esc(condition(p)) + '</small></span> ' +
         '<span class="fgo"><span class="fgo-t">' + esc(T.discover) + '</span><i aria-hidden="true">→</i></span></a>';
     }).join('');
   }
@@ -91,8 +91,8 @@ function make(lang) {
       const d = tx(g, 'duree');
       return '<a class="drow" href="#/demarche/' + esc(g.id) + '">' +
         '<span class="fi di" aria-hidden="true">' + esc(g.icone || '📌') + '</span> ' +
-        '<span class="ft"><b>' + esc(tx(g, 'titre')) + '</b>' +
-        '<span class="fs">' + esc(tx(g, 'resume')) + '</span>' +
+        '<span class="ft"><b>' + esc(tx(g, 'titre')) + '</b> ' +
+        '<span class="fs">' + esc(tx(g, 'resume')) + '</span> ' +
         (d ? '<span class="dl">' + esc(T.delai) + ' : ' + esc(d) + '</span>' : '') + '</span> ' +
         '<span class="fgo"><span class="fgo-t">' + esc(T.open) + '</span><i aria-hidden="true">→</i></span></a>';
     }).join('');
@@ -106,7 +106,7 @@ function make(lang) {
       const metiers = (p.debouches || []).map(d => tx(d, 'metier')).join(' · ');
       const metiersLigne = (MG && p.metiers_mg && p.metiers_mg.length) ? p.metiers_mg.join(' · ') : metiers;
       const debDetail = (p.debouches || []).map(d =>
-        '<li class="dm"><b>' + esc(tx(d, 'metier')) + '</b><span class="ds">' + esc(tx(d, 'secteur')) + '</span>' +
+        '<li class="dm"><b>' + esc(tx(d, 'metier')) + '</b><span class="ds">' + esc(tx(d, 'secteur')) + '</span> ' +
         (tx(d, 'detail') ? '<span class="dd">' + esc(tx(d, 'detail')) + '</span>' : '') + '</li>').join('');
       const liste = (fr, mg) => ((MG && mg && mg.length) ? mg : (fr || [])).map(x => '<li>' + esc(typeof x === 'string' ? x : tx(x, 'fr')) + '</li>').join('');
       const obj = liste(p.objectifs, p.objectifs_mg);
@@ -116,7 +116,7 @@ function make(lang) {
       const mention = p.niveau === 'ingeniorat' ? T.mentionMas : T.mentionLic;
       return '<details class="db-row" style="--i:' + i + '"><summary>' +
         '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span> ' +
-        '<span class="db-t"><b>' + esc(n.t) + '</b>' +
+        '<span class="db-t"><b>' + esc(n.t) + '</b> ' +
         (n.s ? '<span class="db-lv db-sg">' + esc(n.s) + '</span>' : '') +
         '<span class="db-lv">' + esc((MG && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span> ' +
         '<span class="db-m">' + esc(metiersLigne) + '</span> ' +
