@@ -21,17 +21,17 @@
         {
           "niveau": "L1",
           "titre": "Stage d'imprégnation",
-          "titre_mg": "Fanatramana famarihana"
+          "titre_mg": "Fanazaran-tena fampahafantarana"
         },
         {
           "niveau": "L2",
           "titre": "Stage ouvrier",
-          "titre_mg": "Fanatramana mpiasa"
+          "titre_mg": "Fanazaran-tena arak'asa"
         },
         {
           "niveau": "L3",
           "titre": "Stage de mémoire de Licence",
-          "titre_mg": "Fanatramana fianatra momba ny Tetik'asa Famaranana"
+          "titre_mg": "Fanazaran-tena momba ny tetik'asa famaranana"
         }
       ],
       "duree_mg": "3 ans"
@@ -53,7 +53,7 @@
         {
           "niveau": "M2",
           "titre": "Stage de mémoire d'ingéniorat",
-          "titre_mg": "Fanatramana fianatra momba ny Tetik'asa Famaranana"
+          "titre_mg": "Fanazaran-tena momba ny tetik'asa famaranana"
         }
       ],
       "duree_mg": "2 ans"
