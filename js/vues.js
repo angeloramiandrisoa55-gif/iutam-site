@@ -34,7 +34,7 @@
       discover: 'Hijery ny lalam-piofanana', open: 'Sokafy',
       delai: 'Fotoana ilaina', bac: 'Bakalorea :', licReq: 'Laisansa takiana :',
       duree: 'Faharetana', mention: 'Taranja', diplome: 'Diplaoma', selection: 'Safidy',
-      objectifs: "Tanjon'ny fanofanana", competences: 'Fahaizana', debouches: "Fahafahana eo amin'ny sehatry ny asa",
+      objectifs: "Tanjon'ny fanofanana", competences: 'Fahaizana', debouches: "Fahafahana arak'asa",
       poursuite: 'Fanohizana ny fianarana', stages: "Fiofanana eny amin'ny toeram-piasana",
       admission: 'Fepetra fidirana', frais: "Jereo ny saram-pianarana",
       etapes: 'Dingana', pieces: 'Antontan-taratasy ilaina', contact: "Mifandraisa amin'ny Sekreteria",

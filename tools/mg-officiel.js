@@ -12,7 +12,7 @@ const d = JSON.parse(fs.readFileSync(mgPath, 'utf8'));
 
 const P = [
   // --- en-tête, navigation -----------------------------------------------------
-  ["L'Institut", "Ny Ivon-toeram-pampianarana"],
+  ["L'Institut", "Ny Ivontoeram-pampianarana"],
   ["Formations", "Lalam-piofanana"],
   ["Débouchés", "Sehatra arak'asa sy fahafahana miasa"],
   ["FAQ", "Fanontaniana apetraka matetika"],
@@ -27,7 +27,7 @@ const P = [
   ["Le savoir-faire au service du ", "Ny fahaiza-manao ho fanompoana ny "],
   ["<span>développement durable</span>", "<span>fampandrosoana maharitra</span>"],
   ["Institut Universitaire de Technologie et d'Agronomie de Mahajanga : une formation professionnelle en Sciences Agronomiques, de la Licence Pro à l'Ingéniorat (grade de Master).",
-   "Institiota Oniversitera momba ny Teknolojia sy ny Agronomia ao Mahajanga: fanofanana arak'asa eo amin'ny sehatry ny siansa momba ny fambolena, manomboka amin'ny Laisansa Matihanina ka hatramin'ny Injeniera amin'ny ambaratonga Mastera."],
+   "Institiota Oniversitera momba ny Teknolojia sy ny Agronomia ao Mahajanga: fanofanana matihanina amin'ny Siansa Agronomika, manomboka amin'ny Laisansa Matihanina ka hatramin'ny Injeniera amin'ny ambaratonga Mastera."],
   ["Logo de l'IUTAM", "Famantarana (logo) ny IUTAM"],
   ["Logo IUTAM animé en 3D", "Famantarana (logo) ny IUTAM mihetsika amin'ny endrika 3D"],
   ["Nos formations", "Jereo ny fanofanana"],
@@ -36,13 +36,13 @@ const P = [
 
   // --- section « L'Institut » ----------------------------------------------------
   ["Établissement à vocation professionnelle dans le domaine des Sciences de l'Ingénieur (Sciences Agronomiques), suivant le système L.M.D. et délivrant la Licence Professionnelle et l'Ingéniorat.",
-   "Sekoly ambony mifantoka amin'ny fanofanana arak'asa eo amin'ny sehatry ny siansa momba ny fambolena sy ny fiompiana, ao anatin'ny rafitra LMD (Laisansa–Mastera–Doktora). Manolotra fanofanana mitondra mankany amin'ny diplaoma Laisansa Matihanina sy ny diplaoma Injeniera amin'ny ambaratonga Mastera izy."],
+   "Sekoly ambony mifantoka amin'ny fanofanana arak'asa eo amin'ny sehatry ny siansa momba ny fambolena sy ny fiompiana, ao anatin'ny rafitra LMD (Laisansa–Mastera–Doktora). Manolotra fiofanana mitondra mankany amin'ny diplaoma Laisansa Matihanina sy ny diplaoma Injeniera amin'ny ambaratonga Mastera izy."],
   ["Ingéniorat (Master)", "Diplaoma Injeniera amin'ny ambaratonga Mastera"],
   ["Bac + 3 requis", "Bakalorea + 5"],
   ["Parcours", "Lalam-piofanana 6"],
   ["4 : Niveau Licence", "4 : Laisansa"],
   ["2 : Niveau Master", "2 : Mastera"],
-  ["Activités en vitrine", "Hetsika aseho ao amin'ny toeram-pampirantiana"],
+  ["Activités en vitrine", "Hetsika aseho ao amin'ny toerana fampirantiana"],
   ["Les 6 parcours selon le système L.M.D.", "Lalam-piofanana enina ao anatin'ny rafitra LMD"],
   ["Licence Professionnelle", "LAISANSA MATIHANINA"],
   ["L1 · L2 · L3", "L1 – L2 – L3"],
@@ -57,10 +57,10 @@ const P = [
   ["Nos atouts", "NY TOMBONTSOA ATO AMIN'NY IUTAM"],
   ["Laboratoires et terrains de pratiques", "Laboratoara sy toeram-pampiharana"],
   ["Familiarisation des étudiants avec le monde professionnel.",
-   "Manomana ny mpianatra hiatrika ny tontolon'ny asa sy ny fomba fiasa arak'asa."],
-  ["Vitrine de démonstration", "Toeram-pampirantiana"],
+   "Mampahafantatra ny mpianatra ny tontolon'ny asa sy ny fomba fiasa arak'asa."],
+  ["Vitrine de démonstration", "Toerana fampirantiana"],
   ["Une vingtaine d'activités présentées aux étudiants et aux visiteurs.",
-   "Hetsika sy santionany 20 eo ho eo no aseho amin'ny mpianatra sy ny mpitsidika."],
+   "Hetsika sy santionany manodidina ny roapolo no aseho amin'ny mpianatra sy ny mpitsidika."],
   ["Ferme école", "Toeram-pambolena fampiharana"],
   ["Recherche et production, au cœur de la formation pratique.",
    "Toerana anaovana fikarohana sy famokarana, izay ivon'ny fampianarana mifototra amin'ny fampiharana."],
@@ -71,17 +71,20 @@ const P = [
   // --- direction ---------------------------------------------------------------
   ["Dr RAMILAVONJY Ramiandrisoa Benjamin Christian, Directeur de l'IUTAM", "Dr RAMILAVONJY Ramiandrisoa Benjamin Christian, Talen'ny IUTAM"],
   ["La Direction", "NY FITARIHANA"],
+  ["Mot du Directeur", "Hafatry ny Tale"],
+  ["Directeur de l'Institut", "Talen'ny Ivontoeram-pampianarana"],
+  ["L'IUTAM s'engage à offrir une formation de qualité, alliant savoir théorique, compétences pratiques et innovation, afin de préparer des professionnels capables de relever les défis du développement durable. Ensemble, faisons de l'excellence, de la rigueur et de l'engagement les fondements de notre réussite.", "Ny IUTAM dia manolo-tena amin'ny fanomezana fampianarana manara-penitra, izay mampifandray ny fahalalana ara-teôria, ny fahaiza-manao azo ampiharina ary ny fanavaozana, mba hanomanana ireo matihanina havanana sy vonona hiatrika ireo fanamby ateraky ny fampandrosoana lovainjafy. Koa aoka ny fahalavorariana, ny fahamatorana ary ny fandraisana andraikitra no ho fototra iorenan'ny fahombiazantsika iombonana."],
   ["Photos de la vie étudiante", "Sary momba ny fiainan'ny mpianatra"],
   ["Étudier à l'IUTAM", "Mianatra ao amin'ny IUTAM"],
-  ["Parcours LMD, conditions d'accès et perspectives de carrière.", "Lalam-piofanana LMD, fepetra fidirana ary fahafahana eo amin'ny sehatry ny asa."],
-  ["Directeur de l'Institut · Maître de Conférences HDR (Université de Mahajanga)", "Talen'ny Ivon-toeram-pampianarana · Maître de Conférences HDR (Anjerimanontolon'i Mahajanga)"],
+  ["Parcours LMD, conditions d'accès et perspectives de carrière.", "Lalam-piofanana LMD, fepetra fidirana ary fahafahana arak'asa."],
+  ["Directeur de l'Institut · Maître de Conférences HDR (Université de Mahajanga)", "Talen'ny Ivontoeram-pampianarana · Maître de Conférences HDR (Anjerimanontolon'i Mahajanga)"],
   ["Dr RAMILAVONJY Ramiandrisoa Benjamin Christian", "Dr RAMILAVONJY Ramiandrisoa Benjamin Christian"],
   ["Institut Universitaire de Technologie et d'Agronomie de Mahajanga",
-   "Ivon-toeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia ao Mahajanga."],
+   "Ivontoeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia ao Mahajanga."],
   ["L'IUTAM, votre passerelle vers les métiers de l'agronomie et de l'environnement",
    "IUTAM: lalana mankany amin'ny asa eo amin'ny sehatry ny agronomia sy ny tontolo iainana"],
   ["Situé à Mahajanga, l'Institut Universitaire de Technologie et d'Agronomie est rattaché à l'Université de Mahajanga. Établissement à vocation professionnelle, il forme des techniciens et des ingénieurs en Sciences Agronomiques, de la Licence Professionnelle à l'Ingéniorat.",
-   "Ao Mahajanga no misy ny Ivon-toeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia (IUTAM), izay mifandray amin'ny Anjerimanontolon'i Mahajanga. Sekoly ambony mifantoka amin'ny fanofanana arak'asa izy, ka manofana teknisianina sy injeniera eo amin'ny sehatry ny siansa momba ny fambolena sy ny fiompiana, manomboka amin'ny Laisansa Matihanina ka hatramin'ny diplaoma Injeniera amin'ny ambaratonga Mastera."],
+   "Ao Mahajanga no misy ny Ivontoeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia (IUTAM), izay mifandray amin'ny Anjerimanontolon'i Mahajanga. Sekoly ambony mifantoka amin'ny fanofanana arak'asa izy, ka manofana teknisianina sy injeniera eo amin'ny sehatry ny siansa momba ny fambolena sy ny fiompiana, manomboka amin'ny Laisansa Matihanina ka hatramin'ny diplaoma Injeniera amin'ny ambaratonga Mastera."],
 
   // --- vie étudiante -----------------------------------------------------------
   ["Vie étudiante", "FIAINAN'NY MPIANATRA"],
@@ -89,7 +92,7 @@ const P = [
    "Tsy ao an-dakilasy ihany no ianarana: fampiharana, fifanakalozana ary fahombiazana."],
   ["Vie Étudiante Dynamique&nbsp;:", "Fiainan'ny mpianatra mavitrika"],
   ["L'expérience à l'IUTAM va au-delà des salles de classe. Des travaux pratiques aux stages en milieu professionnel, notre institut est un terrain fertile pour cultiver des passions, tisser des liens et construire un avenir au service du développement durable.",
-   "Tsy voafetra ao an-dakilasy ny traikefa iainan'ny mpianatra ao amin'ny IUTAM. Manomboka amin'ny asa fampiharana ka hatramin'ny fiofanana anaty toeram-piasana, ny ivon-toeram-pampianarana dia manome tontolo iray ahafahan'ny mpianatra mampivelatra ny fahaizany, manamafy ny fifandraisana ary manomana hoavy mifanaraka amin'ny fampandrosoana maharitra."],
+   "Tsy voafetra ao an-dakilasy ny traikefa iainan'ny mpianatra ao amin'ny IUTAM. Manomboka amin'ny asa fampiharana ka hatramin'ny fiofanana anaty toeram-piasana, ny ivontoeram-pampianarana dia manome tontolo iray ahafahan'ny mpianatra mampivelatra ny fahaizany, manamafy ny fifandraisana ary manomana hoavy mifanaraka amin'ny fampandrosoana maharitra."],
   ["🌱 Pratique et terrain", "Fampiharana sy toeram-pampiharana"],
   ["Des cérémonies qui récompensent l'effort :", "Lanonana fankalazana ny fahombiazana"],
   ["La remise des diplômes réunit étudiants, familles et enseignants autour d'un même moment : celui de la réussite. Licence Professionnelle ou Ingéniorat au grade de Master, votre parcours mène à un diplôme.",
@@ -97,7 +100,7 @@ const P = [
   ["🎓 Licence Pro · Ingéniorat", "Laisansa Matihanina · Diplaoma Injeniera amin'ny ambaratonga Mastera"],
   ["Laboratoires et terrains de pratiques :", "Laboratoara sy toeram-pampiharana"],
   ["Familiarisation des étudiants avec le monde professionnel. Microscopes, travaux pratiques, vitrine d'activités et ferme école : à l'IUTAM, la théorie se vérifie toujours sur le terrain.",
-   "Manomana ny mpianatra hiatrika ny tontolon'ny asa arak'asa. Mikraoskaopy, asa fampiharana, toeram-pampirantiana ary toeram-pambolena fampiharana: ao amin'ny IUTAM, ampifandraisina amin'ny fampiharana eny an-kianja ny fahalalana ara-teôria."],
+   "Mampahafantatra ny mpianatra ny tontolon'ny asa arak'asa. Mikraoskaopy, asa fampiharana, toerana fampirantiana ary toeram-pambolena fampiharana: ao amin'ny IUTAM, ampifandraisina amin'ny fampiharana eny an-kianja ny fahalalana ara-teôria."],
   ["Étudiants en blouse blanche devant les microscopes du laboratoire",
    "Mpianatra manao akanjo fotsy eo anoloan'ny mikraoskaopy ao amin'ny laboratoara"],
   ["🔬 Laboratoire", "Laboratoara"],
@@ -105,7 +108,7 @@ const P = [
   ["🐟 Terrain", "Toeram-pampiharana"],
   ["Pêche et Aquaculture", "Jono sy Fiompiana anaty rano"],
   ["🧪 Séance pratique", "Fotoam-pampiharana"],
-  ["Observer, décrire, classer", "Fandinihana sy famantarana ary fanasokajiana"],
+  ["Observer, décrire, classer", "Fandinihana, famaritana ary fanasokajiana"],
   ["Rejoignez l'IUTAM", "MIARAHA AMIN'NY IUTAM"],
   ["Le savoir-faire au service du développement durable", "Ny fahaiza-manao ho fanompoana ny fampandrosoana maharitra."],
   ["Découvrir l'admission", "Fantaro ny fepetra fidirana"],
@@ -157,7 +160,7 @@ const P = [
   ["Filtrer les débouchés par formation", "Sivana ireo fivoahana amin'ny asa araka ny fanofanana"],
   ["Votre insertion professionnelle", "FANOMANANA NY FIDIRANA AMIN'NY ASA"],
   ["Le service d'orientation du secrétariat vous accompagne dans la recherche de stage, la rédaction de votre CV et vos candidatures.",
-   "Manampy ny mpianatra amin'ny fitadiavana toeram-piofanana anaty toeram-piasana, ny fanomanana ny tantaram-piainana arak'asa (CV) ary ny fangatahana asa ny sampana mpanolo-tsaina ao amin'ny sekreteria."],
+   "Manampy ny mpianatra amin'ny fitadiavana toeram-piofanana anaty toeram-piasana, ny fanomanana ny fandaharam-piainana arak'asa (CV) ary ny fangatahana asa ny sampana mpanolo-tsaina ao amin'ny sekreteria."],
   ["Parler à l'orientation", "Mifandraisa amin'ny sampana mpanolo-tsaina →"],
 
   // --- admission --------------------------------------------------------------
@@ -228,7 +231,7 @@ const P = [
 
   // --- pied de page -----------------------------------------------------------
   ["© <span id=\"y\"></span> IUTAM – Institut Universitaire de Technologie et d'Agronomie de Mahajanga. Tous droits réservés. · ",
-   "© <span id=\"y\"></span> IUTAM – Ivon-toeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia ao Mahajanga. Zo rehetra voatokana. · "],
+   "© <span id=\"y\"></span> IUTAM – Ivontoeram-pampianarana eny amin'ny Anjerimanontolo momba ny Teknolojia sy ny Agronomia ao Mahajanga. Zo rehetra voatokana. · "],
   ["Mentions légales", "Fampahafantarana ara-dalàna"]
 ];
 

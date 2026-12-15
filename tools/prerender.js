@@ -36,7 +36,7 @@ const TXT = {
   mg: {
     discover: 'Hijery ny lalam-piofanana', open: 'Sokafy', delai: 'Fotoana ilaina', bac: 'Bakalorea :', licReq: 'Laisansa takiana :',
     metiers: 'Asa', objectifs: "Tanjon'ny fanofanana", competences: 'Fahaizana',
-    master: "Injenieran'ny Mastera", licence: 'Laisansa',
+    master: "Injenioran'ny Mastera", licence: 'Laisansa',
     mentionLic: 'Biolojia Ampiharina', mentionMas: 'Agro-biodiversita sy Tontolo iainana',
     bacLong: 'Bakalorea :', diplome: 'Diplaoma takiana :', duree: 'Faharetana :',
     more: 'Hamaky bebe kokoa', emptyNews: "Tsy mbola misy vaovao amin'izao fotoana izao.",
