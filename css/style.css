@@ -892,3 +892,4 @@ header{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradi
 @media (max-width:640px){.utop-sub,.utop-links a:not(.utop-ext){display:none}.utop-in{padding:5px 4vw}.utop-name{font-size:.82rem}}
 @media (max-width:360px){.utop-ext{font-size:.75rem;padding:5px 8px}}
 .utop-ext{white-space:nowrap}.utop-name{overflow:hidden;text-overflow:ellipsis}@media (max-width:640px){.utop-ext{font-size:.76rem;padding:5px 8px}}
+.cc-logo{background:#fff;border:1px solid var(--bd);overflow:hidden}.cc-logo img{width:38px;height:38px;object-fit:contain;display:block}.cc-i:hover .cc-logo,.cc-i:focus-visible .cc-logo{background:#fff}
