@@ -368,3 +368,39 @@ header:after{animation:none;height:2px;opacity:.85}
 .mot-nom{font-weight:700;color:var(--pri)}
 .mot-nom:before{content:"— "}
 @media (max-width:640px){.mot{padding:14px 14px 12px 16px}.mot blockquote{font-size:.97rem}}
+
+/* ==========================================================================
+   PERFORMANCE : plus aucune animation qui force un repeint à chaque image
+   (cause des images perdues relevées dans DevTools, en continu après le chargement)
+   Seules `transform` et `opacity` sont animées en boucle : le navigateur les traite
+   sur le processeur graphique, sans repasser par le thread principal.
+   ========================================================================== */
+
+/* 1. Éclat du mot « IUTAM » (en-tête) : animait background-position, en boucle infinie.
+      Un seul passage au chargement ; le dégradé est périodique (-200 % = une période complète),
+      donc l'état final est identique à l'état de départ : rien ne change à l'œil. */
+.brand-txt b{animation-iteration-count:1}
+
+/* 2. Brillance de la bannière « Rejoignez l'IUTAM » : animait background-position (2 pseudo-éléments).
+      Même bande lumineuse, même parcours et même rythme (5 s, pause aux extrémités), mais déplacée
+      avec transform. */
+.pub:after,.pub.auto:before{inset:0 auto 0 0;width:52%;background:linear-gradient(115deg,transparent 0,#ffffff40 50%,transparent 100%);
+  transform:translateX(-354%);animation:sweepT 5s ease-in-out infinite;will-change:transform}
+.pub.auto:before{width:62%;background:linear-gradient(115deg,transparent 0,#ffffff2e 50%,transparent 100%);
+  transform:translateX(-300%);animation-name:sweepU}
+@keyframes sweepT{0%,30%{transform:translateX(-354%)}80%,100%{transform:translateX(446%)}}
+@keyframes sweepU{0%,30%{transform:translateX(-300%)}80%,100%{transform:translateX(386%)}}
+@media (prefers-reduced-motion:reduce){.pub:after,.pub.auto:before{animation:none;will-change:auto}}
+
+/* 3. Animations en boucle : en pause quand leur zone n'est pas à l'écran (js/perf.js) */
+.anim-off,.anim-off *,.anim-off::before,.anim-off::after,.anim-off *::before,.anim-off *::after{animation-play-state:paused!important}
+
+/* 4. Grands halos d'ambiance (fond) : ils dérivent pendant environ une minute, puis se stabilisent.
+      Les garder en mouvement perpétuel oblige le navigateur à recomposer de grandes surfaces floutées,
+      sous l'en-tête translucide, à chaque image, même quand la page est immobile. */
+.bg i{animation-iteration-count:2}
+
+/* 5. Barre de progression de la bannière : animait `width` (mise en page à chaque image pendant 6,5 s,
+      en boucle tant que la bannière est visible). Même effet avec transform (processeur graphique). */
+.pub-bar{width:100%;transform:scaleX(0);transform-origin:left center}
+@keyframes pubbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}

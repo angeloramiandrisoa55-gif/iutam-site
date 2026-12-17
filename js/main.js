@@ -37,9 +37,14 @@ x.target.querySelectorAll('b').forEach(function(b){var m=b.textContent.match(/^(
 document.querySelectorAll('.stats').forEach(function(el){cio.observe(el)});
 // barre de progression + parallaxe
 var pg=document.getElementById('pg'),hc=document.querySelector('.hc'),hero=document.getElementById('hero'),tk=false;
-function onS(){tk=false;var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;pg.style.transform='scaleX('+(h>0?y/h:0)+')';
+// Hauteurs lues hors du défilement (au chargement, au redimensionnement, quand la page change de taille) :
+// les relire à chaque image de défilement après avoir écrit un style force un recalcul complet.
+var hh=0,sh=0;function mz(){hh=hero.offsetHeight;sh=document.documentElement.scrollHeight-innerHeight}
+mz();addEventListener('resize',mz);addEventListener('load',mz);
+if(window.ResizeObserver)new ResizeObserver(mz).observe(document.body);
+function onS(){tk=false;var y=scrollY;pg.style.transform='scaleX('+(sh>0?y/sh:0)+')';
 if(reduce)return;
-if(y<hero.offsetHeight){hc.style.transform='translateY('+(y*.14)+'px)';hc.style.opacity=Math.max(1-y/(hero.offsetHeight*.9),0);hc.style.visibility='visible'}
+if(y<hh){hc.style.transform='translateY('+(y*.14)+'px)';hc.style.opacity=Math.max(1-y/(hh*.9),0);hc.style.visibility='visible'}
 else{hc.style.opacity=0;hc.style.visibility='hidden'}}
 addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
 })();
@@ -83,10 +88,16 @@ var N=110,p=new Float32Array(N*3);for(var i=0;i<N;i++){p[i*3]=(Math.random()-.5)
 var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(p,3));
 var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xf0b93a,size:.035,transparent:true,opacity:.7}));S.add(pts);
 var mx=0,my=0,vis=true,t0=performance.now(),spin=0,spinT=-9;
-st.addEventListener('pointermove',function(e){var r=st.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5});
+// Mesures lues UNE fois (au démarrage, au redimensionnement, au défilement) et non à chaque image :
+// lire scrollY, clientWidth ou getBoundingClientRect dans la boucle de rendu force le navigateur à
+// recalculer style et mise en page de toute la page, 30 à 60 fois par seconde (« redistribution forcée »).
+var sy=scrollY,rc={l:0,t:0,w:1,h:1,d:0};function ur(){var r=st.getBoundingClientRect();rc.l=r.left;rc.t=r.top;rc.w=r.width||1;rc.h=r.height||1;rc.d=r.top+scrollY}ur();
+addEventListener('scroll',function(){sy=scrollY;rc.t=rc.d-sy},{passive:true});   // pas de lecture de mise en page au défilement
+st.addEventListener('pointermove',function(e){mx=(e.clientX-rc.l)/rc.w-.5;my=(e.clientY-rc.t)/rc.h-.5});
 addEventListener('pointermove',function(e){if(e.target!==cv){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});
 cv.addEventListener('click',function(){if(!reduce)spinT=(performance.now()-t0)/1000});
-function rs(){var w=st.clientWidth;R.setSize(w,w,false)}rs();addEventListener('resize',rs);
+var cw=0;function rs(){var w=st.clientWidth;if(w&&w!==cw){cw=w;R.setSize(w,w,false)}ur()}rs();
+if(window.ResizeObserver)new ResizeObserver(rs).observe(st);else addEventListener('resize',rs);
 new IntersectionObserver(function(a){vis=a[0].isIntersecting}).observe(st);
 function ease(x){return 1-Math.pow(1-x,3)}
 var fr=0;function loop(){requestAnimationFrame(loop);if(!vis||!ready||document.hidden)return;
@@ -96,7 +107,7 @@ var k=reduce?1:Math.min(t/2.6,1),e=ease(k);
 var sp=Math.min(Math.max((t-spinT)/1.4,0),1);if(sp>=1)sp=0;
 var flip=spinT>0&&(t-spinT)<1.4?ease(sp)*Math.PI*2:0;
 G.scale.setScalar(.25+.75*e);
-G.rotation.y=(1-e)*Math.PI*5+flip+(mx*.7-0)*.6+(reduce?0:scrollY*.006);
+G.rotation.y=(1-e)*Math.PI*5+flip+(mx*.7-0)*.6+(reduce?0:sy*.006);
 G.rotation.x=my*.5;
 G.position.y=reduce?0:Math.sin(t*1.4)*.12;
 if(!reduce){pts.rotation.y=t*.08}

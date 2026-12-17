@@ -268,7 +268,14 @@
       if (target) {
         var hd = document.querySelector('body > header');
         var off = (hd ? hd.offsetHeight : 0) + 8;
-        window.scrollTo(0, Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - off));
+        // Défilement instantané (« instant » ignore le scroll-behavior: smooth du site) : un long trajet animé
+        // se terminerait au mauvais endroit, car la page change de hauteur pendant le défilement
+        // (images, apparition des blocs). Un second ajustement corrige l'écart éventuel.
+        var aller = function () {
+          window.scrollTo({ top: Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - off), left: 0, behavior: 'instant' });
+        };
+        aller();
+        setTimeout(function () { if (Math.abs(target.getBoundingClientRect().top - off) > 24) aller(); }, 350);
       }
     } else if (t && t.focus && document.contains(t)) {
       t.focus({ preventScroll: true });
