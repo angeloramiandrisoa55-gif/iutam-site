@@ -613,6 +613,8 @@
     form.noValidate = true;
     var input = make('input', 'as-in');
     input.type = 'text';
+    input.id = 'as-q';
+    input.name = 'question';
     input.maxLength = 300;
     input.autocomplete = 'off';
     input.placeholder = T.placeholder;

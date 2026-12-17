@@ -227,7 +227,7 @@
       '<div class="srch-box">' +
       '<div class="srch-bar">' +
       '<span class="srch-ic" aria-hidden="true">🔍</span>' +
-      '<input type="search" class="srch-in" placeholder="' + esc(T.placeholder) + '" aria-label="' + esc(T.open) + '" autocomplete="off" spellcheck="false">' +
+      '<input type="search" id="srch-q" name="q" class="srch-in" placeholder="' + esc(T.placeholder) + '" aria-label="' + esc(T.open) + '" autocomplete="off" spellcheck="false">' +
       '<button type="button" class="srch-x" aria-label="' + esc(T.close) + '">✕</button>' +
       '</div>' +
       '<div class="srch-res" role="region" aria-live="polite"></div>' +
