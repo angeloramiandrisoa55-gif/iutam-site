@@ -875,3 +875,5 @@ details.gd[open] .fold-i{transform:rotate(45deg);background:var(--pri);color:#ff
 }
 .mot-dir{margin:18px 0 0}.mot-dir p{margin:6px 0 0;font-style:italic}
 #vie,#sites,#frais,#actus{content-visibility:auto;contain-intrinsic-size:auto 700px}
+/* En-tête : le flou d'arrière-plan est recalculé à chaque image de défilement ; on le remplace par un fond quasi opaque de même couleur */
+header{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(var(--card),var(--card)),color-mix(in srgb,var(--bg) 80%,transparent)}
