@@ -877,3 +877,18 @@ details.gd[open] .fold-i{transform:rotate(45deg);background:var(--pri);color:#ff
 #vie,#sites,#frais,#actus{content-visibility:auto;contain-intrinsic-size:auto 700px}
 /* En-tête : le flou d'arrière-plan est recalculé à chaque image de défilement ; on le remplace par un fond quasi opaque de même couleur */
 header{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(var(--card),var(--card)),color-mix(in srgb,var(--bg) 80%,transparent)}
+.utop{background:linear-gradient(90deg,#0b2e1c,#0d3a5c);color:#fff;font-size:.84rem;line-height:1.2}
+.utop-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 5vw}
+.utop a{color:#fff;text-decoration:none}
+.utop-brand{display:flex;align-items:center;gap:10px;min-width:0}
+.utop-logo{width:30px;height:30px;flex:none;border-radius:8px;background:#fff;padding:2px;object-fit:contain}
+.utop-name{font-weight:700;white-space:nowrap}
+.utop-sub{opacity:.78;white-space:nowrap}
+.utop-sub:before{content:"·";margin-right:10px;opacity:.6}
+.utop-links{display:flex;align-items:center;gap:6px}
+.utop-links a{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:99px;opacity:.92;transition:background .2s,opacity .2s}
+.utop-links a:hover,.utop-links a:focus-visible{background:#ffffff26;opacity:1}
+.utop a:focus-visible{outline:2px solid #ffc93c;outline-offset:2px}
+@media (max-width:640px){.utop-sub,.utop-links a:not(.utop-ext){display:none}.utop-in{padding:5px 4vw}.utop-name{font-size:.82rem}}
+@media (max-width:360px){.utop-ext{font-size:.75rem;padding:5px 8px}}
+.utop-ext{white-space:nowrap}.utop-name{overflow:hidden;text-overflow:ellipsis}@media (max-width:640px){.utop-ext{font-size:.76rem;padding:5px 8px}}
