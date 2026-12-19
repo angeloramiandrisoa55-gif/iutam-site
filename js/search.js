@@ -10,7 +10,8 @@
   'use strict';
 
   var root = document.documentElement.dataset.root || '';
-  var LANG = document.documentElement.lang === 'mg' ? 'mg' : 'fr';
+  var LANG = document.documentElement.lang;
+  if (LANG !== 'mg' && LANG !== 'en') LANG = 'fr';
 
   var T = {
     fr: {
@@ -34,6 +35,17 @@
       results: 'valiny',
       sections: 'amin\'ity pejy ity',
       data: 'amin\'ny votoatiny'
+    },
+    en: {
+      placeholder: 'Search for a programme, a question, a news item…',
+      open: 'Search the site',
+      close: 'Close search',
+      empty: 'No results. Try other words.',
+      hint: 'Tip: Ctrl + K to open, Esc to close',
+      noResults: 'No results',
+      results: 'result(s)',
+      sections: 'on this page',
+      data: 'in the content'
     }
   }[LANG];
 
@@ -100,12 +112,12 @@
     jobs.push(get('data/formations.json').then(function (d) {
       (d.parcours || []).forEach(function (p) {
         var deb = (p.debouches || []).map(function (x) {
-          return (x.metier || '') + ' ' + (x.metier_mg || '') + ' ' + (x.secteur || '') + ' ' + (x.secteur_mg || '');
+          return (x.metier || '') + ' ' + (x.metier_mg || '') + ' ' + (x.metier_en || '') + ' ' + (x.secteur || '') + ' ' + (x.secteur_mg || '') + ' ' + (x.secteur_en || '');
         }).join(' ');
         DATA_INDEX.push({
           kind: 'data',
           title: p.nom || '',
-          text: [p.resume, p.resume_mg, p.bac, deb].filter(Boolean).join(' '),
+          text: [p.resume, p.resume_mg, p.resume_en, p.bac, deb].filter(Boolean).join(' '),
           href: '#debouches'
         });
       });
@@ -116,8 +128,8 @@
         (g.questions || []).forEach(function (q) {
           DATA_INDEX.push({
             kind: 'data',
-            title: q.q || q.q_mg || '',
-            text: [q.q, q.q_mg, q.r, q.r_mg].filter(Boolean).join(' '),
+            title: (LANG === 'en' && q.q_en) || q.q || q.q_mg || '',
+            text: [q.q, q.q_mg, q.q_en, q.r, q.r_mg, q.r_en].filter(Boolean).join(' '),
             // la FAQ n'est plus une section : on renvoie vers la section concernée
             href: '#' + ({ admission: 'admission', frais: 'frais', formation: 'formations', contact: 'contact' }[g.id] || 'contact')
           });
@@ -128,12 +140,12 @@
     jobs.push(get('data/guides.json').then(function (d) {
       (d.guides || []).forEach(function (g) {
         var steps = (g.etapes || []).map(function (e) {
-          return (e.t || '') + ' ' + (e.t_mg || '') + ' ' + (e.d || '') + ' ' + (e.d_mg || '');
+          return (e.t || '') + ' ' + (e.t_mg || '') + ' ' + (e.t_en || '') + ' ' + (e.d || '') + ' ' + (e.d_mg || '') + ' ' + (e.d_en || '');
         }).join(' ');
         DATA_INDEX.push({
           kind: 'data',
-          title: g.titre || g.titre_mg || '',
-          text: [g.titre, g.titre_mg, g.resume, g.resume_mg, steps, (g.pieces || []).join(' ')].filter(Boolean).join(' '),
+          title: (LANG === 'en' && g.titre_en) || g.titre || g.titre_mg || '',
+          text: [g.titre, g.titre_mg, g.titre_en, g.resume, g.resume_mg, g.resume_en, steps, (g.pieces || []).join(' ')].filter(Boolean).join(' '),
           href: '#guides'
         });
       });
@@ -143,8 +155,8 @@
       (d.items || []).forEach(function (x) {
         DATA_INDEX.push({
           kind: 'data',
-          title: x.titre || x.titre_mg || '',
-          text: [x.titre, x.titre_mg, x.resume, x.resume_mg].filter(Boolean).join(' '),
+          title: (LANG === 'en' && x.titre_en) || x.titre || x.titre_mg || '',
+          text: [x.titre, x.titre_mg, x.titre_en, x.resume, x.resume_mg, x.resume_en].filter(Boolean).join(' '),
           href: '#actus'
         });
       });

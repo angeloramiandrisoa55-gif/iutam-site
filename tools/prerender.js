@@ -7,7 +7,7 @@
 //     <!--pre:debouches--> … <!--/pre:debouches-->
 //
 //   node tools/prerender.js        met à jour index.html (version française)
-//   build-mg.js                    appelle inject(html, 'mg') pour la version malagasy
+//   build-mg.js                    appelle inject(html, 'mg') et inject(html, 'en') pour les versions malagasy et anglaise
 //
 // Source unique : les fichiers de data/ (formations, guides, actualités). Les mises en
 // forme ci-dessous reproduisent celles des scripts du site.
@@ -41,6 +41,15 @@ const TXT = {
     bacLong: 'Bakalorea :', diplome: 'Diplaoma takiana :', duree: 'Faharetana :',
     more: 'Hamaky bebe kokoa', emptyNews: "Tsy mbola misy vaovao amin'izao fotoana izao.",
     months: ['Janoary', 'Febroary', 'Martsa', 'Aprily', 'Mey', 'Jona', 'Jolay', 'Aogositra', 'Septambra', 'Oktobra', 'Novambra', 'Desambra']
+  },
+  en: {
+    discover: 'Discover the programme', open: 'Open', delai: 'Timeframe', bac: 'Bac:', licReq: 'Bachelor’s required:',
+    metiers: 'Careers', objectifs: 'Programme objectives', competences: 'Skills',
+    master: 'Engineering (Master’s)', licence: 'Bachelor’s',
+    mentionLic: 'Applied Biology', mentionMas: 'Agro-biodiversity and Environment',
+    bacLong: 'Baccalaureate:', diplome: 'Required degree:', duree: 'Duration:',
+    more: 'Read more', emptyNews: 'No news at the moment.',
+    months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
   }
 };
 const ICONS = { agriculture: '🌾', elevage: '🐄', environnement: '🌿', peche: '🐟', padd: '🥛', pvtdd: '🌴' };
@@ -50,15 +59,16 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
 // ------------------------------------------------------------- rendu par langue
 function make(lang) {
   const T = TXT[lang];
-  const MG = lang === 'mg';
+  const MG = lang !== 'fr';
+  const SUF = '_' + lang;
 
   function pick(o, k) {
     if (!o) return '';
     if (typeof o === 'string') return o;
-    if (MG && o[k + '_mg']) return o[k + '_mg'];
+    if (MG && o[k + SUF]) return o[k + SUF];
     if (o[k]) return o[k];
     if (typeof o.fr === 'string') return o.fr;
-    if (typeof o.mg === 'string' && MG) return o.mg;
+    if (MG && typeof o[lang] === 'string') return o[lang];
     return '';
   }
   const tx = (o, k) => { const v = pick(o, k); return typeof v === 'string' ? v : ''; };
@@ -66,8 +76,8 @@ function make(lang) {
 
   function condition(p) {
     if (p.niveau === 'ingeniorat') {
-      const reste = tx(p, 'bac').replace(/^(Licence en |Laisansa amin'ny )/, '');
-      return T.licReq + ' ' + reste.replace(/ et équivalents$| ary mitovy aminy$/, '');
+      const reste = tx(p, 'bac').replace(/^(Licence en |Laisansa amin'ny |Bachelor’s in )/, '');
+      return T.licReq + ' ' + reste.replace(/ et équivalents$| ary mitovy aminy$| and equivalents$/, '');
     }
     return T.bac + ' ' + tx(p, 'bac');
   }
@@ -104,13 +114,13 @@ function make(lang) {
     if (!list.length) return '';
     return list.map((p, i) => {
       const metiers = (p.debouches || []).map(d => tx(d, 'metier')).join(' · ');
-      const metiersLigne = (MG && p.metiers_mg && p.metiers_mg.length) ? p.metiers_mg.join(' · ') : metiers;
+      const metiersLigne = (MG && p['metiers' + SUF] && p['metiers' + SUF].length) ? p['metiers' + SUF].join(' · ') : metiers;
       const debDetail = (p.debouches || []).map(d =>
         '<li class="dm"><b>' + esc(tx(d, 'metier')) + '</b><span class="ds">' + esc(tx(d, 'secteur')) + '</span> ' +
         (tx(d, 'detail') ? '<span class="dd">' + esc(tx(d, 'detail')) + '</span>' : '') + '</li>').join('');
       const liste = (fr, mg) => ((MG && mg && mg.length) ? mg : (fr || [])).map(x => '<li>' + esc(typeof x === 'string' ? x : tx(x, 'fr')) + '</li>').join('');
-      const obj = liste(p.objectifs, p.objectifs_mg);
-      const comp = liste(p.competences, p.competences_mg);
+      const obj = liste(p.objectifs, p['objectifs' + SUF]);
+      const comp = liste(p.competences, p['competences' + SUF]);
       const n = split(tx(p, 'nom'));
       const niveau = p.niveau === 'ingeniorat' ? T.master : T.licence;
       const mention = p.niveau === 'ingeniorat' ? T.mentionMas : T.mentionLic;
@@ -118,7 +128,7 @@ function make(lang) {
         '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span> ' +
         '<span class="db-t"><b>' + esc(n.t) + '</b> ' +
         (n.s ? '<span class="db-lv db-sg">' + esc(n.s) + '</span>' : '') +
-        '<span class="db-lv">' + esc((MG && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span> ' +
+        '<span class="db-lv">' + esc((MG && p['mention' + SUF]) || (niveau + ' · ' + mention)) + '</span></span> ' +
         '<span class="db-m">' + esc(metiersLigne) + '</span> ' +
         '<span class="db-d">' + esc(tx(p, 'duree')) + '</span> ' +
         '<span class="db-x" aria-hidden="true">+</span></summary>' +
@@ -164,7 +174,7 @@ const zone = n => new RegExp('(<!--pre:' + n + '-->)[\\s\\S]*?(<!--/pre:' + n + 
 
 /** Remplit toutes les zones repérées par des marqueurs, dans la langue demandée. */
 function inject(html, lang) {
-  const r = make(lang === 'mg' ? 'mg' : 'fr');
+  const r = make(lang === 'mg' || lang === 'en' ? lang : 'fr');
   NAMES.forEach(n => { html = html.replace(zone(n), (m, a, b) => a + r[n]() + b); });
   return html;
 }

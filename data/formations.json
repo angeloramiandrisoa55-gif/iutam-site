@@ -1,62 +1,78 @@
 {
   "mention_licence": "Biologie Appliquée",
   "mention_licence_mg": "Biolojia Ampiharina",
+  "mention_licence_en": "Applied Biology",
   "mention_ingeniorat": "Agro-biodiversité et Environnement",
   "mention_ingeniorat_mg": "Agro-biodiversité sy Tontolo iainana",
+  "mention_ingeniorat_en": "Agro-biodiversity and Environment",
   "niveaux": [
     {
       "id": "licence",
       "code": "L",
       "nom": "Licence Professionnelle",
       "nom_mg": "Licence Professionnelle",
+      "nom_en": "Professional Bachelor’s",
       "duree": "3 ans",
       "duree_annees": 3,
       "diplome": "Licence Professionnelle (grade L)",
       "diplome_mg": "Licence Professionnelle (lazan'ny L)",
+      "diplome_en": "Professional Bachelor’s (level L)",
       "condition": "Baccalauréat",
       "condition_mg": "Bakalaoraly",
+      "condition_en": "Baccalaureate",
       "selection": "Sélection de dossiers",
       "selection_mg": "Safidy araka ny antontan-taratasy",
+      "selection_en": "Application review",
       "stages": [
         {
           "niveau": "L1",
           "titre": "Stage d'imprégnation",
-          "titre_mg": "Fanazaran-tena fampahafantarana"
+          "titre_mg": "Fanazaran-tena fampahafantarana",
+          "titre_en": "Introductory internship"
         },
         {
           "niveau": "L2",
           "titre": "Stage ouvrier",
-          "titre_mg": "Fanazaran-tena arak'asa"
+          "titre_mg": "Fanazaran-tena arak'asa",
+          "titre_en": "Work-placement internship"
         },
         {
           "niveau": "L3",
           "titre": "Stage de mémoire de Licence",
-          "titre_mg": "Fanazaran-tena momba ny tetik'asa famaranana"
+          "titre_mg": "Fanazaran-tena momba ny tetik'asa famaranana",
+          "titre_en": "Bachelor’s thesis internship"
         }
       ],
-      "duree_mg": "3 ans"
+      "duree_mg": "3 ans",
+      "duree_en": "3 years"
     },
     {
       "id": "ingeniorat",
       "code": "M",
       "nom": "Ingéniorat au grade de Master",
       "nom_mg": "Ingéniorat amin'ny am-barajy ny Master",
+      "nom_en": "Engineering degree (Master’s level)",
       "duree": "2 ans",
       "duree_annees": 2,
       "diplome": "Ingéniorat au grade de Master",
       "diplome_mg": "Ingéniorat amin'ny am-barajy ny Master",
+      "diplome_en": "Engineering degree (Master’s level)",
       "condition": "Licence (ou équivalent)",
       "condition_mg": "Licence (na mitovy aminy)",
+      "condition_en": "Bachelor’s (or equivalent)",
       "selection": "Sélection de dossiers puis entretien",
       "selection_mg": "Safidy araka ny antontan-taratasy dia manaraka amin'ny fanadinana",
+      "selection_en": "Application review, then interview",
       "stages": [
         {
           "niveau": "M2",
           "titre": "Stage de mémoire d'ingéniorat",
-          "titre_mg": "Fanazaran-tena momba ny tetik'asa famaranana"
+          "titre_mg": "Fanazaran-tena momba ny tetik'asa famaranana",
+          "titre_en": "Engineering thesis internship"
         }
       ],
-      "duree_mg": "2 ans"
+      "duree_mg": "2 ans",
+      "duree_en": "2 years"
     }
   ],
   "parcours": [
@@ -64,6 +80,7 @@
       "id": "agriculture",
       "nom": "Agriculture",
       "nom_mg": "Fambolena",
+      "nom_en": "Agriculture",
       "niveau": "licence",
       "duree": "3 ans",
       "bac": "C, D, S, OSE et Agricole",
@@ -77,6 +94,7 @@
       "image": "images/pub-agriculture.jpg",
       "resume": "Acquérez les bases scientifiques, les techniques et les technologies de la production agricole, du terrain au laboratoire.",
       "resume_mg": "Mahazo fototra ara-tsiansa, ara-teknika ary ara-teknolojia momba ny famokarana ara-pambolena ny mpianatra. Ahitana asa fampiharana eny an-kianja sy ao amin'ny laboratoara izany, ary arahin'ny fiofanana eny amin'ny toeram-piasana.",
+      "resume_en": "Acquire the scientific foundations, techniques and technologies of agricultural production, from the field to the laboratory.",
       "objectifs": [
         "Maîtriser les itinéraires techniques des principales cultures de la région",
         "Conduire un essai agronomique et interpréter ses résultats",
@@ -86,6 +104,11 @@
         "Mahay ny teknika fambolena ho an'ny voly lehibe amin'ny faritra",
         "Mitarika fitsapana agronomika ary mamaky ny valiny",
         "Manombana ny fahavokaran'ny tany ary manolotra drafitra famafazana zezika"
+      ],
+      "objectifs_en": [
+        "Master the technical routes of the region’s main crops",
+        "Run an agronomic trial and interpret its results",
+        "Assess soil fertility and propose fertilisation plans"
       ],
       "competences": [
         "Analyse de sol et fertilisation",
@@ -97,45 +120,65 @@
         "Fiarovana ny voly",
         "Toe-karena ara-pambolena sy fitantanana ny toeram-pambolena"
       ],
+      "competences_en": [
+        "Soil analysis and fertilisation",
+        "Crop protection",
+        "Agricultural economics and farm management"
+      ],
       "debouches": [
         {
           "metier": "Technicien agricole",
           "metier_mg": "Teknisianina momba ny fambolena",
+          "metier_en": "Agricultural technician",
           "secteur": "Exploitations agricoles",
           "secteur_mg": "Toeram-pambolena",
+          "secteur_en": "Farms",
           "detail": "Suivi des cultures, conseil technique de proximité, préparation des campagnes.",
-          "detail_mg": "Fanaraha-maso ny voly, fanomezana torohevitra ara-teknika ho an'ny tantsaha ary fanomanana ny vanim-potoanan'ny fambolena."
+          "detail_mg": "Fanaraha-maso ny voly, fanomezana torohevitra ara-teknika ho an'ny tantsaha ary fanomanana ny vanim-potoanan'ny fambolena.",
+          "detail_en": "Crop monitoring, local technical advice, preparation of growing seasons."
         },
         {
           "metier": "Responsable de production végétale",
           "metier_mg": "Tompon'andraikitra amin'ny famokarana zavamaniry",
+          "metier_en": "Plant production manager",
           "secteur": "Coopératives et sociétés agricoles",
           "secteur_mg": "Koperativa sy orinasa ara-pambolena",
+          "secteur_en": "Cooperatives and agricultural companies",
           "detail": "Planification des semis, encadrement des producteurs, contrôle qualité de la récolte.",
-          "detail_mg": "Fandrindrana ny famafazana voa, fanohanana ny mpamokatra ary fanaraha-maso ny kalitaon'ny vokatra voaray."
+          "detail_mg": "Fandrindrana ny famafazana voa, fanohanana ny mpamokatra ary fanaraha-maso ny kalitaon'ny vokatra voaray.",
+          "detail_en": "Sowing planning, supervision of growers, harvest quality control."
         },
         {
           "metier": "Conseiller agricole",
           "metier_mg": "Mpanolo-tsaina ara-pambolena",
+          "metier_en": "Agricultural adviser",
           "secteur": "Services de développement rural",
           "secteur_mg": "Sampan-draharaha misahana ny fampandrosoana ambanivohitra",
+          "secteur_en": "Rural development services",
           "detail": "Accompagnement des producteurs, appui aux projets, diffusion des itinéraires techniques.",
-          "detail_mg": "Fanohanana ny mpamokatra, fanampiana amin'ny fanatanterahana tetikasa ary fampielezana ny teknika fambolena."
+          "detail_mg": "Fanohanana ny mpamokatra, fanampiana amin'ny fanatanterahana tetikasa ary fampielezana ny teknika fambolena.",
+          "detail_en": "Support for growers and projects, dissemination of technical routes."
         },
         {
           "metier": "Chef d'exploitation",
           "metier_mg": "Mpitantana toeram-pambolena",
+          "metier_en": "Farm manager",
           "secteur": "Secteur privé",
           "secteur_mg": "Sehatra tsy miankina",
+          "secteur_en": "Private sector",
           "detail": "Gestion complète d'une exploitation, du plan de campagne à la commercialisation.",
-          "detail_mg": "Fitantanana ny asa rehetra ao amin'ny toeram-pambolena, manomboka amin'ny fandrindrana ny vanim-potoana ka hatramin'ny fivarotana ny vokatra."
+          "detail_mg": "Fitantanana ny asa rehetra ao amin'ny toeram-pambolena, manomboka amin'ny fandrindrana ny vanim-potoana ka hatramin'ny fivarotana ny vokatra.",
+          "detail_en": "Full management of a farm, from the crop plan to marketing."
         }
       ],
       "poursuite": "Ingéniorat P.V.T.D.D., ou formation spécialisée en agronomie et en gestion de l'eau.",
       "poursuite_mg": "Injenieran'ny Mastera P.V.T.D.D., na fiofanana manana mari-pahaizana amin'ny agronomia sy ny fitantanana ny rano.",
+      "poursuite_en": "P.V.T.D.D. Engineering degree, or specialised training in agronomy and water management.",
       "duree_mg": "3 taona",
+      "duree_en": "3 years",
       "mention_mg": "Laisansa Matihanina · Biolojia Ampiharina",
       "niveau_mg": "Laisansa",
+      "niveau_en": "bachelor’s",
       "metiers_mg": [
         "Teknisianina momba ny fambolena",
         "Tompon'andraikitra amin'ny famokarana zavamaniry",
@@ -143,12 +186,14 @@
         "Mpitantana toeram-pambolena"
       ],
       "duree_pleine_mg": "Faharetan'ny fiofanana: 3 taona",
-      "bac_mg": "C, D, S, OSE ary Agricole"
+      "bac_mg": "C, D, S, OSE ary Agricole",
+      "bac_en": "C, D, S, OSE and Agricultural"
     },
     {
       "id": "elevage",
       "nom": "Élevage",
       "nom_mg": "Fiompiana",
+      "nom_en": "Livestock",
       "niveau": "licence",
       "duree": "3 ans",
       "bac": "C, D, S, OSE et Agricole",
@@ -162,6 +207,7 @@
       "image": "images/pub-elevage.jpg",
       "resume": "Découvrez les techniques et les technologies de l'élevage, appuyées par des bases scientifiques solides et la pratique de terrain.",
       "resume_mg": "Hitantara ny teknika sy ny teknolojia momba ny fiompiana, mifototra amin'ny fanalahidy miavina sy ny fanaovana an-tany.",
+      "resume_en": "Discover livestock farming techniques and technologies, backed by solid scientific foundations and fieldwork.",
       "objectifs": [
         "Conduire un atelier d'élevage et suivre les performances du troupeau",
         "Identifier les pathologies courantes et organiser la prévention sanitaire",
@@ -171,6 +217,11 @@
         "Mitarika toeram-piompiana ary manara-maso ny vokatry ny andiana biby",
         "Mamantatra ny aretina matetika ary mandrafitra ny fisorohana ara-pahasalamana",
         "Manandratra ny vokatra avy amin'ny biby (ronono, hena, atody) eny amin'ny tsena eo an-toerana"
+      ],
+      "objectifs_en": [
+        "Run a livestock unit and monitor herd performance",
+        "Identify common diseases and organise health prevention",
+        "Add value to animal products (milk, meat, eggs) on the local market"
       ],
       "competences": [
         "Zootechnie et nutrition animale",
@@ -182,45 +233,65 @@
         "Fahadiovana sy fiarovana ny sakafo",
         "Fitantanana ny fiompiana sy ny famahanana"
       ],
+      "competences_en": [
+        "Animal science and animal nutrition",
+        "Food hygiene and safety",
+        "Livestock management and feeding"
+      ],
       "debouches": [
         {
           "metier": "Technicien d'élevage",
           "metier_mg": "Teknisianina momba ny fiompiana",
+          "metier_en": "Livestock technician",
           "secteur": "Élevages et coopératives",
           "secteur_mg": "Toeram-piompiana sy koperativa",
+          "secteur_en": "Livestock farms and cooperatives",
           "detail": "Suivi des troupeaux, alimentation, soins quotidiens, registres d'élevage.",
-          "detail_mg": "Fanarahana ny andian'omby sy biby, fanomezana sakafo, fikarakarana isan'andro, firaketana momba ny fiompiana."
+          "detail_mg": "Fanarahana ny andian'omby sy biby, fanomezana sakafo, fikarakarana isan'andro, firaketana momba ny fiompiana.",
+          "detail_en": "Herd monitoring, feeding, daily care, farm records."
         },
         {
           "metier": "Responsable de ferme avicole ou porcine",
           "metier_mg": "Tompon'andraikitra amin'ny toeram-piompiana akoho na kisoa",
+          "metier_en": "Poultry or pig farm manager",
           "secteur": "Production intensive",
           "secteur_mg": "Famokarana intensifa",
+          "secteur_en": "Intensive production",
           "detail": "Pilotage des bâtiments, de l'ambiance et des cycles de production.",
-          "detail_mg": "Fitantanana ny trano fiompiana, ny toetrandro anatiny ary ny tsingerin'ny famokarana."
+          "detail_mg": "Fitantanana ny trano fiompiana, ny toetrandro anatiny ary ny tsingerin'ny famokarana.",
+          "detail_en": "Management of buildings, environment and production cycles."
         },
         {
           "metier": "Agent d'élevage",
           "metier_mg": "Mpiasa manam-pahaizana momba ny fiompiana",
+          "metier_en": "Livestock officer",
           "secteur": "Services vétérinaires et élevage",
           "secteur_mg": "Servisy veterinera sy fiompiana",
+          "secteur_en": "Veterinary and livestock services",
           "detail": "Appui aux éleveurs, prophylaxie, collecte et mise en marché.",
-          "detail_mg": "Fanohanana ny mpiompy, fisorohana ny aretina ary fanampiana amin'ny fanangonana sy fivarotana ny vokatra."
+          "detail_mg": "Fanohanana ny mpiompy, fisorohana ny aretina ary fanampiana amin'ny fanangonana sy fivarotana ny vokatra.",
+          "detail_en": "Support for farmers, prophylaxis, collection and marketing."
         },
         {
           "metier": "Ingénieur agronome (après Ingéniorat)",
           "metier_mg": "Injeniera momba ny agronomia rehefa nahavita ny fiofanana takiana",
+          "metier_en": "Agronomist engineer (after the Engineering degree)",
           "secteur": "P.A.D.D.",
           "secteur_mg": "P.A.D.D.",
+          "secteur_en": "P.A.D.D.",
           "detail": "Poursuite vers l'Ingéniorat Production Animale et Développement Durable.",
-          "detail_mg": "Fanohizana any amin'ny Injenieran'ny Mastera Famokarana biby sy Fampandrosoana lovainjafy."
+          "detail_mg": "Fanohizana any amin'ny Injenieran'ny Mastera Famokarana biby sy Fampandrosoana lovainjafy.",
+          "detail_en": "Continue towards the Animal Production and Sustainable Development Engineering degree."
         }
       ],
       "poursuite": "Ingéniorat P.A.D.D. : production animale, biotechnologie et développement durable.",
       "poursuite_mg": "Injenieran'ny Mastera P.A.D.D. : famokarana biby, bioteknika ary fampandrosoana lovainjafy.",
+      "poursuite_en": "P.A.D.D. Engineering degree: animal production, biotechnology and sustainable development.",
       "duree_mg": "3 taona",
+      "duree_en": "3 years",
       "mention_mg": "Laisansa · Biolojia Ampiharina",
       "niveau_mg": "Laisansa",
+      "niveau_en": "bachelor’s",
       "metiers_mg": [
         "Teknisianina momba ny fiompiana",
         "Tompon'andraikitra amin'ny toeram-piompiana akoho na kisoa",
@@ -228,12 +299,14 @@
         "Injeniera momba ny agronomia rehefa vita ny fiofanana mifanaraka amin'izany"
       ],
       "duree_pleine_mg": "Faharetan'ny fiofanana: 3 taona",
-      "bac_mg": "C, D, S, OSE ary Agricole"
+      "bac_mg": "C, D, S, OSE ary Agricole",
+      "bac_en": "C, D, S, OSE and Agricultural"
     },
     {
       "id": "environnement",
       "nom": "Environnement",
       "nom_mg": "Tontolo iainana",
+      "nom_en": "Environment",
       "niveau": "licence",
       "duree": "3 ans",
       "bac": "A2, C, D, S, OSE et Agricole",
@@ -248,6 +321,7 @@
       "image": "images/pub-environnement.jpg",
       "resume": "Étudiez les milieux naturels et leurs enjeux : gestion de l'eau, des sols, de la biodiversité et développement durable.",
       "resume_mg": "Jereo ny tontolo iainana sy ny olana mifandray aminy : fitantanana ny rano, ny tany, ny biodiversita ary fampandrosoana lovainjafy.",
+      "resume_en": "Study natural environments and their challenges: water, soil and biodiversity management, and sustainable development.",
       "objectifs": [
         "Diagnostiquer l'état d'un milieu (eau, sol, écosystème)",
         "Construire et mettre en œuvre un plan de gestion durable",
@@ -257,6 +331,11 @@
         "Mamantatra ny toetran'ny tontolo iainana (rano, tany, rafitra ekolojika)",
         "Mandrafitra sy mampihatra drafitra fitantanana maharitra",
         "Manombana ny fiantraikan'ny tetik'asa eo amin'ny tontolo iainana"
+      ],
+      "objectifs_en": [
+        "Diagnose the condition of an environment (water, soil, ecosystem)",
+        "Design and implement a sustainable management plan",
+        "Assess the environmental impact of a project"
       ],
       "competences": [
         "Hydrologie et gestion de l'eau",
@@ -268,45 +347,65 @@
         "Pedolojia sy fitehirizana ny tany",
         "Biodiversita sy ekolojia ampiharina"
       ],
+      "competences_en": [
+        "Hydrology and water management",
+        "Soil science and soil conservation",
+        "Biodiversity and applied ecology"
+      ],
       "debouches": [
         {
           "metier": "Technicien environnement",
           "metier_mg": "Teknisianina momba ny tontolo iainana",
+          "metier_en": "Environmental technician",
           "secteur": "Bureaux d'études",
           "secteur_mg": "Birao fandalinana",
+          "secteur_en": "Consulting firms",
           "detail": "Prélèvements, analyses, rédaction de rapports techniques et de dossiers d'impact.",
-          "detail_mg": "Fakana santionany, famakafakana ary fanomanana tatitra ara-teknika sy antontan-taratasy momba ny fiantraikan'ny tetikasa."
+          "detail_mg": "Fakana santionany, famakafakana ary fanomanana tatitra ara-teknika sy antontan-taratasy momba ny fiantraikan'ny tetikasa.",
+          "detail_en": "Sampling, analysis, writing of technical reports and impact assessments."
         },
         {
           "metier": "Agent de l'eau et de l'assainissement",
           "metier_mg": "Mpiandraikitra ny fitantanana ny rano sy ny fanadiovana",
+          "metier_en": "Water and sanitation officer",
           "secteur": "Collectivités et ONG",
           "secteur_mg": "Kaominina sy ONG",
+          "secteur_en": "Local authorities and NGOs",
           "detail": "Exploitation et maintenance des ouvrages, sensibilisation des ménages.",
-          "detail_mg": "Fanaraha-maso sy fikojakojana fotodrafitrasa ary fanentanana ny mponina."
+          "detail_mg": "Fanaraha-maso sy fikojakojana fotodrafitrasa ary fanentanana ny mponina.",
+          "detail_en": "Operation and maintenance of facilities, household awareness-raising."
         },
         {
           "metier": "Conservateur d'aires protégées",
           "metier_mg": "Mpiandraikitra ny faritra arovana",
+          "metier_en": "Protected area manager",
           "secteur": "Parcs et aires protégées",
           "secteur_mg": "Valan-javaboary sy faritra arovana",
+          "secteur_en": "Parks and protected areas",
           "detail": "Inventaires d'espèces, suivi écologique, surveillance et médiation.",
-          "detail_mg": "Fanisana ny karazam-biby sy zavamaniry, fanarahana ara-tontolo iainana, fiambenana sy fanelanelanana."
+          "detail_mg": "Fanisana ny karazam-biby sy zavamaniry, fanarahana ara-tontolo iainana, fiambenana sy fanelanelanana.",
+          "detail_en": "Species inventories, ecological monitoring, surveillance and mediation."
         },
         {
           "metier": "Chargé d'assainissement et de déchets",
           "metier_mg": "Tompon'andraikitra amin'ny fitantanana ny fako sy ny fahadiovana",
+          "metier_en": "Sanitation and waste officer",
           "secteur": "Gestion des déchets",
           "secteur_mg": "Fitantanana ny fako",
+          "secteur_en": "Waste management",
           "detail": "Collecte, tri, valorisation et traitement des déchets solides.",
-          "detail_mg": "Fanangonana, fandaharana, fampiasana sy fanodinana ny fako mafy."
+          "detail_mg": "Fanangonana, fandaharana, fampiasana sy fanodinana ny fako mafy.",
+          "detail_en": "Collection, sorting, recovery and treatment of solid waste."
         }
       ],
       "poursuite": "Ingéniorat P.A.D.D. ou P.V.T.D.D., ou mastère en sciences de l'environnement.",
       "poursuite_mg": "Fanohizana fianarana voalaza: P.A.D.D. na P.V.T.D.D., na Mastera amin'ny siansa momba ny tontolo iainana.",
+      "poursuite_en": "P.A.D.D. or P.V.T.D.D. Engineering degree, or a master’s in environmental sciences.",
       "duree_mg": "3 taona",
+      "duree_en": "3 years",
       "mention_mg": "Laisansa Matihanina · Biolojia Ampiharina",
       "niveau_mg": "Laisansa",
+      "niveau_en": "bachelor’s",
       "metiers_mg": [
         "Teknisianina momba ny tontolo iainana",
         "Mpiandraikitra ny fitantanana ny rano sy ny fanadiovana",
@@ -314,12 +413,14 @@
         "Tompon'andraikitra amin'ny fitantanana ny fako sy ny fahadiovana"
       ],
       "duree_pleine_mg": "Faharetan'ny fiofanana: 3 taona",
-      "bac_mg": "A2, C, D, S, OSE ary Agricole"
+      "bac_mg": "A2, C, D, S, OSE ary Agricole",
+      "bac_en": "A2, C, D, S, OSE and Agricultural"
     },
     {
       "id": "peche",
       "nom": "Pêche et Aquaculture",
       "nom_mg": "Jono sy Fiompiana anaty rano",
+      "nom_en": "Fisheries and Aquaculture",
       "niveau": "licence",
       "duree": "3 ans",
       "bac": "C, D, S, OSE et Agricole",
@@ -333,6 +434,7 @@
       "image": "images/pub-peche.jpg",
       "resume": "Formez-vous aux techniques de la pêche et de l'aquaculture, à la gestion des zones humides et à la valorisation du poisson.",
       "resume_mg": "Ampianatro ny teknika momba ny jono sy ny fiompiana trondro, ny fitantanana ny faritra mandoharana ary ny fampidirana ny trondro amin'ny tsena.",
+      "resume_en": "Train in fisheries and aquaculture techniques, wetland management and fish value-adding.",
       "objectifs": [
         "Conduire un cycle complet d'aquaculture (écloserie, élevage, récolte)",
         "Maîtriser les techniques de pêche et la gestion durable des stocks",
@@ -342,6 +444,11 @@
         "Mitarika tsingerina feno amin'ny fiompiana trondro (famokarana zana-trondro, fiompiana, fijinjana)",
         "Mahay ny teknikan'ny jono sy ny fitantanana maharitra ny harena anaty rano",
         "Manodina sy manandratra ny vokatra avy amin'ny ranomasina sy ny rano mamy"
+      ],
+      "objectifs_en": [
+        "Run a full aquaculture cycle (hatchery, rearing, harvest)",
+        "Master fishing techniques and sustainable stock management",
+        "Process and add value to sea and freshwater products"
       ],
       "competences": [
         "Aquaculture et pisciculture",
@@ -353,45 +460,65 @@
         "Teknikan'ny jono sy jono an-tsaina",
         "Fanodinana sy fanaraha-maso ny kalitaon'ny vokatra avy amin'ny jono"
       ],
+      "competences_en": [
+        "Aquaculture and fish farming",
+        "Fishing techniques and responsible fishing",
+        "Processing and quality control of fishery products"
+      ],
       "debouches": [
         {
           "metier": "Technicien aquaculture",
           "metier_mg": "Teknisianina momba ny fiompiana trondro",
+          "metier_en": "Aquaculture technician",
           "secteur": "Piscicultures et coopératives",
           "secteur_mg": "Toeram-piompiana trondro sy koperativa",
+          "secteur_en": "Fish farms and cooperatives",
           "detail": "Conduite d'écloseries et d'étangs, alimentation, suivi sanitaire, récolte.",
-          "detail_mg": "Fitantanana ny toeram-pamokarana zana-trondro sy ny dobo, fandrindrana ny famahanana, fanaraha-maso ny fahasalaman'ny trondro ary fijinjana."
+          "detail_mg": "Fitantanana ny toeram-pamokarana zana-trondro sy ny dobo, fandrindrana ny famahanana, fanaraha-maso ny fahasalaman'ny trondro ary fijinjana.",
+          "detail_en": "Running hatcheries and ponds, feeding, health monitoring, harvest."
         },
         {
           "metier": "Pêcheur professionnel",
           "metier_mg": "Mpanjono matihanina",
+          "metier_en": "Professional fisher",
           "secteur": "Pêche artisanale",
           "secteur_mg": "Jono ara-tanana",
+          "secteur_en": "Artisanal fishing",
           "detail": "Pêche côtière et hauturière, vente et transformation des produits.",
-          "detail_mg": "Jono eny amoron-dranomasina sy any an-dranomasina lalina, fivarotana sy fanodinana ny vokatra."
+          "detail_mg": "Jono eny amoron-dranomasina sy any an-dranomasina lalina, fivarotana sy fanodinana ny vokatra.",
+          "detail_en": "Coastal and offshore fishing, sale and processing of products."
         },
         {
           "metier": "Agent de développement de la pêche",
           "metier_mg": "Mpanentana ny fampiroboroboana ny sehatry ny jono",
+          "metier_en": "Fisheries development officer",
           "secteur": "Secteur public et ONG",
           "secteur_mg": "Sehatra ampahibemaso sy ONG",
+          "secteur_en": "Public sector and NGOs",
           "detail": "Structuration des filières, gestion des zones de pêche, statistiques.",
-          "detail_mg": "Fanohanana ny fandaminana ny sehatra, ny fitantanana ny faritra fanjonoana ary ny fanangonana antontan'isa."
+          "detail_mg": "Fanohanana ny fandaminana ny sehatra, ny fitantanana ny faritra fanjonoana ary ny fanangonana antontan'isa.",
+          "detail_en": "Structuring of value chains, management of fishing areas, statistics."
         },
         {
           "metier": "Responsable de la transformation",
           "metier_mg": "Tompon'andraikitra amin'ny fanodinana ny vokatra",
+          "metier_en": "Processing manager",
           "secteur": "Agroalimentaire",
           "secteur_mg": "Sehatry ny sakafo",
+          "secteur_en": "Agri-food",
           "detail": "Séchage, salage, fumage, conditionnement et respect des normes d'hygiène.",
-          "detail_mg": "Fanamainana, fanampiana sira, fanamainana amin'ny setroka, fanamboarana fonosana ary fanarahana ny fenitry ny fahadiovana."
+          "detail_mg": "Fanamainana, fanampiana sira, fanamainana amin'ny setroka, fanamboarana fonosana ary fanarahana ny fenitry ny fahadiovana.",
+          "detail_en": "Drying, salting, smoking, packaging and compliance with hygiene standards."
         }
       ],
       "poursuite": "Ingéniorat P.A.D.D., ou master et formation spécialisée en halieutique et sciences de la mer.",
       "poursuite_mg": "Injenieran'ny Mastera P.A.D.D., na Mastera sy fiofanana manokana amin'ny hara sy ny ranomasina.",
+      "poursuite_en": "P.A.D.D. Engineering degree, or master’s and specialised training in fisheries science and marine sciences.",
       "duree_mg": "3 taona",
+      "duree_en": "3 years",
       "mention_mg": "Laisansa Matihanina · Biolojia Ampiharina",
       "niveau_mg": "Laisansa",
+      "niveau_en": "bachelor’s",
       "metiers_mg": [
         "Teknisianina momba ny fiompiana trondro",
         "Mpanjono matihanina",
@@ -399,12 +526,14 @@
         "Tompon'andraikitra amin'ny fanodinana ny vokatra"
       ],
       "duree_pleine_mg": "Faharetan'ny fiofanana: 3 taona",
-      "bac_mg": "C, D, S, OSE ary Agricole"
+      "bac_mg": "C, D, S, OSE ary Agricole",
+      "bac_en": "C, D, S, OSE and Agricultural"
     },
     {
       "id": "padd",
       "nom": "P.A.D.D. — Production Animale et Développement Durable",
       "nom_mg": "P.A.D.D. — Famokarana biby sy fampandrosoana lovainjafy",
+      "nom_en": "P.A.D.D. — Animal Production and Sustainable Development",
       "niveau": "ingeniorat",
       "duree": "2 ans",
       "bac": "Licence en Élevage, Environnement, Pêche et Aquaculture et équivalents",
@@ -412,6 +541,7 @@
       "image": "images/pub-padd.jpg",
       "resume": "Formation d'ingénieur au grade de Master en sciences et technologies du vivant, biologie animale, recherche, innovation et développement durable.",
       "resume_mg": "Fanofanana ho injeniera amin'ny ambaratonga Mastera amin'ny siansa sy teknolojian'ny aina, biolojian'ny biby, fikarohana, fanavaozana ary fampandrosoana lovainjafy.",
+      "resume_en": "Engineering degree at Master’s level in life sciences and technologies, animal biology, research, innovation and sustainable development.",
       "objectifs": [
         "Conduire des projets de R&D appliquée en production animale",
         "Maîtriser les biotechnologies de reproduction et de nutrition animale",
@@ -421,6 +551,11 @@
         "Mitarika tetik'asa fikarohana sy fampandrosoana ampiharina amin'ny famokarana biby",
         "Mahay ny bioteknolojia momba ny fanatsarana taranaka sy ny sakafon'ny biby",
         "Mitarika sehatra fiompiana mifanaraka amin'ny fampandrosoana lovainjafy"
+      ],
+      "objectifs_en": [
+        "Lead applied R&D projects in animal production",
+        "Master reproductive and animal nutrition biotechnologies",
+        "Steer livestock value chains compatible with sustainable development"
       ],
       "competences": [
         "Biotechnologie et génétique animale",
@@ -432,45 +567,65 @@
         "Sakafo sy fahasalaman'ny andiana biby",
         "Fomba fikarohana, fitantanana tetik'asa ary fanavaozana"
       ],
+      "competences_en": [
+        "Animal biotechnology and genetics",
+        "Herd nutrition and health",
+        "Research methods, project management and innovation"
+      ],
       "debouches": [
         {
           "metier": "Ingénieur agronome en production animale",
           "metier_mg": "Injeniera momba ny famokarana biby",
+          "metier_en": "Agronomist engineer in animal production",
           "secteur": "Fermes et coopératives",
           "secteur_mg": "Toeram-piompiana sy koperativa",
+          "secteur_en": "Farms and cooperatives",
           "detail": "Conception de systèmes d'élevage, pilotage d'une unité de production.",
-          "detail_mg": "Famolavolana rafitra fiompiana sy fitarihana ny sampana famokarana."
+          "detail_mg": "Famolavolana rafitra fiompiana sy fitarihana ny sampana famokarana.",
+          "detail_en": "Design of livestock systems, management of a production unit."
         },
         {
           "metier": "Chargé de recherche et développement",
           "metier_mg": "Tompon'andraikitra amin'ny fikarohana sy ny fanohanana ara-teknika",
+          "metier_en": "Research and development officer",
           "secteur": "Instituts et universités",
           "secteur_mg": "Ivon-toeram-pampianarana ambony sy anjerimanontolo",
+          "secteur_en": "Institutes and universities",
           "detail": "Essais agronomiques, analyse de données, valorisation scientifique.",
-          "detail_mg": "Fitsapana agronomika, famakafakana angon-drakitra, fampiasana ara-tsiansa ny vokatra."
+          "detail_mg": "Fitsapana agronomika, famakafakana angon-drakitra, fampiasana ara-tsiansa ny vokatra.",
+          "detail_en": "Agronomic trials, data analysis, scientific communication."
         },
         {
           "metier": "Responsable qualité et conformité",
           "metier_mg": "Tompon'andraikitra amin'ny kalitao sy ny fanarahana ny fenitra",
+          "metier_en": "Quality and compliance manager",
           "secteur": "Agroalimentaire et industrie",
           "secteur_mg": "Indostrian'ny sakafo sy indostria",
+          "secteur_en": "Agri-food and industry",
           "detail": "Traçabilité, sécurité sanitaire, audits et relation avec les organismes de certification.",
-          "detail_mg": "Fanaraha-maso ny dian'ny vokatra, ny fiarovana ara-pahasalamana, ny fanaraha-maso anatiny ary ny fifandraisana amin'ireo rafitra mpanamarina."
+          "detail_mg": "Fanaraha-maso ny dian'ny vokatra, ny fiarovana ara-pahasalamana, ny fanaraha-maso anatiny ary ny fifandraisana amin'ireo rafitra mpanamarina.",
+          "detail_en": "Traceability, food safety, audits and relations with certification bodies."
         },
         {
           "metier": "Consultant en développement rural",
           "metier_mg": "Mpanolo-tsaina momba ny fampandrosoana ny tontolo ambanivohitra",
+          "metier_en": "Rural development consultant",
           "secteur": "ONG et bureaux d'études",
           "secteur_mg": "ONG sy birao fandalinana",
+          "secteur_en": "NGOs and consulting firms",
           "detail": "Études de faisabilité, encadrement de projets, formation de producteurs.",
-          "detail_mg": "Fanadihadiana ny fahafahana manatanteraka tetikasa, fitarihana tetikasa ary fanofanana ny mpamokatra."
+          "detail_mg": "Fanadihadiana ny fahafahana manatanteraka tetikasa, fitarihana tetikasa ary fanofanana ny mpamokatra.",
+          "detail_en": "Feasibility studies, project supervision, training of producers."
         }
       ],
       "poursuite": "Doctorat en sciences agronomiques, ou insertion dans l'industrie agroalimentaire.",
       "poursuite_mg": "Doktora amin'ny siansa agronomika, na asa ao amin'ny sehatra momba ny sakafo.",
+      "poursuite_en": "Doctorate in agronomic sciences, or entry into the agri-food industry.",
       "duree_mg": "2 taona",
+      "duree_en": "2 years",
       "mention_mg": "Diplaoma Injeniera amin'ny ambaratonga Mastera · Agro-biodiversité sy Tontolo iainana",
       "niveau_mg": "Mastera",
+      "niveau_en": "engineering degree",
       "metiers_mg": [
         "Injeniera momba ny famokarana biby",
         "Tompon'andraikitra amin'ny fikarohana sy ny fanohanana ara-teknika",
@@ -478,12 +633,14 @@
         "Mpanolo-tsaina momba ny fampandrosoana ny tontolo ambanivohitra"
       ],
       "duree_pleine_mg": "Faharetan'ny fiofanana: 2 taona",
-      "bac_mg": "Laisansa amin'ny Fiompiana, Tontolo iainana, Jono sy Fiompiana anaty rano ary mitovy aminy"
+      "bac_mg": "Laisansa amin'ny Fiompiana, Tontolo iainana, Jono sy Fiompiana anaty rano ary mitovy aminy",
+      "bac_en": "Bachelor’s in Livestock, Environment, Fisheries and Aquaculture and equivalents"
     },
     {
       "id": "pvtdd",
       "nom": "P.V.T.D.D. — Production Végétale Tropicale et Développement Durable",
       "nom_mg": "P.V.T.D.D. — Famokarana zavamaniry tropikaly sy fampandrosoana lovainjafy",
+      "nom_en": "P.V.T.D.D. — Tropical Plant Production and Sustainable Development",
       "niveau": "ingeniorat",
       "duree": "2 ans",
       "bac": "Licence en Agriculture, Environnement et équivalents",
@@ -491,6 +648,7 @@
       "image": "images/pub-pvtdd.jpg",
       "resume": "Formation d'ingénieur au grade de Master en sciences et technologies du vivant, biologie végétale, biotechnologie, recherche et développement durable.",
       "resume_mg": "Fanofanana ho injeniera amin'ny ambaratonga Mastera amin'ny siansa sy teknolojian'ny aina, biolojian'ny zavamaniry, bioteknika, fikarohana ary fampandrosoana lovainjafy.",
+      "resume_en": "Engineering degree at Master’s level in life sciences and technologies, plant biology, biotechnology, research and sustainable development.",
       "objectifs": [
         "Maîtriser les techniques de production végétale tropicale (maraîchage, fruits, agrumes)",
         "Conduire des essais agronomiques et des essais variétaux",
@@ -500,6 +658,11 @@
         "Mahay ny teknikan'ny famokarana zavamaniry tropikaly (fambolena legioma, voankazo, voasary)",
         "Mitarika fitsapana agronomika sy fitsapana karazana zavamaniry",
         "Mamolavola safidy hafa mahasoa ara-toe-karena sy mitahiry ny tontolo iainana"
+      ],
+      "objectifs_en": [
+        "Master tropical plant production techniques (vegetable growing, fruit, citrus)",
+        "Run agronomic and varietal trials",
+        "Develop economically viable and ecological alternatives"
       ],
       "competences": [
         "Agrobiologie et agronomie tropicale",
@@ -511,45 +674,65 @@
         "Bioteknolojia momba ny zavamaniry sy fanatsarana karazana",
         "Fanodinana ny vokatra sy toe-karena ambanivohitra"
       ],
+      "competences_en": [
+        "Agrobiology and tropical agronomy",
+        "Plant biotechnology and variety improvement",
+        "Product processing and rural economics"
+      ],
       "debouches": [
         {
           "metier": "Ingénieur agronome en production végétale",
           "metier_mg": "Injeniera momba ny famokarana zavamaniry",
+          "metier_en": "Agronomist engineer in plant production",
           "secteur": "Exploitations et sociétés agricoles",
           "secteur_mg": "Toeram-pambolena sy orinasa ara-pambolena",
+          "secteur_en": "Farms and agricultural companies",
           "detail": "Conception d'itinéraires techniques, encadrement d'équipes, pilotage de production.",
-          "detail_mg": "Famolavolana teknika fambolena, fitarihana ekipa ary fitantanana ny famokarana."
+          "detail_mg": "Famolavolana teknika fambolena, fitarihana ekipa ary fitantanana ny famokarana.",
+          "detail_en": "Design of technical routes, team supervision, production management."
         },
         {
           "metier": "Sélectionneur / améliorateur variétal",
           "metier_mg": "Mpanatsara karazana zavamaniry",
+          "metier_en": "Plant breeder / variety improver",
           "secteur": "Recherche et semences",
           "secteur_mg": "Fikarohana sy voa fambolena",
+          "secteur_en": "Research and seeds",
           "detail": "Création et évaluation de variétés adaptées au climat et aux sols de la région.",
-          "detail_mg": "Famoronana sy fanombanana karazana zavamaniry mifanaraka amin'ny toetrandro sy ny toetry ny tany any amin'ny faritra."
+          "detail_mg": "Famoronana sy fanombanana karazana zavamaniry mifanaraka amin'ny toetrandro sy ny toetry ny tany any amin'ny faritra.",
+          "detail_en": "Creation and evaluation of varieties suited to the region’s climate and soils."
         },
         {
           "metier": "Responsable qualité fruits et légumes",
           "metier_mg": "Tompon'andraikitra amin'ny kalitaon'ny voankazo sy legioma",
+          "metier_en": "Fruit and vegetable quality manager",
           "secteur": "Filière horticole",
           "secteur_mg": "Sehatry ny voankazo sy anana",
+          "secteur_en": "Horticultural sector",
           "detail": "Conditionnement, stockage, contrôle qualité, mise en marché.",
-          "detail_mg": "Famonosana, fitehirizana, fanaraha-maso ny kalitao ary fametrahana ny vokatra eny an-tsena."
+          "detail_mg": "Famonosana, fitehirizana, fanaraha-maso ny kalitao ary fametrahana ny vokatra eny an-tsena.",
+          "detail_en": "Packaging, storage, quality control, marketing."
         },
         {
           "metier": "Consultant en développement durable",
           "metier_mg": "Mpanolo-tsaina momba ny fampandrosoana lovainjafy",
+          "metier_en": "Sustainable development consultant",
           "secteur": "ONG et institutions",
           "secteur_mg": "ONG sy institiota",
+          "secteur_en": "NGOs and institutions",
           "detail": "Diagnostics de projets, agriculture de conservation, appui aux exploitations.",
-          "detail_mg": "Fanombanana tetikasa, fampiroboroboana ny fambolena miaro ny tany ary fanohanana ny toeram-pambolena."
+          "detail_mg": "Fanombanana tetikasa, fampiroboroboana ny fambolena miaro ny tany ary fanohanana ny toeram-pambolena.",
+          "detail_en": "Project assessments, conservation agriculture, support to farms."
         }
       ],
       "poursuite": "Doctorat en sciences du végétal, ou insertion dans l'agroalimentaire et les projets de développement.",
       "poursuite_mg": "Fanohizana fianarana voalaza: Doktora amin'ny siansa momba ny zavamaniry, na sehatra mifandraika amin'ny toe-karena ara-tsakafo sy ny tetikasa fampandrosoana.",
+      "poursuite_en": "Doctorate in plant sciences, or entry into agri-food and development projects.",
       "duree_mg": "2 taona",
+      "duree_en": "2 years",
       "mention_mg": "Diplaoma Injeniera amin'ny ambaratonga Mastera · Agro-biodiversité sy Tontolo iainana",
       "niveau_mg": "Mastera",
+      "niveau_en": "engineering degree",
       "metiers_mg": [
         "Injeniera momba ny famokarana zavamaniry",
         "Mpanatsara karazana zavamaniry",
@@ -557,7 +740,8 @@
         "Mpanolo-tsaina momba ny fampandrosoana lovainjafy"
       ],
       "duree_pleine_mg": "Faharetan'ny fiofanana: 2 taona",
-      "bac_mg": "Laisansa amin'ny Fambolena, Tontolo iainana ary mitovy aminy"
+      "bac_mg": "Laisansa amin'ny Fambolena, Tontolo iainana ary mitovy aminy",
+      "bac_en": "Bachelor’s in Agriculture, Environment and equivalents"
     }
   ]
 }

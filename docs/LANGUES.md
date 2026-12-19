@@ -57,3 +57,18 @@ Copier `tools/mg.json` en `tools/en.json` et traduire les valeurs ; dupliquer `b
 ## Limites actuelles
 - Les mentions légales sont en français seulement.
 - Les noms officiels (parcours, diplômes, sigles) restent en français, comme dans la brochure.
+
+
+## Anglais (`/en/`)
+
+Le site existe aussi en anglais, avec le même mécanisme que le malagasy :
+
+- `tools/en.json` : dictionnaire « texte français exact » → « traduction anglaise » (même clés que `tools/mg.json`) ;
+- les champs `*_en` de `data/*.json` (à côté des `*_mg`) : parcours, FAQ, démarches, actualités, frais, contact ;
+- les blocs `en: { … }` des textes de `js/*.js` et `tools/prerender.js` ;
+- `npm run build:mg` génère à la fois `mg/index.html` et `en/index.html` ; `npm run check:i18n` contrôle les deux langues.
+
+Sélecteur de langue : `FR | MG | EN` dans l'en-tête (et dans le menu sur téléphone). Il est généré par
+`tools/build-mg.js` ; ne pas le modifier à la main dans `mg/` ou `en/`.
+
+Pour modifier un texte anglais : texte du HTML → `tools/en.json` ; contenu des listes → champs `*_en` de `data/`.

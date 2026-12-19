@@ -28,7 +28,7 @@ const cibles = [];
 for (const f of fs.readdirSync(out)) {
   if (f.endsWith('.html') || f.endsWith('.json')) cibles.push(path.join(out, f));
 }
-for (const d of ['data', 'api', 'mg']) {
+for (const d of ['data', 'api', 'mg', 'en']) {
   const dir = path.join(out, d);
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir)) {

@@ -13,7 +13,7 @@ cp.execFileSync(process.execPath, [path.join(__dirname, 'build-mg.js')], { stdio
 cp.execFileSync(process.execPath, [path.join(__dirname, 'build-api.js')], { stdio: 'inherit' });
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
-const common = ['index.html', 'mentions-legales.html', '404.html', '503.html', 'css', 'js', 'fonts', 'images', 'data', 'mg',
+const common = ['index.html', 'mentions-legales.html', '404.html', '503.html', 'css', 'js', 'fonts', 'images', 'data', 'mg', 'en',
   'favicon.ico', 'favicon.png', 'robots.txt', 'sitemap.xml', '.well-known'];
 const items = common.concat(univ ? ['.htaccess', 'web.config'] : ['admin', '_headers', 'CNAME']);
 let n = 0;
@@ -25,7 +25,7 @@ for (const f of fs.readdirSync(path.join(root, 'api'))) {
   if (f.endsWith('.json')) { fs.copyFileSync(path.join(root, 'api', f), path.join(out, 'api', f)); n++; }
 }
 if (domain) {
-  for (const f of ['index.html', 'mg/index.html', 'robots.txt', 'sitemap.xml', '.well-known/security.txt', 'api/openapi.json']) {
+  for (const f of ['index.html', 'mg/index.html', 'en/index.html', 'robots.txt', 'sitemap.xml', '.well-known/security.txt', 'api/openapi.json']) {
     const p = path.join(out, f); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').split('www.VOTRE-DOMAINE.mg').join(domain));
   }
 }
@@ -48,7 +48,7 @@ function stamp(dir) {
 }
 const vCss = stamp(path.join(out, 'css'));
 const vJs = stamp(path.join(out, 'js'));
-for (const f of ['index.html', 'mg/index.html', 'mentions-legales.html', '404.html', '503.html']) {
+for (const f of ['index.html', 'mg/index.html', 'en/index.html', 'mentions-legales.html', '404.html', '503.html']) {
   const p = path.join(out, f);
   if (!fs.existsSync(p)) continue;
   let s = fs.readFileSync(p, 'utf8');

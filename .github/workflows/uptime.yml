@@ -30,7 +30,7 @@ jobs:
         run: |
           set -e
           failed=0
-          for url in "$SITE_URL/" "$SITE_URL/mg/" "$SITE_URL/api/index.json" "$SITE_URL/mentions-legales.html"; do
+          for url in "$SITE_URL/" "$SITE_URL/mg/" "$SITE_URL/en/" "$SITE_URL/api/index.json" "$SITE_URL/mentions-legales.html"; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$url" || echo 000)
             echo "::group::$url -> HTTP $code"
             if [ "$code" = "200" ]; then
@@ -75,7 +75,7 @@ jobs:
               'Une vérification automatique a échoué.',
               '',
               `- Site : ${{ vars.SITE_URL || 'https://iutam.univ.mg' }}`,
-              '- Pages testées : /, /mg/, /api/index.json, /mentions-legales.html',
+              '- Pages testées : /, /mg/, /en/, /api/index.json, /mentions-legales.html',
               '',
               'À faire : vérifier le déploiement, le certificat, puis relancer le travail :',
               '`npm run build && npm run build:site`',

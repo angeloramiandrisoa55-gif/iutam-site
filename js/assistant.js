@@ -16,7 +16,8 @@
   'use strict';
 
   var root = document.documentElement.dataset.root || '';
-  var LANG = document.documentElement.lang === 'mg' ? 'mg' : 'fr';
+  var LANG = document.documentElement.lang;
+  if (LANG !== 'mg' && LANG !== 'en') LANG = 'fr';
 
   /* ------------------------------------------------------------------ textes */
 
@@ -86,6 +87,39 @@
         formation: ['Jereo ny lalam-piofanana', 'formations'],
         contact: ["Mankanesa any amin'ny fifandraisana", 'contact']
       }
+    },
+    en: {
+      fab: 'Ask a question',
+      fabLabel: 'Open the IUTAM assistant',
+      title: 'IUTAM Assistant',
+      sub: 'Official information',
+      close: 'Close the assistant',
+      placeholder: 'Type your question…',
+      send: 'Send',
+      note: 'Your messages are not saved.',
+      typing: 'The assistant is typing…',
+      welcome: 'Hello! I am the IUTAM assistant. I answer your questions about admission, fees, programmes and contact, using the official information. Choose a topic or type your question.',
+      greet: 'Hello! How can I help you?',
+      how: 'I am doing well, thank you! How can I help you?',
+      thanks: 'My pleasure! If you have another question, I am here.',
+      bye: 'Goodbye and have a nice day! Feel free to come back.',
+      who: 'I am the virtual assistant of IUTAM. I am not a person: I search the official information on the site and only answer with verified information. For anything else, the secretariat will reply.',
+      help: 'Here are the topics I can help you with:',
+      cat: 'Here are the frequently asked questions about “%s”:',
+      related: 'You can also ask:',
+      none: 'I do not have this information in IUTAM’s official data. For a reliable answer, please contact the secretariat directly.',
+      call: 'Call the secretariat',
+      mail: 'E-mail the secretariat',
+      report: 'Report this question',
+      subject: 'Unanswered question',
+      body: 'Hello, here is my question: “%s”',
+      error: 'The information is temporarily unavailable. Please contact the secretariat.',
+      links: {
+        admission: ['See the admission requirements', 'admission'],
+        frais: ['See the fee schedule', 'frais'],
+        formation: ['See the programmes', 'formations'],
+        contact: ['Go to the Contact section', 'contact']
+      }
     }
   };
   var T = UI[LANG];
@@ -111,7 +145,10 @@
     'ni mais donc or car que qui dont ne pas plus moins tres trop si en y dans sur sous par pour avec sans chez vers entre apres avant ' +
     'depuis pendant lors alors aussi encore deja meme temps moi toi lui ici cherche chercher cherchons souhaite souhaiter voudrais aimerais besoin savoir sais connaitre svp stp plait information informations infos info renseignements renseignement voici voila s m t j n qu iutam ' +
     'ny sy ao eo ho no ve ary na ka dia izay iza inona ahoana ohatrinona rehefa raha amin an i ilay io ity ireo izany any eto mba hoe ' +
-    'fa tsy misy afaka azo ianao aho izahay isika izy ireo'
+    'fa tsy misy afaka azo ianao aho izahay isika izy ireo ' +
+    'what which who whom whose where when why how much many is are was were be been am do does did can could may might will would shall should ' +
+    'i you he she it we they me my your our their the a an of to in on at by for with from about and or but not no yes if this that these those ' +
+    'there here please tell want need would like know looking find'
   );
 
   function stem(t) {
@@ -126,24 +163,24 @@
 
   /* familles de mots : permettent de comprendre « combien ça coûte » = « frais » */
   var CONCEPTS = {
-    frais: 'frais prix cout couts coute coutent couter tarif tarifs cher payer paiement paiements verser versement tranche tranches montant droit droits scolarite saram sarany vidiny vola aloa fandoavana mandoa',
-    bourse: 'bourse bourses aide aides financement financier financiere vatsim fanampiana',
-    admission: 'admission admissions admis admettre inscription inscriptions inscrire inscrit candidature candidater candidat candidats postuler condition conditions entree entrer integrer rejoindre fepetra fidirana hiditra fisoratana anarana mangataka fangatahana mpangataka',
-    dossier: 'dossier dossiers piece pieces document documents deposer depot antontan taratasy atolotra ametrahana',
-    bac: 'bac baccalaureat serie series bakalorea sokajy',
-    licence: 'licence licences laisansa pro professionnelle professionnel matihanina',
-    master: 'master ingenieur ingenieurs ingeniorat injeniera',
-    stage: 'stage stages stagiaire entreprise entreprises orinasa',
-    formation: 'formation formations parcours filiere filieres cursus programme organisee organisation lalam piofanana fandaminana rafitra',
-    diplome: 'diplome diplomes delivre delivres mari pahaizana',
-    lieu: 'aiza adresse situe situee localisation localiser trouve trouver plan carte acces adiresy',
-    contact: 'contact contacter contactez telephone telephoner tel appeler appel joindre numero email mail courriel mailaka secretariat sekreteria mifandray mifandraisa hifandraisana fifandraisana telefaonina laharana antsoy',
-    visite: 'visite visiter visiteur rendez rdv passer venir accueil manatona',
-    campus: 'logement loger heberger hebergement dortoir residence cite chambre restaurant restauration cantine manger repas fisakafoana honenana',
-    travail: 'travailler travail emploi cours distance ligne vae experience miasa lavitra mitohy traikefa',
-    duree: 'duree dure durer ans annees an annee semestre semestres maharitra taona',
-    places: 'places place nombre limite limites effectif capacite quota voafetra',
-    site: 'site web internet facebook reseaux sociaux malagasy langue tranonkala tambajotra sosialy teny'
+    frais: 'frais prix cout couts coute coutent couter tarif tarifs cher payer paiement paiements verser versement tranche tranches montant droit droits scolarite saram sarany vidiny vola aloa fandoavana mandoa fees fee cost costs price prices tuition pay paying payment payments instalment instalments installment installments amount amounts expensive cheap charge charges',
+    bourse: 'bourse bourses aide aides financement financier financiere vatsim fanampiana scholarship scholarships grant grants aid financial funding bursary',
+    admission: 'admission admissions admis admettre inscription inscriptions inscrire inscrit candidature candidater candidat candidats postuler condition conditions entree entrer integrer rejoindre fepetra fidirana hiditra fisoratana anarana mangataka fangatahana mpangataka admission admissions apply applying application applications register registering registration enrol enroll enrolment enrollment join requirements requirement eligible eligibility candidate candidates condition conditions',
+    dossier: 'dossier dossiers piece pieces document documents deposer depot antontan taratasy atolotra ametrahana file files document documents submit submission deposit papers',
+    bac: 'bac baccalaureat serie series bakalorea sokajy baccalaureate bac series',
+    licence: 'licence licences laisansa pro professionnelle professionnel matihanina bachelor bachelors professional',
+    master: 'master ingenieur ingenieurs ingeniorat injeniera master masters engineer engineers engineering',
+    stage: 'stage stages stagiaire entreprise entreprises orinasa internship internships placement placements traineeship company companies',
+    formation: 'formation formations parcours filiere filieres cursus programme organisee organisation lalam piofanana fandaminana rafitra programme programmes program programs course courses curriculum training organised organized pathway pathways',
+    diplome: 'diplome diplomes delivre delivres mari pahaizana degree degrees diploma diplomas awarded certificate',
+    lieu: 'aiza adresse situe situee localisation localiser trouve trouver plan carte acces adiresy where located location address map directions find campus',
+    contact: 'contact contacter contactez telephone telephoner tel appeler appel joindre numero email mail courriel mailaka secretariat sekreteria mifandray mifandraisa hifandraisana fifandraisana telefaonina laharana antsoy contact phone telephone call email mail secretariat reach',
+    visite: 'visite visiter visiteur rendez rdv passer venir accueil manatona visit visiting appointment reception',
+    campus: 'logement loger heberger hebergement dortoir residence cite chambre restaurant restauration cantine manger repas fisakafoana honenana housing accommodation dormitory residence canteen restaurant food room',
+    travail: 'travailler travail emploi cours distance ligne vae experience miasa lavitra mitohy traikefa work working job employment remote distance online evening',
+    duree: 'duree dure durer ans annees an annee semestre semestres maharitra taona duration long years year semester semesters',
+    places: 'places place nombre limite limites effectif capacite quota voafetra places seats number limited capacity quota',
+    site: 'site web internet facebook reseaux sociaux malagasy langue tranonkala tambajotra sosialy teny website site internet facebook social media english language languages'
   };
   var CONCEPT_OF = {};
   Object.keys(CONCEPTS).forEach(function (key) {
@@ -172,7 +209,7 @@
   var ready = false;
 
   function pick(obj, key) {
-    return (LANG === 'mg' ? obj[key + '_mg'] : obj[key]) || obj[key] || obj[key + '_mg'] || '';
+    return (LANG !== 'fr' ? obj[key + '_' + LANG] : obj[key]) || obj[key] || obj[key + '_mg'] || '';
   }
 
   function tidy(s) {
@@ -188,8 +225,8 @@
     (data.groupes || []).forEach(function (g) {
       var group = { id: g.id, title: tidy(pick(g, 'titre')), items: [] };
       (g.questions || []).forEach(function (q) {
-        var inQ = bag((q.q || '') + ' ' + (q.q_mg || ''));
-        var inA = bag((q.r || '') + ' ' + (q.r_mg || ''));
+        var inQ = bag((q.q || '') + ' ' + (q.q_mg || '') + ' ' + (q.q_en || ''));
+        var inA = bag((q.r || '') + ' ' + (q.r_mg || '') + ' ' + (q.r_en || ''));
         var w = {};
         Object.keys(inQ).forEach(function (t) { w[t] = (w[t] || 0) + 3; });
         Object.keys(inA).forEach(function (t) { w[t] = (w[t] || 0) + Math.min(inA[t], 2); });
@@ -197,7 +234,7 @@
           group: g.id,
           q: pick(q, 'q'),
           r: pick(q, 'r'),
-          nq: norm(q.q) + '|' + norm(q.q_mg),
+          nq: norm(q.q) + '|' + norm(q.q_mg) + '|' + norm(q.q_en),
           qw: inQ,
           w: w
         };
@@ -264,12 +301,12 @@
     return s.replace(/\s+/g, ' ').trim();
   }
 
-  var GREET = ['bonjour', 'bonsoir', 'salut', 'coucou', 'hello', 'hi', 'hey', 'allo', 'bjr', 'slt', 'salama', 'manao ahoana', 'mbola salama', 'akory', 'salama tompoko'];
-  var THANKS = ['merci', 'merci beaucoup', 'thanks', 'thank you', 'misaotra', 'misaotra indrindra', 'mankasitraka', 'super', 'parfait', 'tres bien', 'ok', 'okay', 'daccord', 'd accord', 'tsara'];
-  var BYE = ['au revoir', 'aurevoir', 'a bientot', 'bye', 'bonne journee', 'bonne soiree', 'veloma', 'mandra pihaona'];
-  var HOW = ['ca va', 'comment ca va', 'comment allez vous', 'comment vas tu', 'comment tu vas', 'tu vas bien', 'vous allez bien', 'manao ahoana ianao', 'tsara ve ianao'];
-  var WHO = ['qui es tu', 'qui etes vous', 'tu es qui', 'vous etes qui', 'tu es un robot', 'es tu un robot', 'etes vous un robot', 'tu es une ia', 'es tu une ia', 'chatbot', 'comment tu t appelles', 'ton nom', 'ianao iza', 'iza ianao'];
-  var HELP = ['aide', 'aide moi', 'aidez moi', 'help', 'que peux tu faire', 'que pouvez vous faire', 'que sais tu faire', 'options', 'menu', 'fanampiana', 'afaka manampy'];
+  var GREET = ['bonjour', 'bonsoir', 'salut', 'coucou', 'hello', 'hi', 'hey', 'allo', 'bjr', 'slt', 'salama', 'manao ahoana', 'mbola salama', 'akory', 'salama tompoko', 'good morning', 'good afternoon', 'good evening', 'greetings'];
+  var THANKS = ['merci', 'merci beaucoup', 'thanks', 'thank you', 'misaotra', 'misaotra indrindra', 'mankasitraka', 'super', 'parfait', 'tres bien', 'ok', 'okay', 'daccord', 'd accord', 'tsara', 'thank you very much', 'thanks a lot', 'great', 'perfect', 'awesome', 'got it'];
+  var BYE = ['au revoir', 'aurevoir', 'a bientot', 'bye', 'bonne journee', 'bonne soiree', 'veloma', 'mandra pihaona', 'goodbye', 'good bye', 'see you', 'see you later', 'have a nice day'];
+  var HOW = ['ca va', 'comment ca va', 'comment allez vous', 'comment vas tu', 'comment tu vas', 'tu vas bien', 'vous allez bien', 'manao ahoana ianao', 'tsara ve ianao', 'how are you', 'how are you doing', 'how do you do'];
+  var WHO = ['qui es tu', 'qui etes vous', 'tu es qui', 'vous etes qui', 'tu es un robot', 'es tu un robot', 'etes vous un robot', 'tu es une ia', 'es tu une ia', 'chatbot', 'comment tu t appelles', 'ton nom', 'ianao iza', 'iza ianao', 'who are you', 'are you a robot', 'are you a bot', 'are you human', 'what is your name', 'your name'];
+  var HELP = ['aide', 'aide moi', 'aidez moi', 'help', 'que peux tu faire', 'que pouvez vous faire', 'que sais tu faire', 'options', 'menu', 'fanampiana', 'afaka manampy', 'what can you do', 'what can you help with', 'how can you help', 'help me'];
 
   function intent(text) {
     var nt = norm(text);

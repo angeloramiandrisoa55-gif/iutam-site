@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
-const pages = ['index.html', 'mg/index.html', 'mentions-legales.html', '404.html', '503.html'];
+const pages = ['index.html', 'mg/index.html', 'en/index.html', 'mentions-legales.html', '404.html', '503.html'];
 
 let errors = 0, warnings = 0;
 const err = m => { console.error('  ERREUR  ' + m); errors++; };
@@ -78,7 +78,7 @@ for (const page of pages) {
   // Les pages d'erreur ne sont pas indexées : pas de canonique.
   if (!isErrorPage && !html.includes('rel="canonical"')) err('balise manquante : rel="canonical"');
   if (isErrorPage && !/name="robots"[^>]*noindex/.test(html)) err('page d\'erreur sans balise noindex');
-  if (!/lang="(fr|mg)"/.test(html)) err('attribut lang absent ou incorrect');
+  if (!/lang="(fr|mg|en)"/.test(html)) err('attribut lang absent ou incorrect');
 }
 
 console.log(`\n${errors} erreur(s), ${warnings} avertissement(s).`);

@@ -14,7 +14,8 @@
   'use strict';
 
   var root = document.documentElement.dataset.root || '';
-  var LANG = document.documentElement.lang === 'mg' ? 'mg' : 'fr';
+  var LANG = document.documentElement.lang;
+  if (LANG !== 'mg' && LANG !== 'en') LANG = 'fr';
 
   var T = {
     fr: {
@@ -46,6 +47,21 @@
       saved: 'Voarakitra ny fisoratana anarana.',
       subscribe: 'Hisoratra anarana',
       subscribed: 'Misaotra ! Voasoratra anarana amin\'ny taratasy fampitam-baovao ianao.'
+    },
+    en: {
+      sending: 'Sending…',
+      ok: 'Thank you! Your message has been sent, we will reply shortly.',
+      ko: 'Sending failed. Please try again or call the secretariat.',
+      offline: 'Direct sending is unavailable: your message has been prepared in your e-mail application.',
+      required: 'This field is required.',
+      email: 'Please enter a valid e-mail address.',
+      short: 'Message too short (10 characters minimum).',
+      consent: 'Your consent is required to process your request.',
+      tooLong: 'This field is too long.',
+      rate: 'Too many submissions from this device. Please try again later.',
+      saved: 'Subscription saved.',
+      subscribe: 'Subscribe',
+      subscribed: 'Thank you! You are subscribed to the newsletter.'
     }
   }[LANG];
 
@@ -258,13 +274,20 @@
   //    la plateforme officielle d'inscription de l'Université ;
   //  - sinon : le bouton mène au formulaire, déjà prérempli (sujet + modèle de message),
   //    qui part par la même API / messagerie que le formulaire de contact.
-  var I = LANG === 'mg' ? {
-    sujet: 'Fisoratana anarana',
-    msg: "Arahaba,\nTe hisoratra anarana ao amin'ny IUTAM aho.\n\nLalam-piofanana tiana : \nAmbaratonga (Laisansa / Mastera) : \nBakalorea (andiany, taona) na Laisansa : \nTelefaona : \n"
-  } : {
-    sujet: 'Pré-inscription',
-    msg: "Bonjour,\nJe souhaite m'inscrire à l'IUTAM.\n\nParcours souhaité : \nNiveau (Licence / Master) : \nBaccalauréat (série, année) ou Licence : \nTéléphone : \n"
-  };
+  var I = {
+    fr: {
+      sujet: 'Pré-inscription',
+      msg: "Bonjour,\nJe souhaite m'inscrire à l'IUTAM.\n\nParcours souhaité : \nNiveau (Licence / Master) : \nBaccalauréat (série, année) ou Licence : \nTéléphone : \n"
+    },
+    mg: {
+      sujet: 'Fisoratana anarana',
+      msg: "Arahaba,\nTe hisoratra anarana ao amin'ny IUTAM aho.\n\nLalam-piofanana tiana : \nAmbaratonga (Laisansa / Mastera) : \nBakalorea (andiany, taona) na Laisansa : \nTelefaona : \n"
+    },
+    en: {
+      sujet: 'Pre-registration',
+      msg: "Hello,\nI would like to enrol at IUTAM.\n\nProgramme of interest: \nLevel (Bachelor’s / Master’s): \nBaccalaureate (series, year) or Bachelor’s: \nTelephone: \n"
+    }
+  }[LANG];
 
   function initInscription(cfg) {
     var btns = document.querySelectorAll('.cta[data-cta="inscription"]');

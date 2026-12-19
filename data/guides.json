@@ -5,40 +5,53 @@
       "icone": "📝",
       "titre": "Préparer son dossier d'inscription",
       "titre_mg": "Fanomanana ny antontan-taratasy fisoratana anarana",
+      "titre_en": "Preparing your registration file",
       "resume": "Pièces à fournir et étapes d'inscription",
       "resume_mg": "Antontan-taratasy ilaina sy dingana amin'ny fisoratana anarana",
+      "resume_en": "Documents to provide and registration steps",
       "duree": "environ 1 semaine",
       "duree_mg": "manodidina ny iray herinandro",
+      "duree_en": "about 1 week",
       "etapes": [
         {
           "t": "1. Vérifier l'éligibilité",
           "t_mg": "1. Hamaky ny mety ho anarana",
+          "t_en": "1. Check your eligibility",
           "d": "Votre série de baccalauréat est-elle acceptée pour le parcours visé ? Agriculture, Élevage et Pêche et Aquaculture acceptent C, D, S, OSE et Agricole ; Environnement accepte en plus A2.",
-          "d_mg": "Ny sokajy bakalaoraly anao dia ekaina ve amin'ny lilan-tanana tianao ? Ny Fambolena, ny Fiompiana ary ny Jono sy Fiompiana Trondro dia ekaina ny C, D, S, OSE ary Agricole ; ny Tontolo iainana dia ekaina koa ny A2."
+          "d_mg": "Ny sokajy bakalaoraly anao dia ekaina ve amin'ny lilan-tanana tianao ? Ny Fambolena, ny Fiompiana ary ny Jono sy Fiompiana Trondro dia ekaina ny C, D, S, OSE ary Agricole ; ny Tontolo iainana dia ekaina koa ny A2.",
+          "d_en": "Is your baccalaureate series accepted for the programme you want? Agriculture, Livestock and Fisheries and Aquaculture accept C, D, S, OSE and Agricultural; Environment also accepts A2."
         },
         {
           "t": "2. Constituer les pièces",
           "t_mg": "2. Manangona ny antontan-taratasy",
+          "t_en": "2. Gather the documents",
           "d": "Préparez une photocopie lisible du baccalauréat, le relevé de notes du baccalauréat, une pièce d'identité, quatre photos d'identité, le certificat de scolarité et, le cas échéant, les justificatifs de bourse ou de dispense.",
-          "d_mg": "Manomàna farano dikan-kopey azo verina ny bakalaoraly, ny karatra ny naoty ny bakalaoraly, ny karam-pihidentity, ny sary fanalahidy efatra, ny tapakila fisoratana anarana ary, raha ilaina, ny porofo fanaovana fandoavana na fangatahana fangatahana."
+          "d_mg": "Manomàna farano dikan-kopey azo verina ny bakalaoraly, ny karatra ny naoty ny bakalaoraly, ny karam-pihidentity, ny sary fanalahidy efatra, ny tapakila fisoratana anarana ary, raha ilaina, ny porofo fanaovana fandoavana na fangatahana fangatahana.",
+          "d_en": "Prepare a legible photocopy of your baccalaureate, the baccalaureate transcript, an identity document, four passport photos, the school certificate and, where applicable, scholarship or exemption supporting documents."
         },
         {
           "t": "3. Remplir et signer",
           "t_mg": "3. Manoratra sy manao sonia",
+          "t_en": "3. Fill in and sign",
           "d": "Le dossier comporte un formulaire d'inscription à compléter, signer et dater. Vérifiez que chaque page est signée.",
-          "d_mg": "Ny antontan-taratasy dia misy taratasy fisoratana anarana tokony hofenoina, hasoniana ary hanomeana daty. Hamarino fa soniana ny pejy tsirairay."
+          "d_mg": "Ny antontan-taratasy dia misy taratasy fisoratana anarana tokony hofenoina, hasoniana ary hanomeana daty. Hamarino fa soniana ny pejy tsirairay.",
+          "d_en": "The file includes a registration form to complete, sign and date. Check that every page is signed."
         },
         {
           "t": "4. Déposer au secrétariat",
           "t_mg": "4. Manatotra amin’ny Sekreteria",
+          "t_en": "4. Submit to the secretariat",
           "d": "Déposez le dossier complet au secrétariat de l'IUTAM (campus d'Ambondrona) ou à l'annexe d'Antsohihy. Conservez une copie ou une photo de chaque pièce.",
-          "d_mg": "Atolotra ny antontan-taratasy feno ao amin'ny Sekreteria ny IUTAM (campus Ambondrona) na amin'ny annexe Antsohihy. Mitahiry kopey na sary ny antontan-taratasy tsirairay."
+          "d_mg": "Atolotra ny antontan-taratasy feno ao amin'ny Sekreteria ny IUTAM (campus Ambondrona) na amin'ny annexe Antsohihy. Mitahiry kopey na sary ny antontan-taratasy tsirairay.",
+          "d_en": "Submit the complete file to the IUTAM secretariat (Ambondrona campus) or to the Antsohihy annex. Keep a copy or a photo of every document."
         },
         {
           "t": "5. Confirmer l'inscription",
           "t_mg": "5. Manamarina ny fisoratana anarana",
+          "t_en": "5. Confirm your registration",
           "d": "Récupérez le récépissé et la liste des matières. Notez les dates de paiement des tranches : elles sont dues même en cas de retard d'inscription.",
-          "d_mg": "Raiso ny tapakila fisoratana anarana sy ny lisitry ny taranja. Teeo ny daty fandoavana ny fandoavana isaky ny tapany (tranche): tsy maintsy aloha izy ireo na dia tara aza ny fisoratana anarana."
+          "d_mg": "Raiso ny tapakila fisoratana anarana sy ny lisitry ny taranja. Teeo ny daty fandoavana ny fandoavana isaky ny tapany (tranche): tsy maintsy aloha izy ireo na dia tara aza ny fisoratana anarana.",
+          "d_en": "Collect the receipt and the list of subjects. Note the payment dates for the instalments: they are due even if registration is late."
         }
       ],
       "pieces": [
@@ -57,42 +70,62 @@
         "Tapakila fisoratana anarana ny taona teo aloha",
         "Porofo fanaovana bursa na fangatahana (raha ilaina)"
       ],
+      "pieces_en": [
+        "Photocopy of the baccalaureate",
+        "Baccalaureate transcript",
+        "Valid identity document",
+        "Four passport photos",
+        "School certificate from the previous year",
+        "Scholarship or exemption supporting document (if applicable)"
+      ],
       "intro": "Les pièces à réunir et les étapes à suivre pour déposer un dossier complet, sans retour du secrétariat.",
-      "intro_mg": "Fanazavana momba ireo antontan-taratasy ilaina sy ny dingana arahina mba hahafahana mametraka antontan-taratasy feno, ka hampihenana ny mety hiverenan'ny fangatahana noho ny tsy fahampian'ny antontan-taratasy."
+      "intro_mg": "Fanazavana momba ireo antontan-taratasy ilaina sy ny dingana arahina mba hahafahana mametraka antontan-taratasy feno, ka hampihenana ny mety hiverenan'ny fangatahana noho ny tsy fahampian'ny antontan-taratasy.",
+      "intro_en": "The documents to gather and the steps to follow to submit a complete file, without being sent back by the secretariat."
     },
     {
       "id": "bourse",
       "icone": "🎓",
       "titre": "Demander une bourse ou une aide financière",
       "titre_mg": "Fangatahana vatsim-pianarana na fanampiana ara-bola",
+      "titre_en": "Applying for a scholarship or financial aid",
       "resume": "Bourses d'État et aides financières",
       "resume_mg": "Vatsim-pianarana omen'ny Fanjakana sy fanampiana ara-bola",
+      "resume_en": "State scholarships and financial aid",
       "duree": "1 à 3 mois",
       "duree_mg": "iray ka hatramin'ny telo volana",
+      "duree_en": "1 to 3 months",
       "etapes": [
         {
           "t": "1. Identifier l'aide visée",
           "t_mg": "1. Hamaky ny vatsim-pianarana tiana",
+          "t_en": "1. Identify the aid you are applying for",
           "d": "Bourse d'État (bourse du Gouvernement), aide à l'inscription et aux frais de scolarité, aide d'urgence : les dispositifs diffèrent. Le service des bourses de l'Université de Mahajanga vous oriente vers le bon guichet.",
-          "d_mg": "Vatsim-pianarana omen'ny Fanjakana, fanampiana amin'ny fisoratana anarana sy ny saram-pianarana, fanampiana maika: samy hafa ny rafitra tsirairay. Ny sampan'asa misahana ny vatsim-pianarana ao amin'ny Anjerimanontolon'i Mahajanga no mitarika anao any amin'ny birao mety."
+          "d_mg": "Vatsim-pianarana omen'ny Fanjakana, fanampiana amin'ny fisoratana anarana sy ny saram-pianarana, fanampiana maika: samy hafa ny rafitra tsirairay. Ny sampan'asa misahana ny vatsim-pianarana ao amin'ny Anjerimanontolon'i Mahajanga no mitarika anao any amin'ny birao mety.",
+          "d_en": "State scholarship (Government grant), aid for registration and tuition fees, emergency aid: the schemes differ. The scholarship office of the University of Mahajanga directs you to the right desk."
         },
         {
           "t": "2. Réunir les justificatifs",
           "t_mg": "2. Manangona ny antontan-taratasy",
+          "t_en": "2. Gather the supporting documents",
           "d": "Relevé de notes du baccalauréat, attestation de scolarité, certificat de non-redevance, fiche de revenus du responsable légal, et le formulaire de demande de l'organisme concerné.",
-          "d_mg": "Karatra ny naoty ny bakalaoraly, porofo fisoratana anarana, tapakila tsy mbola nandoa ny saram-pianarana, taratasy momba ny vola miditra amin'ny mpiantoka, ary ny taratasy fangatahana amin'ny rafitra ilaina."
+          "d_mg": "Karatra ny naoty ny bakalaoraly, porofo fisoratana anarana, tapakila tsy mbola nandoa ny saram-pianarana, taratasy momba ny vola miditra amin'ny mpiantoka, ary ny taratasy fangatahana amin'ny rafitra ilaina.",
+          "d_en": "Baccalaureate transcript, school certificate, certificate of no outstanding fees, legal guardian’s income statement, and the application form of the body concerned."
         },
         {
           "t": "3. Déposer dans les délais",
           "t_mg": "3. Manatotra ara-potoana",
+          "t_en": "3. Submit on time",
           "d": "Les appels à candidatures sont annuels et les délais courts, souvent quelques semaines après la rentrée. Se renseigner dès l'ouverture des inscriptions : une demande hors délai est rarement acceptée.",
-          "d_mg": "Ny fiantsoana mpangatahana dia isaky ny taona ary ny vaninandro fohy, matetika herinandro vitsy taorian'ny fandrosoana. Mifandraisa mivantana rehefa misokatra ny fisoratana anarana: tsy mora ekena ny fangatahana lavitra."
+          "d_mg": "Ny fiantsoana mpangatahana dia isaky ny taona ary ny vaninandro fohy, matetika herinandro vitsy taorian'ny fandrosoana. Mifandraisa mivantana rehefa misokatra ny fisoratana anarana: tsy mora ekena ny fangatahana lavitra.",
+          "d_en": "Calls for applications are annual and deadlines are short, often a few weeks after the start of the year. Enquire as soon as registrations open: a late application is rarely accepted."
         },
         {
           "t": "4. Suivre le dossier",
           "t_mg": "4. Manaraka ny antontan-taratasy",
+          "t_en": "4. Follow up your file",
           "d": "Conservez une trace écrite de chaque dépôt et demandez un accusé de réception. Le secrétariat de l'IUTAM peut vérifier l'état de votre dossier auprès de l'organisme financeur.",
-          "d_mg": "Mitahiry traikefa soratana ny fametrahamana tsirairay ary angataka porofo fandraisana. Ny Sekreteria ny IUTAM dia afaka manamarina ny toe-javatra ny antontan-taratasy-nao amin'ny rafitra mpamatsy vola."
+          "d_mg": "Mitahiry traikefa soratana ny fametrahamana tsirairay ary angataka porofo fandraisana. Ny Sekreteria ny IUTAM dia afaka manamarina ny toe-javatra ny antontan-taratasy-nao amin'ny rafitra mpamatsy vola.",
+          "d_en": "Keep a written record of every submission and ask for an acknowledgement of receipt. The IUTAM secretariat can check the status of your file with the funding body."
         }
       ],
       "pieces": [
@@ -109,42 +142,61 @@
         "Taratasy momba ny vola miditra amin'ny mpiantoka",
         "Taratasy fangatahana amin'ny rafitra mpamatsy vola"
       ],
+      "pieces_en": [
+        "Baccalaureate transcript",
+        "Current school certificate",
+        "Certificate of no outstanding fees",
+        "Legal guardian’s income statement",
+        "Application form of the funding body"
+      ],
       "intro": "Bourses d'État, aide aux frais de scolarité : qui décide, comment faire, et à quel moment.",
-      "intro_mg": "Fanazavana momba ny vatsim-pianarana omen'ny Fanjakana sy ny fanampiana amin'ny saram-pianarana: ireo afaka mangataka, ny fomba fangatahana ary ny fe-potoana tokony hanatanterahana izany."
+      "intro_mg": "Fanazavana momba ny vatsim-pianarana omen'ny Fanjakana sy ny fanampiana amin'ny saram-pianarana: ireo afaka mangataka, ny fomba fangatahana ary ny fe-potoana tokony hanatanterahana izany.",
+      "intro_en": "State scholarships, tuition aid: who decides, how to apply, and when."
     },
     {
       "id": "stages",
       "icone": "🎯",
       "titre": "Organiser son stage",
       "titre_mg": "Fanomanana ny fiofanana eny amin'ny toeram-piasana",
+      "titre_en": "Organising your internship",
       "resume": "Recherche, convention et rapport de stage",
       "resume_mg": "Fitadiavana toerana, fifanarahana ary tatitra momba ny fiofanana",
+      "resume_en": "Search, agreement and internship report",
       "duree": "selon le calendrier",
       "duree_mg": "araka ny kalandrie",
+      "duree_en": "depending on the calendar",
       "etapes": [
         {
           "t": "1. Choisir une structure d'accueil",
           "t_mg": "1. Manidy toerana fandraisana",
+          "t_en": "1. Choose a host organisation",
           "d": "Une exploitation agricole, un atelier d'élevage, un bureau d'études, une ONG, un laboratoire ou une entreprise agroalimentaire. Les stages en milieu professionnel sont répartis en L1 (imprégnation), L2 (ouvrier), L3 (mémoire) et M2 (mémoire d'ingéniorat).",
-          "d_mg": "Tantara fambolena, toeram-piompiana, ofisina fanadihadiana, ONG, laboratoary na orinasa sakafo. Ny fanazaran-tena ao amin'ny tontolon'ny asa dia zaraina amin'ny L1 (fampidirana), L2 (mpiasa), L3 (taratasy fanaovan-tsoratra) ary M2 (taratasy fanaovan-tsoratra injeniora)."
+          "d_mg": "Tantara fambolena, toeram-piompiana, ofisina fanadihadiana, ONG, laboratoary na orinasa sakafo. Ny fanazaran-tena ao amin'ny tontolon'ny asa dia zaraina amin'ny L1 (fampidirana), L2 (mpiasa), L3 (taratasy fanaovan-tsoratra) ary M2 (taratasy fanaovan-tsoratra injeniora).",
+          "d_en": "A farm, a livestock unit, a consulting firm, an NGO, a laboratory or an agri-food company. Internships in professional settings are spread over L1 (introductory), L2 (work-placement), L3 (thesis) and M2 (engineering thesis)."
         },
         {
           "t": "2. Signer la convention de stage",
           "t_mg": "2. Manao sonia ny fifanarahana",
+          "t_en": "2. Sign the internship agreement",
           "d": "La convention est établie en trois exemplaires (étudiant, entreprise, IUTAM). Le secrétariat vous fournit le modèle. Faites-la viser par l'encadrant de l'IUTAM avant le début du stage.",
-          "d_mg": "Ny fifanarahana dia misy kopia telo (mpianatra, orinasa, IUTAM). Ny Sekreteria dia manome ny modely. Ataovy soniana ny mpitantana ny IUTAM alohan'ny fanombohana ny fanazaran-tena."
+          "d_mg": "Ny fifanarahana dia misy kopia telo (mpianatra, orinasa, IUTAM). Ny Sekreteria dia manome ny modely. Ataovy soniana ny mpitantana ny IUTAM alohan'ny fanombohana ny fanazaran-tena.",
+          "d_en": "The agreement is drawn up in three copies (student, company, IUTAM). The secretariat provides the template. Have it approved by the IUTAM supervisor before the internship starts."
         },
         {
           "t": "3. Travailler avec l'encadrant",
           "t_mg": "3. Miasa miaraka amin’ny mpitantana",
+          "t_en": "3. Work with your supervisor",
           "d": "Fixez le plan de travail, les objectifs et la fréquence des points. En L3 et M2, le sujet de mémoire doit être arrêté avec l'encadrant académique avant la fin du premier semestre.",
-          "d_mg": "Arahaba ny tetik'asa, ny tanjona sy ny fotoana hanaovana ny fanapahan-kevitra. Amin'ny L3 sy M2, ny lohahevitra ny taratasy fanaovan-tsoratra dia tsy maintsy faranina miaraka amin'ny mpitantana ara-pianarana alohan'ny fiafarana ny semestera voalohany."
+          "d_mg": "Arahaba ny tetik'asa, ny tanjona sy ny fotoana hanaovana ny fanapahan-kevitra. Amin'ny L3 sy M2, ny lohahevitra ny taratasy fanaovan-tsoratra dia tsy maintsy faranina miaraka amin'ny mpitantana ara-pianarana alohan'ny fiafarana ny semestera voalohany.",
+          "d_en": "Set the work plan, objectives and frequency of check-ins. In L3 and M2, the thesis topic must be agreed with the academic supervisor before the end of the first semester."
         },
         {
           "t": "4. Rédiger et soutenir",
           "t_mg": "4. Mamorona ny tatitra ary manao fanazavana",
+          "t_en": "4. Write and defend",
           "d": "Le rapport suit le plan fourni par l'IUTAM. La soutenance a lieu devant un jury composé d'enseignants de l'IUTAM et de partenaires professionnels.",
-          "d_mg": "Ny tatitra dia manaraka ny fandaharana omena ny IUTAM. Ny fanazavana dia atao eo anolohan'ny filankevitra misy mpampianatra avy amin'ny IUTAM sy mpanjara eo amin'ny sehatra."
+          "d_mg": "Ny tatitra dia manaraka ny fandaharana omena ny IUTAM. Ny fanazavana dia atao eo anolohan'ny filankevitra misy mpampianatra avy amin'ny IUTAM sy mpanjara eo amin'ny sehatra.",
+          "d_en": "The report follows the outline provided by IUTAM. The defence takes place before a jury made up of IUTAM teachers and professional partners."
         }
       ],
       "pieces": [
@@ -159,8 +211,15 @@
         "Fifanarahana fanazaran-tena voasonia telo",
         "Porofo fanabeazana ny mpitantana ao amin'ny toerana fandraisana"
       ],
+      "pieces_en": [
+        "Cover letter",
+        "Up-to-date CV",
+        "Internship agreement signed in three copies",
+        "Supervision certificate from the host organisation"
+      ],
       "intro": "Trouver une structure d'accueil, signer la convention et préparer son rapport de stage.",
-      "intro_mg": "Fitadiavana toeram-pandraisana, fanaovan-tsonia ny fifanarahana ary fanomanana ny tatitra momba ny fiofanana."
+      "intro_mg": "Fitadiavana toeram-pandraisana, fanaovan-tsonia ny fifanarahana ary fanomanana ny tatitra momba ny fiofanana.",
+      "intro_en": "Find a host organisation, sign the agreement and prepare your internship report."
     }
   ]
 }

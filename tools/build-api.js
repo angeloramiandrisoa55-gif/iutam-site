@@ -3,7 +3,7 @@
 //
 // Pourquoi des fichiers statiques ? Le site est hébergé sans serveur : l'API est donc
 // en lecture seule, servie en JSON avec les en-têtes CORS définis dans _headers.
-// Les champs bilingues sont exposés sous la forme { "fr": "...", "mg": "..." }.
+// Les champs bilingues sont exposés sous la forme { "fr": "...", "mg": "...", "en": "..." }.
 // Les requêtes d'écriture (contact, newsletter) sont traitées par api/worker.js
 // (Cloudflare Worker) — voir docs/API.md.
 const fs = require('fs');
@@ -16,24 +16,26 @@ const VERSION = '2.1.0';
 const read = f => JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8'));
 const has = f => fs.existsSync(path.join(root, 'data', f));
 
-// Découpe un objet en paires bilingues {fr, mg} pour les champs suffixés _mg.
+// Découpe un objet en groupes de langues {fr, mg, en} pour les champs suffixés _mg / _en.
 function bilingual(obj) {
   if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return obj;
   const out = {};
-  const mgs = Object.keys(obj).filter(k => k.endsWith('_mg'));
-  const base = Object.keys(obj).filter(k => !k.endsWith('_mg'));
+  const suff = k => k.endsWith('_mg') || k.endsWith('_en');
+  const tr = Object.keys(obj).filter(suff);
+  const base = Object.keys(obj).filter(k => !suff(k));
   for (const k of base) {
-    const mk = k + '_mg';
-    if (mgs.includes(mk)) {
-      out[k] = { fr: obj[k] == null ? '' : obj[k], mg: obj[mk] == null ? '' : obj[mk] };
+    if (tr.includes(k + '_mg') || tr.includes(k + '_en')) {
+      out[k] = { fr: obj[k] == null ? '' : obj[k], mg: obj[k + '_mg'] == null ? '' : obj[k + '_mg'] };
+      if (obj[k + '_en'] != null) out[k].en = obj[k + '_en'];
     } else {
       out[k] = obj[k];
     }
   }
-  // Conserver aussi les champs _mg orphelins (non appariés)
-  for (const mk of mgs) {
-    const k = mk.slice(0, -3);
-    if (!(k in out)) out[k] = { fr: '', mg: obj[mk] };
+  // Conserver aussi les champs traduits orphelins (non appariés)
+  for (const tk of tr) {
+    const k = tk.slice(0, -3), l = tk.slice(-2);
+    if (!(k in out)) out[k] = { fr: '', mg: '' };
+    if (typeof out[k] === 'object' && out[k] !== null && !(l in out[k])) out[k][l] = obj[tk];
   }
   return out;
 }
@@ -64,8 +66,8 @@ if (has('formations.json')) {
     const o = bilingual(p);
     o.niveau = p.niveau;
     o.debouches = (p.debouches || []).map(d2 => bilingual(d2));
-    o.objectifs = (p.objectifs || []).map((t, i) => ({ fr: t, mg: (p.objectifs_mg || [])[i] || '' }));
-    o.competences = (p.competences || []).map((t, i) => ({ fr: t, mg: (p.competences_mg || [])[i] || '' }));
+    o.objectifs = (p.objectifs || []).map((t, i) => ({ fr: t, mg: (p.objectifs_mg || [])[i] || '', en: (p.objectifs_en || [])[i] || '' }));
+    o.competences = (p.competences || []).map((t, i) => ({ fr: t, mg: (p.competences_mg || [])[i] || '', en: (p.competences_en || [])[i] || '' }));
     o.stages = (p.stages || []).map(s => bilingual(s));
     return o;
   });
@@ -82,15 +84,15 @@ if (has('formations.json')) {
     const n = (d.niveaux || []).find(x => x.id === p.niveau) || {};
     items.push({
       id: p.id,
-      parcours: { fr: p.nom, mg: p.nom_mg || '' },
-      niveau: { id: p.niveau, fr: n.nom || '', mg: n.nom_mg || '' },
-      duree: { fr: p.duree || '', mg: p.duree || '' },
-      condition: { fr: n.condition || '', mg: n.condition_mg || '' },
-      selection: { fr: n.selection || '', mg: n.selection_mg || '' },
-      diplome: { fr: n.diplome || '', mg: n.diplome_mg || '' },
-      bac_requis: { fr: p.bac || '', mg: p.bac || '' },
+      parcours: { fr: p.nom, mg: p.nom_mg || '', en: p.nom_en || '' },
+      niveau: { id: p.niveau, fr: n.nom || '', mg: n.nom_mg || '', en: n.nom_en || '' },
+      duree: { fr: p.duree || '', mg: p.duree || '', en: p.duree_en || p.duree || '' },
+      condition: { fr: n.condition || '', mg: n.condition_mg || '', en: n.condition_en || '' },
+      selection: { fr: n.selection || '', mg: n.selection_mg || '', en: n.selection_en || '' },
+      diplome: { fr: n.diplome || '', mg: n.diplome_mg || '', en: n.diplome_en || '' },
+      bac_requis: { fr: p.bac || '', mg: p.bac || '', en: p.bac_en || p.bac || '' },
       bac_series: p.bac_series || [],
-      stages: (n.stages || []).map(s => ({ niveau: s.niveau, titre: { fr: s.titre, mg: s.titre_mg || '' } })),
+      stages: (n.stages || []).map(s => ({ niveau: s.niveau, titre: { fr: s.titre, mg: s.titre_mg || '', en: s.titre_en || '' } })),
       image: p.image || ''
     });
   }

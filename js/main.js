@@ -1,7 +1,9 @@
 // Langue et textes dynamiques
-var LANG=document.documentElement.lang==="mg"?"mg":"fr";
+var LANG=document.documentElement.lang;
+if(LANG!=="mg"&&LANG!=="en")LANG="fr";
 var T={fr:{show:"💰 Voir le détail de la grille tarifaire",hide:"💰 Masquer la grille tarifaire",empty:"Aucune actualité pour le moment.",more:"Lire la suite",total:"Total annuel",illus:"Illustration",soon:"Informations à venir : contactez le secrétariat.",callsite:"Contacter ce site",info:"Plus d'informations",lieu:"📍 ",tel:"📞 ",mail:"✉️ ",parcours:"🎓 ",close:"Fermer",fixed:"de frais communs",from:"dès",year:"an",months:["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]},
-mg:{show:"💰 Hijery ny antsipirian'ny saram-pianarana",hide:"💰 Afeno ny lisitry ny saram-pianarana",empty:"Tsy mbola misy vaovao amin'izao fotoana izao.",more:"Hamaky bebe kokoa",total:"Totalin'ny taona",illus:"Sary ohatra",soon:"Mbola ho avy ny fanazavana : mifandraisa amin'ny sekreteria.",callsite:"Mifandraisa amin'ity toeram-pampianarana ity",info:"Fanazavana fanampiny",lieu:"📍 Toerana: ",tel:"Telefaonina: ",mail:"Mailaka: ",parcours:"Lalam-piofanana: ",close:"Akatony",fixed:"sarany iraisana",from:"manomboka amin'ny",year:"taona",months:["Janoary","Febroary","Martsa","Aprily","Mey","Jona","Jolay","Aogositra","Septambra","Oktobra","Novambra","Desambra"]}}[LANG];
+mg:{show:"💰 Hijery ny antsipirian'ny saram-pianarana",hide:"💰 Afeno ny lisitry ny saram-pianarana",empty:"Tsy mbola misy vaovao amin'izao fotoana izao.",more:"Hamaky bebe kokoa",total:"Totalin'ny taona",illus:"Sary ohatra",soon:"Mbola ho avy ny fanazavana : mifandraisa amin'ny sekreteria.",callsite:"Mifandraisa amin'ity toeram-pampianarana ity",info:"Fanazavana fanampiny",lieu:"📍 Toerana: ",tel:"Telefaonina: ",mail:"Mailaka: ",parcours:"Lalam-piofanana: ",close:"Akatony",fixed:"sarany iraisana",from:"manomboka amin'ny",year:"taona",months:["Janoary","Febroary","Martsa","Aprily","Mey","Jona","Jolay","Aogositra","Septambra","Oktobra","Novambra","Desambra"]},
+en:{show:"💰 View the fee schedule",hide:"💰 Hide the fee schedule",empty:"No news at the moment.",more:"Read more",total:"Annual total",illus:"Illustration",soon:"Information coming soon: contact the secretariat.",callsite:"Contact this site",info:"More information",lieu:"📍 ",tel:"📞 ",mail:"✉️ ",parcours:"🎓 ",close:"Close",fixed:"common fees",from:"from",year:"year",months:["January","February","March","April","May","June","July","August","September","October","November","December"]}}[LANG];
 
 document.getElementById('y').textContent=new Date().getFullYear();
 // Le formulaire de contact et la lettre d'information sont gérés par js/forms.js
@@ -128,8 +130,8 @@ var root=document.documentElement.dataset.root||"";
 function get(u){return fetch(root+u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function safe(u){return /^(https?:\/\/|\/(?!\/))/i.test(u||"")?u:""}
-function pick(o,k){return (LANG==="mg"&&o[k+"_mg"])||o[k]||""}
-function money(n){return String(Math.round(+n||0)).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" Ar"}
+function pick(o,k){return (LANG!=="fr"&&o[k+"_"+LANG])||o[k]||""}
+function money(n){return String(Math.round(+n||0)).replace(/\B(?=(\d{3})+(?!\d))/g,LANG==="en"?",":" ")+" Ar"}
 function fd(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||"");return m?(+m[3])+" "+T.months[+m[2]-1]+" "+m[1]:""}
 var A=document.getElementById("actus-list");
 if(A)get("data/actualites.json").then(function(d){

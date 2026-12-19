@@ -11,10 +11,12 @@
 (function () {
   'use strict';
 
-  var LANG = document.documentElement.lang === 'mg' ? 'mg' : 'fr';
+  var LANG = document.documentElement.lang;
+  if (LANG !== 'mg' && LANG !== 'en') LANG = 'fr';
   var TXT = {
     fr: { back: '← Retour', close: 'Fermer' },
-    mg: { back: '← Miverina', close: 'Akatony' }
+    mg: { back: '← Miverina', close: 'Akatony' },
+    en: { back: '← Back', close: 'Close' }
   };
   var T = TXT[LANG];
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;

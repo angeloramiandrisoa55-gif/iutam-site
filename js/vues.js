@@ -12,7 +12,9 @@
   'use strict';
 
   var root = document.documentElement.dataset.root || '';
-  var LANG = document.documentElement.lang === 'mg' ? 'mg' : 'fr';
+  var LANG = document.documentElement.lang;
+  if (LANG !== 'mg' && LANG !== 'en') LANG = 'fr';
+  var SUF = '_' + LANG;
   var ROUTE = /^#\/(formation|demarche)\/([a-z0-9-]+)$/;
 
   var T = {
@@ -41,6 +43,19 @@
       autres: 'Torolalana hafa', introF: 'Lalam-piofanana', introD: 'Torolalana',
       notfound: 'Tsy hita ity pejy ity.', empty: "Tsy azo ny votoatiny amin'ity fotoana ity.",
       loading: 'Mandefa…'
+    },
+    en: {
+      backF: '← Back to the programmes', backD: '← Back to the procedures',
+      discover: 'Discover the programme', open: 'Open',
+      delai: 'Timeframe', bac: 'Bac:', licReq: 'Bachelor’s required:',
+      duree: 'Duration', mention: 'Specialisation', diplome: 'Degree', selection: 'Selection',
+      objectifs: 'Objectives', competences: 'Skills', debouches: 'Careers',
+      poursuite: 'Further studies', stages: 'Internships in professional settings',
+      admission: 'Admission requirements', frais: 'See the fees',
+      etapes: 'Steps', pieces: 'Documents to provide', contact: 'Contact the secretariat',
+      autres: 'Other procedures', introF: 'Programme', introD: 'Procedure',
+      notfound: 'This page does not exist.', empty: 'Content is not available at the moment.',
+      loading: 'Loading…'
     }
   }[LANG];
 
@@ -66,11 +81,11 @@
   /** Version de la langue courante, avec repli sur le français. */
   function tx(o, k) {
     if (!o) return '';
-    if (LANG === 'mg' && o[k + '_mg']) return o[k + '_mg'];
+    if (LANG !== 'fr' && o[k + SUF]) return o[k + SUF];
     return o[k] || '';
   }
   function list(o, k) {
-    if (LANG === 'mg' && o[k + '_mg'] && o[k + '_mg'].length) return o[k + '_mg'];
+    if (LANG !== 'fr' && o[k + SUF] && o[k + SUF].length) return o[k + SUF];
     return o[k] || [];
   }
 
@@ -142,10 +157,10 @@
     var niv = (data.f.niveaux || []).filter(function (n) { return n.id === p.niveau; })[0] || {};
     var ing = p.niveau === 'ingeniorat';
     var n = split(tx(p, 'nom'));
-    var mention = LANG === 'mg'
-      ? (ing ? data.f.mention_ingeniorat_mg : data.f.mention_licence_mg)
+    var mention = LANG !== 'fr'
+      ? (ing ? data.f['mention_ingeniorat' + SUF] : data.f['mention_licence' + SUF])
       : (ing ? data.f.mention_ingeniorat : data.f.mention_licence);
-    var niveauNom = LANG === 'mg' ? (p.niveau_mg || tx(niv, 'nom')) : tx(niv, 'nom');
+    var niveauNom = LANG !== 'fr' ? (p['niveau' + SUF] || tx(niv, 'nom')) : tx(niv, 'nom');
     var deb = (p.debouches || []).map(function (d) {
       return '<li><b>' + esc(tx(d, 'metier')) + '</b> ' +
         (tx(d, 'secteur') ? '<span>' + esc(tx(d, 'secteur')) + '</span>' : '') + '</li>';

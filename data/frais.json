@@ -4,58 +4,71 @@
     {
       "designation": "Droit d'inscription",
       "designation_mg": "Saram-pisoratana anarana",
+      "designation_en": "Registration fee",
       "montant": 60000
     },
     {
       "designation": "Frais généraux",
       "designation_mg": "Saram-piasana ankapobeny",
+      "designation_en": "General fees",
       "montant": 15000
     },
     {
       "designation": "Assurance scolaire / étudiante",
       "designation_mg": "Fiantohana ho an'ny mpianatra",
+      "designation_en": "Student insurance",
       "montant": 5000
     },
     {
       "designation": "Tenue vestimentaire (Polo)",
       "designation_mg": "Fitafiana (Polo)",
+      "designation_en": "Uniform (polo shirt)",
       "montant": 30000
     }
   ],
   "tranches": [
     {
       "designation": "1ère tranche de frais de formation",
-      "designation_mg": "Fandoavam-bola voalohany amin'ny saram-pianarana"
+      "designation_mg": "Fandoavam-bola voalohany amin'ny saram-pianarana",
+      "designation_en": "1st instalment of tuition fees"
     },
     {
       "designation": "2ème tranche de frais de formation",
-      "designation_mg": "Fandoavam-bola faharoa amin'ny saram-pianarana"
+      "designation_mg": "Fandoavam-bola faharoa amin'ny saram-pianarana",
+      "designation_en": "2nd instalment of tuition fees"
     },
     {
       "designation": "3ème tranche de frais de formation",
-      "designation_mg": "Fandoavam-bola fahatelo amin'ny saram-pianarana"
+      "designation_mg": "Fandoavam-bola fahatelo amin'ny saram-pianarana",
+      "designation_en": "3rd instalment of tuition fees"
     }
   ],
   "niveaux": [
     {
       "nom": "L1 – L2",
       "nom_mg": "L1 – L2",
+      "nom_en": "L1 – L2",
       "detail": "Licence 1 et Licence 2",
       "detail_mg": "Licence 1 sy Licence 2",
+      "detail_en": "Bachelor’s year 1 and year 2",
       "tranche": 166700
     },
     {
       "nom": "L3",
       "nom_mg": "L3",
+      "nom_en": "L3",
       "detail": "Licence 3",
       "detail_mg": "Laisansa 3",
+      "detail_en": "Bachelor’s year 3",
       "tranche": 186700
     },
     {
       "nom": "M1 – M2",
       "nom_mg": "M1 – M2",
+      "nom_en": "M1 – M2",
       "detail": "Master 1 et Master 2 (Ingéniorat)",
       "detail_mg": "Master 1 sy Master 2 (Ingéniorat)",
+      "detail_en": "Master’s year 1 and year 2 (Engineering degree)",
       "tranche": 300000
     }
   ]

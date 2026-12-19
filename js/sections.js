@@ -10,7 +10,9 @@
   'use strict';
 
   var root = document.documentElement.dataset.root || '';
-  var LANG = document.documentElement.lang === 'mg' ? 'mg' : 'fr';
+  var LANG = document.documentElement.lang;
+  if (LANG !== 'mg' && LANG !== 'en') LANG = 'fr';
+  var SUF = '_' + LANG;
 
   var T = {
     fr: {
@@ -54,6 +56,27 @@
       voirPlus: 'Hijery ny antsipiriany',
       delai: '',
       replier: 'Hidio'
+    },
+    en: {
+      empty: 'Content is not available at the moment.',
+      metiers: 'Careers',
+      secteur: 'Sector',
+      objectifs: 'Programme objectives',
+      competences: 'Skills',
+      pieces: 'Documents to provide',
+      etapes: 'Steps',
+      duree: 'Duration:',
+      diplome: 'Required degree:',
+      delai: 'Timeframe',
+      resultats: 'result(s)',
+      tout: 'All',
+      licence: 'Bachelor’s',
+      master: 'Engineering (Master’s)',
+      mentionLic: 'Applied Biology',
+      mentionMas: 'Agro-biodiversity and Environment',
+      bac: 'Baccalaureate:',
+      voirPlus: 'View details',
+      replier: 'Collapse'
     }
   }[LANG];
 
@@ -74,10 +97,10 @@
   function pick(o, k) {
     if (!o) return '';
     if (typeof o === 'string') return o;
-    if (LANG === 'mg' && o[k + '_mg']) return o[k + '_mg'];
+    if (LANG !== 'fr' && o[k + SUF]) return o[k + SUF];
     if (o[k]) return o[k];
     if (typeof o.fr === 'string') return o.fr;
-    if (typeof o.mg === 'string' && LANG === 'mg') return o.mg;
+    if (LANG !== 'fr' && typeof o[LANG] === 'string') return o[LANG];
     return '';
   }
 
@@ -116,8 +139,8 @@
         // Le détail (objectifs, compétences, secteurs) se déplie à la demande.
         var metiers = (p.debouches || []).map(function (d) { return text(d, 'metier'); }).join(' · ');
         // la ligne de métiers malagasy n'est utilisée que sur la page malagasy
-        var metiersLigne = (LANG === 'mg' && p.metiers_mg && p.metiers_mg.length)
-          ? p.metiers_mg.join(' · ')
+        var metiersLigne = (LANG !== 'fr' && p['metiers' + SUF] && p['metiers' + SUF].length)
+          ? p['metiers' + SUF].join(' · ')
           : metiers;
         var debDetail = (p.debouches || []).map(function (d) {
           return '<li class="dm"><b>' + esc(text(d, 'metier')) + '</b> ' +
@@ -127,11 +150,11 @@
         }).join('');
         // listes : version malagasy si elle est complète, sinon repli sur le français
         function liste(fr, mg) {
-          var src = (LANG === 'mg' && mg && mg.length) ? mg : (fr || []);
+          var src = (LANG !== 'fr' && mg && mg.length) ? mg : (fr || []);
           return src.map(function (x) { return '<li>' + esc(text(x, 'fr')) + '</li>'; }).join('');
         }
-        var obj = liste(p.objectifs, p.objectifs_mg);
-        var comp = liste(p.competences, p.competences_mg);
+        var obj = liste(p.objectifs, p['objectifs' + SUF]);
+        var comp = liste(p.competences, p['competences' + SUF]);
         // « P.A.D.D. — Production Animale… » : sigle en titre, nom complet en sous-titre
         var nomFull = text(p, 'nom'), cut = nomFull.indexOf(' — ');
         var nomCourt = cut < 0 ? { t: nomFull, s: '' } : { t: nomFull.slice(0, cut), s: nomFull.slice(cut + 3) };
@@ -142,7 +165,7 @@
           '<span class="db-num" aria-hidden="true">' + ROMAN[i] + '</span> ' +
           '<span class="db-t"><b>' + esc(nomCourt.t) + '</b> ' +
           (nomCourt.s ? '<span class="db-lv db-sg">' + esc(nomCourt.s) + '</span>' : '') +
-          '<span class="db-lv">' + esc((LANG === 'mg' && p.mention_mg) || (niveau + ' · ' + mention)) + '</span></span> ' +
+          '<span class="db-lv">' + esc((LANG !== 'fr' && p['mention' + SUF]) || (niveau + ' · ' + mention)) + '</span></span> ' +
           '<span class="db-m">' + esc(metiersLigne) + '</span> ' +
           '<span class="db-d">' + esc(text(p, 'duree')) + '</span> ' +
           '<span class="db-x" aria-hidden="true">+</span> ' +
@@ -192,7 +215,7 @@
         var steps = (g.etapes || []).map(function (e) {
           return '<li><b>' + esc(text(e, 't')) + '</b><span>' + esc(text(e, 'd')) + '</span></li>';
         }).join('');
-        var piecesSrc = (LANG === 'mg' && g.pieces_mg && g.pieces_mg.length) ? g.pieces_mg : (g.pieces || []);
+        var piecesSrc = (LANG !== 'fr' && g['pieces' + SUF] && g['pieces' + SUF].length) ? g['pieces' + SUF] : (g.pieces || []);
         var pieces = piecesSrc.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
         return '<details class="card nw gd" style="--i:' + i + '">' +
           '<summary class="gd-sum">' +
@@ -330,8 +353,8 @@
         pauseBtn.textContent = paused ? '▶' : '⏸';
         pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
         pauseBtn.setAttribute('aria-label', paused
-          ? (LANG === 'mg' ? 'Hanohy ny hafatra mihodina' : 'Reprendre le défilement des messages')
-          : (LANG === 'mg' ? 'Hampiato ny hafatra mihodina' : 'Suspendre le défilement des messages'));
+          ? { fr: 'Reprendre le défilement des messages', mg: 'Hanohy ny hafatra mihodina', en: 'Resume the scrolling messages' }[LANG]
+          : { fr: 'Suspendre le défilement des messages', mg: 'Hampiato ny hafatra mihodina', en: 'Pause the scrolling messages' }[LANG]);
         if (paused) stop(); else run();
       });
     }
